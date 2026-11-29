@@ -1,5 +1,118 @@
 [
   {
+    "id": "b02f8fa4cae90234dfd9",
+    "title": "Bitcoin Is Not the Only Target: Crypto Market Was Warned about Potential AI Breakthrough in Cracking Cryptography - Incrypted",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEbjhoc01VZ0gtX1FERFRrYnN0Z0RQQzFTdXM5QmxYa1YtcWVwb2lIYWc2TW5zRFRDQ09yTl83ajVvX0pZc0hUWWw5Z2o4WDlReDNfOFBHNGpNVl9PSGppbFE2UHFVZjQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-11-29T15:17:09+00:00",
+    "detected_at": "2026-11-29T16:40:36.806517+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 83.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 83.46,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 59955.835,
+          "observed_at": "2026-11-29T16:40:39.222818+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1661.22,
+          "observed_at": "2026-11-29T16:40:39.419380+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 72.08,
+          "observed_at": "2026-11-29T16:40:39.658415+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 59955.835,
+          "observed_at": "2026-11-29T16:40:39.222818+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "113add576d769fbfe720",
     "title": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5",
@@ -65,7 +178,7 @@
         "QQQ",
         "SPY"
       ],
-      "status": "awaiting_baseline",
+      "status": "baseline_missed",
       "baseline": {},
       "windows": {},
       "detection_delay_eligible": true
@@ -356,7 +469,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 59955.835,
+            "observed_at": "2026-11-29T16:40:39.222818+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1205
+          }
+        }
       }
     }
   },
@@ -195367,20 +195492,6 @@
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aX25DOXlQcG1ldm5SS3NxWXpWODFsNkdJeVRqYzNuUDlfR2k0Z29MU1dwbmlUTWRkNDdCUjd3TGp1QUU0TER5NXQ3TjBKUUFwcUVMVDBmT05KSTdDVW1ydGFJV2wzbXM3S1g2UmhkVDN0QQ?oc=5",
     "source": "Google News - Markets",
     "published_at": "2026-11-23T10:38:15+00:00",
-    "detected_at": "2026-11-23T15:06:59.072601+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold"
-  },
-  {
-    "id": "7a32294f803620f892e2",
-    "title": "Morgan Stanley Calls Stock Market a Fat Pitch - Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2JtdVZOU1hXbVQ0cFhQVHp3NFI0WDRzaVBvLUowSlhtbERBM2NDa3pNTnI1RVcwUXhDaENHUkNIbTd4NHVsWnV3ZTRKQW5lZ3h2YVljREdKREJZUGtiTDh4c1N1ck5fVXVndlRzUGxEdVBPTVA2X0FzamNtUUNyMzhnUnZLZ2g0UE9RZ2N5WQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-23T11:04:41+00:00",
     "detected_at": "2026-11-23T15:06:59.072601+00:00",
     "assets": [],
     "market": "Macro / unspecified",
