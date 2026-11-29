@@ -1,5 +1,100 @@
 [
   {
+    "id": "85ad13e644da8fc09895",
+    "title": "Nvidia shares jump 35% as Jensen Huang returns as CEO - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY29KcF8xUnk5Z05idmdpX25rQ3ozcVBGZmpPS3A1WjFfLWk2ZmRKWWxzMzBaOEVENHlfRHJHYmFVS0x1TmhyeGY3cHFzVW5zQUJQbnpwRDIzc3Z6T3ZFWkFIamMtRXBrZkN6XzRQZXhNdks0a3NRVkU5RXVwRlA2ZHV3cFhpeFE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-11-29T16:27:48+00:00",
+    "detected_at": "2026-11-29T17:15:23.195623+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 47.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 47.59,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 150.49,
+          "observed_at": "2026-11-29T17:15:24.667165+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 650.99,
+          "observed_at": "2026-11-29T17:15:24.778274+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "6112a9c61d0720deac70",
     "title": "FT Names Vitaly Bezrodnykh as a Multibillion-Dollar Tether Investor - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzFlZ01QS0lYc2M2b3ptY3pxWmsySV9PSmdUYWh2YzlmQnFJblR4WmFaMWxwSHdpX1dzR2RBclpEUHRYRzUyWkpzbXhyR016YklycEF5Nm1HTXNiblZMOWstOHRmeDZWQzBjQnZuQndzRDBFc2dGdnV2a2pwVXFlcTdfTkVoQl9reWdtdlpna2M4eE5ueVlqWVVNY0V1VlZIUVRFeGJ5UWxZZ0V0cFp1SE9GTQ?oc=5",
@@ -149,7 +244,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60058.135,
+            "observed_at": "2026-11-29T17:15:24.480923+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0591
+          }
+        }
       }
     }
   },
@@ -303,7 +410,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60058.135,
+            "observed_at": "2026-11-29T17:15:24.480923+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0591
+          }
+        }
       }
     }
   },
@@ -456,7 +575,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60058.135,
+            "observed_at": "2026-11-29T17:15:24.480923+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0591
+          }
+        }
       }
     }
   },
@@ -196081,22 +196212,6 @@
       "COIN"
     ],
     "market": "Stocks",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold"
-  },
-  {
-    "id": "127ab3952cce6d1bda27",
-    "title": "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $61,000. Is the Jump Temporary? - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWVqNlRmN1FUTzZRWUo3ak12dkRfQzJMeWpiY2tyTXhUajJ6dmtkdHJmc2UtR2pOMC1lc2V1N0R4OVpGWE94cFBVbFE5Z0NlOXBWOENpNHpFWWw1RVJhU0xVd01QQTVkbjdfLXR2aVozcDA3eU42RTlXLV80U3pfZ3VkdnVPa09IdENrM2o5V3NKUQ?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-23T13:15:00+00:00",
-    "detected_at": "2026-11-23T15:07:00.694229+00:00",
-    "assets": [
-      "BTC"
-    ],
-    "market": "Crypto",
     "direction": "Unclear / mixed",
     "significance_score": 2,
     "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
