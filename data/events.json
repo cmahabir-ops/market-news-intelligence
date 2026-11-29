@@ -1,5 +1,106 @@
 [
   {
+    "id": "113add576d769fbfe720",
+    "title": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-11-29T16:28:25+00:00",
+    "detected_at": "2026-11-29T16:35:29.274957+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Potentially bearish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 7.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 7.07,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 150.49,
+          "observed_at": "2026-11-29T16:35:31.371345+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 650.99,
+          "observed_at": "2026-11-29T16:35:31.491368+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    },
+    "alert_delivered_at": "2026-11-29T16:35:33.884150+00:00",
+    "alert_last_attempt_at": "2026-11-29T16:35:33.884165+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "7ad6cd3745da37dde3fc",
     "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value - TradingView",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTkZkbUJiZjk4d3h6aHFaWkgzRjRJS2tBRzIzYkx6M0Q5QWhOQmVuLWZGeTVkaGNoRUpNUnVQeHVPT0ZoSWt1X0FRd3ZERmx1anhNdXlzZlFCVFBKOWtjVFpSbVRHTGF6X3NUYjI2Y3htelVMMjYzYTZZM1pyWjdTcHJfYlkyTUt5c2sycFhaNzkzRjJ1Y3U4MUxuUUFzRTFCczJLaGVUdkxsVkxnb0xibG9RTTBJbGxiTmNaU2Z0S1BsOGdvQnFxa1VmempGY0dKR212Z3BUeDNtQkp5MmVUTGlaV2VCZzI2LXVpQlZNejdYRHdM?oc=5",
@@ -213,6 +314,26 @@
             "BTC": 4.9676,
             "ETH": 4.9677,
             "SOL": 4.9688
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.97,
+          "observed_at": "2026-11-29T16:35:32.076804+00:00",
+          "returns_pct": {
+            "BTC": 0.179,
+            "ETH": 0.2472,
+            "SOL": 0.1181
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9512,
+            "ETH": 14.9525,
+            "SOL": 14.956
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -937,6 +1058,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1132
+          },
+          "60": {
+            "price": 59990.865,
+            "observed_at": "2026-11-29T16:35:31.101869+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2181
           }
         }
       }
@@ -195249,20 +195381,6 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2JtdVZOU1hXbVQ0cFhQVHp3NFI0WDRzaVBvLUowSlhtbERBM2NDa3pNTnI1RVcwUXhDaENHUkNIbTd4NHVsWnV3ZTRKQW5lZ3h2YVljREdKREJZUGtiTDh4c1N1ck5fVXVndlRzUGxEdVBPTVA2X0FzamNtUUNyMzhnUnZLZ2g0UE9RZ2N5WQ?oc=5",
     "source": "Google News - Markets",
     "published_at": "2026-11-23T11:04:41+00:00",
-    "detected_at": "2026-11-23T15:06:59.072601+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold"
-  },
-  {
-    "id": "c0ae232a3c6f525315f9",
-    "title": "UBS lowers James River Group stock price target on reserve risk - Investing.com UK",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdU1lVjhQUkNQVTR3Y0dBYkhWXzF3RExsM1JUSlVEU1l0WW5ySjZtRGEyZXJGN1E0eEVOUUR0cnh0a1YyMkMyTkdpMEo2aUFkaDFUQmFNOEsyS1BZTWx4bzkza1BQYWlIcFZqamZRVUlGc3FFVUtqRDAtU0Y4eHV2bm1KbEpwMm5wdGlaVWwtUEFRRDd6TFJPNnhPS2dJWHZmcnZKbnROTHotOGFINnpCUDJnN21xYlJxeWhaOERzMmRfdw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-23T11:14:00+00:00",
     "detected_at": "2026-11-23T15:06:59.072601+00:00",
     "assets": [],
     "market": "Macro / unspecified",
