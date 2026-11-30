@@ -1,5 +1,69 @@
 [
   {
+    "id": "b0d64b6e77b5129bbb36",
+    "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today - The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEItUi14cmZwUmNpaFF2TnZvaXRvVnhuOXBfdzRwTEVzNnppaklyUDhXaUNKVVVTazc0M1MxR00ycUk2Q3BnTXlCS19QYUlqem5tNERqSVBxZnQzWWV6bG1NYUV2UFhValNVOENlMFZ0cXRZRzU1b2MtQVJNaUN5c3B4UndZUlJhc0hKVEthU1VMS29wajNJVTl5SW1BTHVLc0k2bzdCZVo?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-11-30T13:42:43+00:00",
+    "detected_at": "2026-11-30T14:00:42.939130+00:00",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [
+      "BTC",
+      "ETH"
+    ],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto",
+      "ETH": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 18.0,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 18.0,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "price_reactions": {},
+    "alert_delivered_at": "2026-11-30T14:00:46.896622+00:00",
+    "alert_last_attempt_at": "2026-11-30T14:00:46.896636+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "2d3efb2798cf0cda4ce3",
     "title": "Silvia sells 124 Bitcoin to fund a share buyback as its treasury shrinks - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tUlBDaHR2NHFGTzAxTjVHOFozUkMxeFhtVnVyWXBSWV9tVFc1RkgtSENCbVliSkpJeDN6VFo3RmsxYjFfbG93eHZJZk4zWldwQjVUSmdZYm5VcERVUlpMaENHV05FYmV2Q3J2SDVWTzZnenE4?oc=5",
@@ -92,7 +156,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-11-30T14:00:46.227149+00:00",
+          "returns_pct": {
+            "BTC": -0.2234,
+            "ETH": -0.4915,
+            "SOL": -0.0921
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1396,
+            "ETH": 5.141,
+            "SOL": 5.1445
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -881,6 +966,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.17,
+          "observed_at": "2026-11-30T14:00:46.227258+00:00",
+          "returns_pct": {
+            "BTC": -0.3251,
+            "ETH": -0.6665,
+            "SOL": -0.4449
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1536,
+            "ETH": 15.1567,
+            "SOL": 15.1604
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -897,7 +1002,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 59021.065,
+            "observed_at": "2026-11-30T14:00:45.039753+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3251
+          }
+        }
       }
     }
   },
@@ -11311,6 +11428,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.6931
+          },
+          "240": {
+            "price": 59021.065,
+            "observed_at": "2026-11-30T14:00:45.039753+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2562
           }
         }
       }
@@ -11507,6 +11635,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.6931
+          },
+          "240": {
+            "price": 59021.065,
+            "observed_at": "2026-11-30T14:00:45.039753+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2562
           }
         }
       }
@@ -226832,41 +226971,6 @@
             "source": "Coinbase public spot indicative USD",
             "currency": "USD",
             "change_pct": 0.1878
-          }
-        }
-      }
-    }
-  },
-  {
-    "id": "eaeace934f389cb0808f",
-    "title": "Ethereum Treasury Companies Are Selling: How Much More Could Hit the Market? - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaDl6S3d1RGpiWE1idVlvRzd2RVU1R1Z4OFhFalJGMERNamNXZFNMbUkxUUhOanpVdnNyUHRxOTV1SVd4MWtCUElMTnQ3Z0QwbW9SOVdIamYyNWZUNkh6MkV4X0ZnbWd6WHhod3FoVmF5aG5RTXU0eXhhdXdScUtpVkJXLVJjZUsyTUlLeFNqWFBCNERJcm9LZGJxVVNJY1FTWUdQaVRuNXlGMDNoNmpVcWc1T2ttRXljb2JKYncwYl9lVGZVdnVrLUhGbFZvUQ?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-24T18:16:00+00:00",
-    "detected_at": "2026-11-25T00:10:24.095357+00:00",
-    "assets": [
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold",
-    "price_reactions": {
-      "ETH": {
-        "baseline": {
-          "price": 1668.995,
-          "observed_at": "2026-11-25T00:40:29.441243+00:00",
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD"
-        },
-        "followups": {
-          "15": {
-            "price": 1670.9,
-            "observed_at": "2026-11-25T01:00:36.934622+00:00",
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "change_pct": 0.1141
           }
         }
       }
