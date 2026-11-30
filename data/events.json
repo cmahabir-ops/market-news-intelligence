@@ -1,5 +1,118 @@
 [
   {
+    "id": "f41f03078d4962c8151a",
+    "title": "Bitcoin Closes Out Worst Month Since 2022 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnVJYTZGSVcxQ1duTmdLTW1MUzZPSjN0QjdyTk5tRHQwZVE1X0owNDc4QVJRUDc3cHdnS3JHUjViV2xZb0UtTXZ4SldnaXAwYVUzcWZzVmdMcFg5c015T2pTdm9PbnpmU29jenp5QXFRa1pMaDl3UjBEY2ctR2NhaFVPN3BJZVMtTFBrQ2JvMVdOZ1BVajZwS19ibl9nQQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-11-30T14:53:00+00:00",
+    "detected_at": "2026-11-30T15:20:28.565955+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 27.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 27.48,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 58954.895,
+          "observed_at": "2026-11-30T15:20:29.860923+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1637.75,
+          "observed_at": "2026-11-30T15:20:30.151714+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 70.77,
+          "observed_at": "2026-11-30T15:20:30.739377+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 58954.895,
+          "observed_at": "2026-11-30T15:20:29.860923+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d0833217a18715fb549b",
     "title": "Anthropic plans announcement on post-quantum encryption security - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41SS16SjcweTBxcDBxd1dDTmNOZnBfZzJ3T21RZzZ6Rk5MNUQyd0dzNUZPSU0wZ0JzN2NHT0MwZThGbGZrSXZzbHBqV1hyZGVCd25ta1RDUHZNem1rajJrWXhlVjd1RUF5WTRxRGZreW1qYU1rRUFKQ1FoYW05Q00?oc=5",
@@ -155,7 +268,30 @@
           "freshness": "recent"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.86,
+          "observed_at": "2026-11-30T15:20:31.147245+00:00",
+          "returns_pct": {
+            "COIN": 0.409,
+            "BTC": 0.3106,
+            "QQQ": 0.1966,
+            "SPY": 0.1383
+          },
+          "asset_elapsed_min": {
+            "COIN": 4.8353,
+            "BTC": 4.8351,
+            "QQQ": 4.8385,
+            "SPY": 4.8428
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": 0.2124,
+          "positive_assets": 4,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -278,7 +414,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.86,
+          "observed_at": "2026-11-30T15:20:31.147305+00:00",
+          "returns_pct": {
+            "BTC": 0.3106,
+            "ETH": 0.372,
+            "SOL": 0.3545
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8351,
+            "ETH": 4.8364,
+            "SOL": 4.8414
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -391,7 +548,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.86,
+          "observed_at": "2026-11-30T15:20:31.147338+00:00",
+          "returns_pct": {
+            "BTC": 0.3106,
+            "ETH": 0.372,
+            "SOL": 0.3545
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8351,
+            "ETH": 4.8364,
+            "SOL": 4.8414
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -677,6 +855,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.98,
+          "observed_at": "2026-11-30T15:20:31.147359+00:00",
+          "returns_pct": {
+            "XRP": -0.0484,
+            "BTC": -0.0323,
+            "ETH": 0.129
+          },
+          "asset_elapsed_min": {
+            "XRP": 14.9653,
+            "BTC": 14.9574,
+            "ETH": 14.9575
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0161,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -821,6 +1019,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.98,
+          "observed_at": "2026-11-30T15:20:31.147381+00:00",
+          "returns_pct": {
+            "BTC": -0.0323,
+            "ETH": 0.129,
+            "SOL": 0.184
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9574,
+            "ETH": 14.9575,
+            "SOL": 14.9624
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -2706,6 +2924,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.01,
+          "observed_at": "2026-11-30T15:20:31.147471+00:00",
+          "returns_pct": {
+            "ETH": 0.285,
+            "BTC": 0.0361,
+            "SOL": 0.2834
+          },
+          "asset_elapsed_min": {
+            "ETH": 59.9911,
+            "BTC": 59.9903,
+            "SOL": 59.9927
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.2489,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -2735,6 +2973,19 @@
             "change_pct": 0.7896,
             "benchmark_return_pct": 0.5047,
             "excess_return_pct": 0.2849
+          },
+          "60": {
+            "price": 1637.75,
+            "observed_at": "2026-11-30T15:20:30.151714+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.285,
+            "benchmark_return_pct": 0.0361,
+            "excess_return_pct": 0.2489
           }
         },
         "benchmark_asset": "BTC",
@@ -231126,20 +231377,5 @@
     "alert_delivered_at": "2026-11-25T00:55:26.997817+00:00",
     "alert_last_attempt_at": "2026-11-25T00:55:26.997835+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "499bd09d0e9a5bb755e6",
-    "title": "First Capital Management's 2027 Taiwan Stock Outlook: A U-Shaped Slow Bull Market Grinding Higher, with the High Challenging 55,000 Points - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51ZzJnQzNkR0trYmx3UDV4b3FDald5b2RoSmRUSEFCYkRKVHA1a0ozY0NiajZFbnNVa3NVNS01RFB0Y3NCaElJZTNLd2dHWHhaZ3Y2eUE2OVF4N3lYUVRjQzRVYmh0dEs1eTZsa2tJRjR0ZDFnVmc?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-24T06:05:00+00:00",
-    "detected_at": "2026-11-25T00:55:25.164285+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
