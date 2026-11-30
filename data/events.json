@@ -1,5 +1,100 @@
 [
   {
+    "id": "b28ddb55e28965c358ed",
+    "title": "Markets Face Fed Rate Risks and Nvidia Congressional Hearings - SuaraGarut.ID",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zckVuT3plWHloeU9PMEdyTnRKcTg4dXB6UVJhT3ZWOG1zeVVfMFJhUkNRQW5PNTJJOERKUzZsazlWZVpJcjR3V3VFT1hPMTFQQ3NoeHZRQWJMMnR2bmlrUXdEaG5VN29xaUFNcHJ3?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-11-30T01:44:48+00:00",
+    "detected_at": "2026-11-30T03:00:38.665989+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 75.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 75.84,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 150.49,
+          "observed_at": "2026-11-30T03:00:41.831792+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 650.99,
+          "observed_at": "2026-11-30T03:00:41.884769+00:00",
+          "quote_at": "2026-11-27T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "7c14c4374c84be31dbbe",
     "title": "Markets Face Fed Rate Hike Risks as Nvidia Testifies - cwibc.co.id",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVEZBakNpYy12QnR5bzA4V2k3YVZVUERvMHM0dUI1cDdpUS1jalNXd25XaFlaajFwcEczVjBieFBFVUpzcjJGMGs1Uy1qVDU4RmgybUNHdnVPZnNkMWdHVg?oc=5",
@@ -1867,6 +1962,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 14.8812
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.07,
+          "observed_at": "2026-11-30T03:00:42.286523+00:00",
+          "returns_pct": {
+            "BTC": 0.8824
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0554
           },
           "benchmark": "QQQ",
           "primary_excess_return_pct": null,
@@ -210153,41 +210264,6 @@
     "source": "Google News - Crypto",
     "published_at": "2026-11-23T20:06:47+00:00",
     "detected_at": "2026-11-23T20:49:20.701733+00:00",
-    "assets": [
-      "BTC"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold",
-    "price_reactions": {
-      "BTC": {
-        "baseline": {
-          "price": 59491.285,
-          "observed_at": "2026-11-25T00:40:29.334094+00:00",
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD"
-        },
-        "followups": {
-          "15": {
-            "price": 59603.02,
-            "observed_at": "2026-11-25T01:00:36.761432+00:00",
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "change_pct": 0.1878
-          }
-        }
-      }
-    }
-  },
-  {
-    "id": "e770d88f7d26a4c55808",
-    "title": "Bitcoin’s blockchain keeps growing as its live ledger sheds 25 million entries - Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rZzBUNjJXdjR2SWxGNThrMEJDYmVtcUdlbk9CNWVuc0dCZVZDS0wwb0EzX0x3T0xIUHZIVTZ5RS01Zy1KX29vUGprOFp1VEdWa3hpT040d3k?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-23T20:32:54+00:00",
-    "detected_at": "2026-11-23T20:49:20.701577+00:00",
     "assets": [
       "BTC"
     ],
