@@ -1,5 +1,57 @@
 [
   {
+    "id": "dc711b71d5aed225c780",
+    "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-11-29T23:58:25+00:00",
+    "detected_at": "2026-11-30T01:50:35.867906+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 112.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 112.18,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "f57740d802327bf9f361",
     "title": "Bitcoin November Review: Fading Buyer Liquidity, Rising Losses for Short-Term Holders and Whales - CryptoQuant",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3BqVDg0N3JFZlRkM0hpZENmYmRoUUxmZkdPRTdzNFlyRXRuUkNDR3FRZEJTNU14ZHpKakMwQVBEOUNmTHZDaW5sbEdvSEVVYkN5eHZza00xVHBpSWdIbnk1WUhva2FCYjR2dUt4RC1TT3g2bmlNalhNS0xlRUowcmowNDBBVW9NajRsdnZRUDN2MC0wWjJzVjl5SHhyZHhBSmRFN0wxTFVPNDlTYThnYmhZTjFtNGdfYkllaHFuSFJxbWJJb0pJV3hlX1MtSnVZd1FCTDAwVnZQV19VUmxZaTlB?oc=5",
@@ -247,6 +299,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.13,
+          "observed_at": "2026-11-30T01:50:37.542366+00:00",
+          "returns_pct": {
+            "ETH": 0.4156,
+            "BTC": 0.322,
+            "SOL": 0.6195
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.119,
+            "BTC": 15.1202,
+            "SOL": 15.1197
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0936,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -263,7 +335,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1657.66,
+            "observed_at": "2026-11-30T01:50:37.296821+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4156,
+            "benchmark_return_pct": 0.322,
+            "excess_return_pct": 0.0936
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 59856.365,
@@ -834,6 +920,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1349
+          },
+          "60": {
+            "price": 60049.09,
+            "observed_at": "2026-11-30T01:50:37.235581+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0751
           }
         }
       }
@@ -1020,6 +1117,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1349
+          },
+          "60": {
+            "price": 60049.09,
+            "observed_at": "2026-11-30T01:50:37.235581+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0751
           }
         }
       }
@@ -4113,6 +4221,19 @@
             "change_pct": -0.1989,
             "benchmark_return_pct": -0.0181,
             "excess_return_pct": -0.1808
+          },
+          "240": {
+            "price": 0.9367,
+            "observed_at": "2026-11-30T01:50:37.520435+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.715,
+            "benchmark_return_pct": 1.3338,
+            "excess_return_pct": -0.6188
           }
         },
         "benchmark_asset": "BTC",
@@ -208214,20 +208335,5 @@
         }
       }
     }
-  },
-  {
-    "id": "265a65175a36159bff87",
-    "title": "TMC, Hycroft Mining Holding, USA Rare Earth, Agnico Eagle Mines, and McEwen shares are soaring, what you need to know - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUEFtdktNdXFfcUkwcjlkYVdLQ1FFVER6ME9IaFVIQUlTOWQ2ZzZ4OE9jZGt1LXB6dXJRSGk3bHFGMTVZM1ItUHRQZGpqa29PWEs4NlExZlJJeFdRSEY2Vk1MczhNQ3FlQXNHWGtiS1AzMUdySElCNWFKNVZFNjlTdEJXSkk5N1Fna1J0NkV0b290ZHpCV0pSWFZTTUY0dy1YbkU0VGVkcVAxZFlkeGxRRUNiZjdNNTZQb0pTWlB3dWlkeWk2NGVzWXRycWJrLWtGVHR6d1hDeTB0dFo2OEYtdU54LWJIT1dZQlhMQk1RbVlwQkh4R0xfN0ZCaVRGNVQxY1pv?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-23T16:21:25+00:00",
-    "detected_at": "2026-11-23T20:49:20.254148+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
