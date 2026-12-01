@@ -1,5 +1,265 @@
 [
   {
+    "id": "0d2b1a34d6a3fdc909dc",
+    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+    "source": "SEC Press Releases",
+    "published_at": "2026-12-01T21:00:52+00:00",
+    "detected_at": "2026-12-01T22:25:24.829963+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 84.5,
+    "freshness_status": "fresh",
+    "source_tier": "official_domain",
+    "source_domain": "sec.gov",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 84.55,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
+    "id": "e175a8343bad1a54aaa5",
+    "title": "Coinbase swipes Peloton CAO - CFO Dive",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlJhRjNINzVScm1VVFhSZ3dVQU1hYTU4Z2t2Z0wtMnNIM3JsV1hSZndVN2VqOWZ5S0RaZTJVaC0wTFdhb1lVdFVPcWRUcDlYR2NzMTBnbTFMbmh5T0lzYVA4a1JodFgzWXFJazZ1ZTdJOTVZUzM2eVV3ZkVobF9RbHE2d2ZKYkVWaVVGOQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-01T21:58:18+00:00",
+    "detected_at": "2026-12-01T22:25:24.606505+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 27.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 27.11,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 60202.295,
+          "observed_at": "2026-12-01T22:25:26.822181+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 109.59,
+          "observed_at": "2026-12-01T22:25:26.872289+00:00",
+          "quote_at": "2026-12-01T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 739.05,
+          "observed_at": "2026-12-01T22:25:27.819534+00:00",
+          "quote_at": "2026-12-01T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
+    "id": "ac66e3cfc5262358602d",
+    "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWo5dXBkalhTVm1QdXVrY0hGbnpVd0lONS1NbXVDSXg0Y3h6X3BkZUVReWlmQjlPajBBUmFqX0NWWGNpNF9VbWN1Y0hlS3FvTlVsT1hEdnR2ckVsUFpVZl8yRm9DRElGODZ3Z3NNeXk0b0JJeUlrSnE5bjVYUjRpOEtyS2otV1M5R2Z2cUVlU1h0NVJIdVBsWkpkc3hmY2FONW9lRXo0bjBxeFdfTll6MXBiZDloTUZWVUxNNHBwbXQ2ejFJQS1fa3dkcU5TNlpVaF8xSDVKMno4bXPSAdsBQVVfeXFMTkVqOXVwZGpYU1ZtUHV1a2NIRm56VXdJTjUtTW11Q0l4NGN4el9wZGVFUXlpZkI5T2owQVJhal9DVlhjaTRfVW1jdWNIZUtxb05VbE9YRHZ0dnJFbFBaVWZfMkZvQ0RJRjg2d2dzTXl5NG9CSXlJa0pxOW41WFI0aThLcktqLVdTOUdmdnFFZVNYdDVSSHVQbFpKZHN4ZmNhTjVvZUV6NG4wcXhXX05ZejFwYmQ5aE1GVlVMTTRwcG10NnoxSUEtX2t3ZHFOUzZaVWhfMUg1SjJ6OG1z?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-01T05:49:16+00:00",
+    "detected_at": "2026-12-01T22:25:24.044878+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 996.1,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 996.13,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
+    "id": "9680f818ef137a454186",
+    "title": "Americans Hold a Record 48% of Their Financial Assets in Stocks, Fed Data Show. A 68-Year-Old Who Split $500,000 60/40 in 2016 and Never Rebalanced Is at 83% - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPeUNHV2lhX1ZGb3hLd0xyNEZ2NkFsLXRLNFhEcmxYeEJWZXVXSHJESnRDYUxDTHhENHJncG5zZHlqM0p6S0VvN0hwekFIQ1NEQmo5ZGIwaFJNTzdEYXd2ZjE2TG9mbndIYTgyM3RqTEs0UVA0Y0xRcjRleVdJOVJLSE4tV0gzZFVqajdQVm5BenlyY2l5OVpfbzNKeWYxdGEzMi1lRHN0dExvcVdMTFFlZk9IVmZUcUlRWWl6VE95UkQ4XzZSNU81dHZjOTZHMTNjQzlwbnV1RENnWTRlNVpxcTRKODRIRzJJX0RIRmwwQ29sZTFYdlU3Ym9VbG5xazQ0QXBFV01pdzJNV2RDcm1HQnlYZkI3enR0VEdjM3ZzMUE?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-01T21:52:00+00:00",
+    "detected_at": "2026-12-01T22:25:24.043852+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 33.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 33.4,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "615736c2f7d614e57992",
     "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? - The Motley Fool",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3p2OHg4d0Z4d200UTBWU254cEM1T3FUS1NjNnZZWGFZdEs5aVlpRnVjOERoUXljSHBLeWs2MGFRelA4MHBoWE1fVTFFeXZMcjNNVGdnS0gxVW94TFNGOUpSS1VTaDVZdFBIWkdCdzJlRldNZnB5U2Zsd2xRT1JCeFJMU1BoVXhYSDE2YTE2czVOdW5rZHpaOUlEMWxpMlpSQk40T3o1TzVFZU9hN2ludU5LVUllczFSa0ZMT3loRl9vZ0hGS2FMVHdKSVBXRlExTy1sc3ZpVEUxOHhka0ZEV3JTTnpSME5PbnFHWVFuN1dkWUpzbmo3MXpXQTVtYUhZREFv?oc=5",
@@ -7932,6 +8192,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.6573
+          },
+          "240": {
+            "price": 60202.295,
+            "observed_at": "2026-12-01T22:25:26.822181+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3299
           }
         }
       }
@@ -8128,6 +8399,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.6573
+          },
+          "240": {
+            "price": 60202.295,
+            "observed_at": "2026-12-01T22:25:26.822181+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3299
           }
         }
       }
@@ -245365,370 +245647,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 77.56,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "5888eefbe8b56b4c87ca",
-    "title": "What to Look Out for in Economic Data This Week (November 23-27) - Kiplinger",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-25T16:59:16+00:00",
-    "detected_at": "2026-11-26T09:45:26.821010+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 1006.2,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 1006.18,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "d098794ccc8cab22419d",
-    "title": "Washington’s Crypto Policy Showdown: 3 Battles to Watch, Including the Bitcoin Reserve Bill - CryptoPotato",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUjRkb19yZGV3WEIwdEtmNGI2MTQ5bGtnY2pWX1RwUlJ2eWpWS0xUQWRrUUdYMHAwWGlteXVycGdKUjRHRkRjbFE3MXJnMXc3R0ZFdVdRT0Y3NXFvRVhtdVdQSmxwc2NKTm1EZ3JUZEVCQUwxUzV6eVRrSGRiN2dzbjhJQ3ZReFgtQUd2ZU1GbDNidFJzRFJBQm9HaGJxSHhlbS1YQzYzZldkazc5dHlTZ2g3WDg?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-26T08:05:00+00:00",
-    "detected_at": "2026-11-26T09:40:30.364462+00:00",
-    "assets": [
-      "BTC"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": "BTC",
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "single_headline_asset",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_clear_catalyst",
-    "detection_delay_minutes": 95.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 95.51,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "BTC",
-        "ETH",
-        "SOL"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 60824.985,
-          "observed_at": "2026-11-26T09:40:31.377670+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "ETH": {
-          "price": 1701.965,
-          "observed_at": "2026-11-26T09:40:31.539521+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "SOL": {
-          "price": 71.055,
-          "observed_at": "2026-11-26T09:40:31.722956+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 4.98,
-          "observed_at": "2026-11-26T09:45:30.316621+00:00",
-          "returns_pct": {
-            "BTC": 0.0722,
-            "ETH": 0.0253,
-            "SOL": 0.0563
-          },
-          "asset_elapsed_min": {
-            "BTC": 4.9652,
-            "ETH": 4.9678,
-            "SOL": 4.9725
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 3,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 15.05,
-          "observed_at": "2026-11-26T09:55:34.626993+00:00",
-          "returns_pct": {
-            "BTC": 0.0704,
-            "ETH": -0.0071,
-            "SOL": -0.0633
-          },
-          "asset_elapsed_min": {
-            "BTC": 15.0465,
-            "ETH": 15.0463,
-            "SOL": 15.0465
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 2,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.03,
-          "observed_at": "2026-11-26T10:40:33.336235+00:00",
-          "returns_pct": {
-            "BTC": -0.4146,
-            "ETH": -0.4069,
-            "SOL": -0.4363
-          },
-          "asset_elapsed_min": {
-            "BTC": 60.0242,
-            "ETH": 60.0241,
-            "SOL": 60.0243
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 3,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {
-      "BTC": {
-        "baseline": {
-          "price": 60824.985,
-          "observed_at": "2026-11-26T09:40:31.377670+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "followups": {
-          "15": {
-            "price": 60867.785,
-            "observed_at": "2026-11-26T09:55:34.164960+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": 0.0704
-          },
-          "60": {
-            "price": 60572.795,
-            "observed_at": "2026-11-26T10:40:32.830523+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": -0.4146
-          },
-          "240": {
-            "price": 60818.065,
-            "observed_at": "2026-11-26T13:45:34.710226+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": -0.0114
-          }
-        }
-      }
-    }
-  },
-  {
-    "id": "bd78ed92cc1a11f66c06",
-    "title": "Index Reshuffle Puts Hyperliquid’s HYPE in Franklin’s EZPZ Crypto ETF on Dec. 1 - unchainedcrypto.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGhHWnN3TXRlSWM5MXRURHBfUWI4VWhOZFBWemJEYWdBR3BtUjFnc1lPZzFIcC1zN1Vtc1dTNGwwbHBvZGg3cTJBTTlING9WdC03SlZ3T3dyYVNpd1M1YmR0b1g2OG5mSElwWWJCa0NRd1g5NGZZMnVQQ2hpdkdyaEhWOEEyZkRtSWg0dW9Nb1BNQjBEMjlXekpteDdyWGJVRDhNLXJ2LXM?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-26T09:15:00+00:00",
-    "detected_at": "2026-11-26T09:35:26.978946+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 20.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 20.45,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "d26462756728181e6a64",
-    "title": "Turkish Lira: Reserve strain points to faster TRY losses – Commerzbank - FXStreet",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHJsb3RVd0xXQjBBTGxaNEVHa3RGbGNSWWM3STh4bUxZWWhTXzBydjVuUTgzQzlaMXA3UmZaMDQ4S0ZiTDRvU0pOVE5EOVExWTczSV8wdExyU3ZyelRFVEZBN19ZQ1RPMkpsNXRTbzdNdVZaOUJ2V2tMUjZ2SWxucEJVeUJuWUx5dGRoVUd3Z1lEa3YyQ0FGWjdhZV9Ld19KaGM2dWFRRXJaOGxnMGFn?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-26T09:16:36+00:00",
-    "detected_at": "2026-11-26T09:35:26.543774+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 18.8,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 18.84,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
