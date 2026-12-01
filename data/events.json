@@ -1,5 +1,99 @@
 [
   {
+    "id": "d708bc6c35ba2a2ceeaa",
+    "title": "EU reportedly set to name Amazon and Microsoft cloud units as gatekeepers - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZW91eUxubjdSN0xPSGFVYkpISDBzZ01jVDFkMml0NC03TnBVbE9RcktLa0d4bG9QQWdaeHIySzdval9qR0VQNThidU9RNEdaMGVLZ0VucU42bU96WUNMa3dwc0k4Y0UtLWpMclFZcWljNjVkdzJYeg?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-01T01:53:40+00:00",
+    "detected_at": "2026-12-01T02:35:35.135060+00:00",
+    "assets": [
+      "MSFT"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "MSFT",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "MSFT": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 41.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 41.92,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "MSFT",
+        "XLK",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "MSFT": {
+        "baseline": {
+          "price": 487.2,
+          "observed_at": "2026-12-01T02:35:38.210274+00:00",
+          "quote_at": "2026-11-30T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 658.15,
+          "observed_at": "2026-12-01T02:35:38.401700+00:00",
+          "quote_at": "2026-11-30T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "21953bf4c3ff2f576ec6",
     "title": "Crypto Exchanges Embrace Cold Storage as 2026 Hack Losses Mount - Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBReEtnbm9nbEhCVEpQV0RJXzcteHJoVVdwUVlUZ09LU25UaVYxdGtYQ1QwYks3YUc0eVNRMnRxV2xUeXB2V3lYYm41M1I1c3NESVVMVlZlbWZSWE1rdTJpcTJEX1gzMk45Vko4OURtcHNqd0pZS2tpb1ZWV1RJWm1qbWFDWHhkQUNSdko1OUJvbmRmSnJxT3Q4Yw?oc=5",
@@ -93,7 +187,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.01,
+          "observed_at": "2026-12-01T02:35:38.829109+00:00",
+          "returns_pct": {
+            "BTC": -0.0536,
+            "ETH": -0.0474,
+            "SOL": -0.2512
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.993,
+            "ETH": 4.993,
+            "SOL": 4.9947
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -237113,44 +237228,6 @@
       },
       "detection_delay_eligible": false
     },
-    "price_reactions": {}
-  },
-  {
-    "id": "8d4bca8433e94b0a73fe",
-    "title": "Ukraine passes crypto legalization bill with new tax and licensing rules - Crypto News",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHd6dFRiWWJ2TU91TUxLMUlCc2picXRwVDQyUWozZFgtNnN1X0tPeU5wODIwMUxCLUpsMl81bTNrZmlKbzBzNFlQWXR5OVZvMkROYmNtcXB0NW9XWlZOR1RyczRLQ1dBS1lhaVBmeTZrT0pYTUpOWlRaSVVTSWhJd1prNEw4R0RrNy1uYkVNalRCcFZ6eXdidg?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-25T10:45:40+00:00",
-    "detected_at": "2026-11-25T12:00:39.105162+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 75.0,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "alert_status": "below_threshold",
     "price_reactions": {}
   }
 ]
