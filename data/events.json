@@ -1,5 +1,118 @@
 [
   {
+    "id": "f69b783102e1378e6d68",
+    "title": "Standard Chartered Says Bitcoin Is Getting Very Close to a Bottom - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2dVNUcwR2pJVmJqZGRBS3FuSGIwNmNGWUpJUWg2czlJR1BQUHJRYV83UkZ2ZU13VzIxM0JxUlRPcG5BLV9uUUFGMjdXTi04V0xaY19nUVphNVFKc2RDNlhSMnJxT1o5VHdVSTdKX3ByU2VDbW80MTlmM1hmTzVuOVBVRDg1cEI4bVVZOXc4czhtYUpDQlY1bVl5MHVxQ05HLVQxbVo5Z0R2ZVFCOVh6a29PWkp1Q3JodFRQQ3M1YzVuZw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-01T15:31:00+00:00",
+    "detected_at": "2026-12-01T16:20:33.150932+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 49.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 49.55,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 60846.455,
+          "observed_at": "2026-12-01T16:20:34.730375+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1693.175,
+          "observed_at": "2026-12-01T16:20:35.167277+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 73.17,
+          "observed_at": "2026-12-01T16:20:35.446626+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 60846.455,
+          "observed_at": "2026-12-01T16:20:34.730375+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "7a336c99c583225f4a2b",
     "title": "Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral - 24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUl3RmFwZllQeURlNTlIa2hsRm1LZHNzbU9uYUw3Y2VBYTg4ZkotU1RmLTQ2WnB0LXhzYjhMb3JXQTR6RmlBcy1NRld5S0RjMWNnM3ctdWZwc2xnM0JQMnF0RGoxWkEyRFhpVXhjS2Zsc1g4ckV4TVNPTHpRRjdGSWlSR2dRbTJndVpTWlltNW9EZHcyNk5IX3I0azlTUVlsZnVLSU0xRm8xS0hCLXJWRk1vOFFwNTRzVF84emFLSW5WTGQyaFpDeVZnMGM?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.0,
+          "observed_at": "2026-12-01T16:20:35.630696+00:00",
+          "returns_pct": {
+            "BTC": -0.0323,
+            "ETH": -0.0431,
+            "SOL": -0.116
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9874,
+            "ETH": 4.9891,
+            "SOL": 4.9828
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -327,6 +461,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.07,
+          "observed_at": "2026-12-01T16:20:35.630750+00:00",
+          "returns_pct": {
+            "BTC": -0.3116,
+            "ETH": -0.4448,
+            "SOL": -0.3744
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0539,
+            "ETH": 15.0567,
+            "SOL": 15.0493
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -343,7 +497,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60846.455,
+            "observed_at": "2026-12-01T16:20:34.730375+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3116
+          }
+        }
       }
     }
   },
@@ -460,6 +626,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.07,
+          "observed_at": "2026-12-01T16:20:35.630792+00:00",
+          "returns_pct": {
+            "BTC": -0.3116,
+            "ETH": -0.4448,
+            "SOL": -0.3744
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0539,
+            "ETH": 15.0567,
+            "SOL": 15.0493
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -476,7 +662,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60846.455,
+            "observed_at": "2026-12-01T16:20:34.730375+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3116
+          }
+        }
       }
     }
   },
@@ -243027,56 +243225,5 @@
         }
       }
     }
-  },
-  {
-    "id": "f90fc702a2f742f1c706",
-    "title": "Sens. Warren, Van Hollen lead push to scrap SEC's Regulation Crypto and innovation exemption - The Block",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMjR0X1BpMG9rcWFYX1kyM0pGMzNVWjM1eWFEYUJxRkFEQzFHanhmX2JNZnlqZXlRV2kzekNMYWZUdXUxN3JUZ1NMMmhWc3VWMmtDVFVaeEJQZVg5bGN0Z1J6WUxURGxwd3RERUFmTjA3TVUyWW0tQVZ5V1hKS1JDY1lJTGV1U0NKZmhnU1lUbG5oSGR3VGlCcHRqZXJNaWpmTGt3Q2lIMVgwYm9UYmx5VDItTi1WNGVzcEdlNHp1UXZPSnd6c1QwTUdYOW94eTA?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-25T22:20:00+00:00",
-    "detected_at": "2026-11-25T22:25:26.547244+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 5.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 5.44,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
