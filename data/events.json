@@ -1,5 +1,109 @@
 [
   {
+    "id": "130dc08192208ffb3448",
+    "title": "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzI1c05FUkJXUHVkT1JrRmptMDV5WlZBWlZmSHBiRnNVakpZWUI4NTViYXdTbnJyblg2TmwzWVlMbFUzQjg3a3FJZHNuR3F3cUtsbmRvblFYbGpDY0tlYlJqUnpYWDVRREpXWTA0NkZFa3AzcmVHNncwdXlTcks2UThfT2c5N0Y0TXN3Y3hFSE5HQnBQUDRTaEtKUlZ1bDV3YXRycjFwSHV5YmM?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-01T12:47:00+00:00",
+    "detected_at": "2026-12-01T12:55:37.863211+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 8.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 8.63,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 61252.225,
+          "observed_at": "2026-12-01T12:55:38.650797+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 103.91,
+          "observed_at": "2026-12-01T12:55:38.696989+00:00",
+          "quote_at": "2026-11-30T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 732.92,
+          "observed_at": "2026-12-01T12:55:39.270573+00:00",
+          "quote_at": "2026-11-30T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "d3829fd95955b0e2eda3",
     "title": "Coinbase CEO Says Bitcoin Can Hit $400,000 by 2030 - Benzinga",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc05hY2hJQVN3U3VuUXRqMnhlcEFxYm52UXUxWWxhVnZMRmRnTjh2T2tBOE1pVGdYZzlWTjlHaTM0V1lqNi1PZnRxZjRIUFR2cHBZOXAtZmRXdnBqTzdOem1NR0NKb1AwV25KOWo1SFd1cWU3Nno1UjlHUFItdnViYm96bDFxT3dTQk9hN3RpRnB4dl9kb1hCN1ZBZWZBN19XdWlzUHlOMkpDZHFPNTl3?oc=5",
@@ -271,6 +375,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-01T12:55:39.378293+00:00",
+          "returns_pct": {
+            "BTC": 0.181,
+            "ETH": 0.2907,
+            "SOL": 0.1558
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0143,
+            "ETH": 15.0156,
+            "SOL": 15.0162
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -287,7 +411,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 61252.225,
+            "observed_at": "2026-12-01T12:55:38.650797+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.181
+          }
+        }
       }
     }
   },
@@ -1981,6 +2117,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.08,
+          "observed_at": "2026-12-01T12:55:39.378425+00:00",
+          "returns_pct": {
+            "BTC": 0.1392,
+            "ETH": 0.6131,
+            "SOL": 0.4825
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0696,
+            "ETH": 60.0673,
+            "SOL": 60.0637
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -2008,6 +2164,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0428
+          },
+          "60": {
+            "price": 61252.225,
+            "observed_at": "2026-12-01T12:55:38.650797+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1392
           }
         }
       }
@@ -2146,6 +2313,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.08,
+          "observed_at": "2026-12-01T12:55:39.378467+00:00",
+          "returns_pct": {
+            "ETH": 0.6131,
+            "BTC": 0.1392,
+            "SOL": 0.4825
+          },
+          "asset_elapsed_min": {
+            "ETH": 60.0673,
+            "BTC": 60.0696,
+            "SOL": 60.0637
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.4739,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -2175,6 +2362,19 @@
             "change_pct": 0.1051,
             "benchmark_return_pct": 0.0428,
             "excess_return_pct": 0.0623
+          },
+          "60": {
+            "price": 1718.23,
+            "observed_at": "2026-12-01T12:55:38.835194+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.6131,
+            "benchmark_return_pct": 0.1392,
+            "excess_return_pct": 0.4739
           }
         },
         "benchmark_asset": "BTC",
@@ -2422,6 +2622,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0637
+          },
+          "60": {
+            "price": 61252.225,
+            "observed_at": "2026-12-01T12:55:38.650797+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1601
           }
         }
       }
@@ -2607,6 +2818,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0637
+          },
+          "60": {
+            "price": 61252.225,
+            "observed_at": "2026-12-01T12:55:38.650797+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1601
           }
         }
       }
@@ -238875,44 +239097,6 @@
     "hypothesis_direction": null,
     "hypothesis_status": "no_primary_asset",
     "detection_delay_minutes": 86.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "db08d94c6471cf94ea0e",
-    "title": "Stock market futures fall as AI worries and inflation weigh on Wall Street - JournalArta",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDhzYjVnTFJRSjZib1FNZFBhMXo2cjJpcUZGbVltaktpeE01b2xyUTEtUm1meFF5a0JGQkhXT2JqeWlFSFIycDA3TzhWazdsMnZuZ2RibThwck5EVFJjZ25leDZXdXZNWm9SUW5mdHNuaE4xek9OcC1qNGlESEdJT09hWjBXN0x6a2tuSWNIaDBxREtONThSeWxHMzNRdFNKUXBtWm1LcHcxUHhYdktaOTVoMA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-25T16:51:19+00:00",
-    "detected_at": "2026-11-25T17:50:31.503298+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 59.2,
     "freshness_status": "fresh",
     "source_tier": "aggregated_unverified",
     "source_domain": "news.google.com",
