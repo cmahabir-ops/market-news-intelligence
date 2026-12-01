@@ -1,5 +1,118 @@
 [
   {
+    "id": "73d9d16c7e725d3b85df",
+    "title": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures - The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamRaeUNDNlJPUlYyVFg3ZmJTNWYzOGpWS2R1cEx1bTVPdE9YR0dmRnExVHJNX3hkekdnYUFMZ09UWnNQQ04wTVJnemM2Tkdib21lMTMtN3hxWV9tVkpJRWhGSWpfc3pWblBrN0ppUC1ic3Z3NzdtbkpTd05WUUpWV3pRVnF2OU5HYnNmWnVaRVRLd1RfV1FLSg?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-01T02:43:12+00:00",
+    "detected_at": "2026-12-01T08:45:35.874486+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 362.4,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 362.4,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 60741.225,
+          "observed_at": "2026-12-01T08:45:36.498655+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1698.355,
+          "observed_at": "2026-12-01T08:45:36.607926+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 73.205,
+          "observed_at": "2026-12-01T08:45:36.815645+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 60741.225,
+          "observed_at": "2026-12-01T08:45:36.498655+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "b5f83ababd9900936cdd",
     "title": "CRO Price Prediction: $0.039 Price Puts Cronos and Ult in Focus - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnZzODRqLTVMMjJnZFk3bXk1eU1IYzVrSVZKZUxkcERqRmNFcVlHLUNnTXVkZWFNUFpsdVNUOVRMT1dvWkx4YmthdGhpTXNKb3hqMURfai1qWWRzNTU0LUtsUGNSMld6a2ViZm94X3RMdnhhMk1VcmY0a2dxYzM1LTlwNUNyb25kUHNzd184dnlsR19fQ2FsWm9ubUVSSG5wblBvZjNCWDg5dw?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.11,
+          "observed_at": "2026-12-01T08:45:37.049850+00:00",
+          "returns_pct": {
+            "BTC": -0.0048,
+            "ETH": -0.0171,
+            "SOL": 0.082
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0961,
+            "ETH": 5.0953,
+            "SOL": 5.0933
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -219,6 +353,26 @@
             "BTC": 4.8791,
             "ETH": 4.883,
             "SOL": 4.8847
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.95,
+          "observed_at": "2026-12-01T08:45:37.049893+00:00",
+          "returns_pct": {
+            "BTC": 0.289,
+            "ETH": 0.332,
+            "SOL": 0.3702
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9434,
+            "ETH": 14.9433,
+            "SOL": 14.9424
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -394,7 +548,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60741.225,
+            "observed_at": "2026-12-01T08:45:36.498655+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3419
+          }
+        }
       }
     }
   },
@@ -2201,6 +2367,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0644
+          },
+          "60": {
+            "price": 60741.225,
+            "observed_at": "2026-12-01T08:45:36.498655+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2232
           }
         }
       }
@@ -7154,6 +7331,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.2519
+          },
+          "240": {
+            "price": 60741.225,
+            "observed_at": "2026-12-01T08:45:36.498655+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5981
           }
         }
       }
@@ -239172,43 +239360,5 @@
     "alert_delivered_at": "2026-11-25T14:55:28.819613+00:00",
     "alert_last_attempt_at": "2026-11-25T14:55:28.819628+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "0dac65c29475c3ef9d0c",
-    "title": "Franklin Templeton adds HYPE to crypto index ETF starting Dec. 1 - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnNfV3MxeVpERFlleWFuTVNmSUtqdnJJb19mLVliM3dFelo4WWNvem9IQXNyc2xoOFF2a0xkT2J2dVlpZWp4LUtTWWYzSmo0U3d1TGJnZFVfc2thQmZRTDhfTnhyN1RYbW01eS05dFBQMGNGa3RjaVlSZlBTelltQUhGdEdQY1FJdXRoOTNUX2xKdk5vMWdJd0Y2Wm9qdHZRSlNMcl9vQy1Yd3o5Tjk4SFd6c1YxbHNKR2ZveHFyZHpPZ3JjbEpj?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-25T13:29:28+00:00",
-    "detected_at": "2026-11-25T14:50:31.735451+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 81.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
