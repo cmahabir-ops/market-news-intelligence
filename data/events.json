@@ -1,5 +1,69 @@
 [
   {
+    "id": "7c136c0a3deb3b34d7ab",
+    "title": "Nasdaq 100 Rises 1.69% to 27,523.77 as Nvidia, AMD and Other AI Stocks Extend Wall Street Recovery - Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-02T04:17:17+00:00",
+    "detected_at": "2026-12-02T04:50:39.346735+00:00",
+    "assets": [
+      "NVDA",
+      "AMD"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [
+      "NVDA",
+      "AMD"
+    ],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks",
+      "AMD": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 33.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 33.37,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "price_reactions": {},
+    "alert_delivered_at": "2026-12-02T04:50:43.148850+00:00",
+    "alert_last_attempt_at": "2026-12-02T04:50:43.148866+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "e4d280eaf7e714f581d2",
     "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - Mitrade",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGJJNEtEU3N1bVpjaDB4Q2pTUlFocURZQ1dKUEdrUDRteFpJWkZ4Ym1iOUdYdHB6NXJFeU9PWkZCWldUNzhjR09kcDNKZmpNNmxYbWdEaXFiUWhsTVd2b1N5d19vYXNZTWpDRlBfSENPbGI4ZDRTMm0wM3JMZk1kMmJ4aw?oc=5",
@@ -314,6 +378,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.23,
+          "observed_at": "2026-12-02T04:50:42.578319+00:00",
+          "returns_pct": {
+            "BTC": -0.088,
+            "ETH": -0.1739,
+            "SOL": -0.1923
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.2148,
+            "ETH": 15.2141,
+            "SOL": 15.2125
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -330,7 +414,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 60110.375,
+            "observed_at": "2026-12-02T04:50:41.644699+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.088
+          }
+        }
       }
     }
   },
@@ -420,6 +516,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 5.1677
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.23,
+          "observed_at": "2026-12-02T04:50:42.578370+00:00",
+          "returns_pct": {
+            "BTC": -0.088
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.2148
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -3167,6 +3279,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1546
+          },
+          "240": {
+            "price": 60110.375,
+            "observed_at": "2026-12-02T04:50:41.644699+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.7922
           }
         }
       }
@@ -245584,57 +245707,5 @@
         }
       }
     }
-  },
-  {
-    "id": "70e2096bc3c4b05a5766",
-    "title": "154 tax returns involving cryptocurrency were filed in the Odesa region - Інтент",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUTRoa3B4aDNDdGNKN05tZ2VPOGxzNjFlWWdGclJlOVIza1ZJVmlHZV90TXBtTTBEMDNPRlN0LTEyOVpqOExtNVJ6OWZ2ejdoc3VQUnpuSW1Fa3hqYTFHTG1QY2lZYUYyT1RwQ1lxbi13VXFKMlMteUwtMHlfXzhtdXkyWU1HWHdza1c5ZUc2SE9MZ3phbUswZ2hlWEdBZUc1M3Uyc3NTa293c1JPaEJCOXdiWjd0dkYtV0V0YzNaYnBFZDNLYmtES2hnN1cwVjl3Yk5QSmJ6Sjc4N2hlZ09jenNzZi1UV3dCSXc?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-26T11:44:00+00:00",
-    "detected_at": "2026-11-26T12:20:34.766400+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 36.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 36.58,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
