@@ -216,6 +216,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.93,
+          "observed_at": "2026-12-02T19:15:38.355223+00:00",
+          "returns_pct": {
+            "BTC": 0.5318,
+            "ETH": 0.5794,
+            "SOL": 0.7157
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.911,
+            "ETH": 14.9132,
+            "SOL": 14.9168
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -347,6 +367,26 @@
           },
           "benchmark": "BTC",
           "primary_excess_return_pct": -0.009,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.93,
+          "observed_at": "2026-12-02T19:15:38.355286+00:00",
+          "returns_pct": {
+            "ETH": 0.5794,
+            "BTC": 0.5318,
+            "SOL": 0.7157
+          },
+          "asset_elapsed_min": {
+            "ETH": 14.9132,
+            "BTC": 14.911,
+            "SOL": 14.9168
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0476,
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
@@ -582,7 +622,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1672.68,
+            "observed_at": "2026-12-02T19:15:37.417891+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4718,
+            "benchmark_return_pct": 0.3898,
+            "excess_return_pct": 0.082
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 59415.465,
@@ -1750,6 +1804,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.07,
+          "observed_at": "2026-12-02T19:15:38.355372+00:00",
+          "returns_pct": {
+            "BTC": 0.4161,
+            "ETH": 0.4643,
+            "SOL": 0.6388
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0462,
+            "ETH": 60.0495,
+            "SOL": 60.0533
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1777,6 +1851,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.0078
+          },
+          "60": {
+            "price": 59647.065,
+            "observed_at": "2026-12-02T19:15:37.106986+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4161
           }
         }
       }
