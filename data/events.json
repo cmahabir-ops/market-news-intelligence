@@ -1,5 +1,117 @@
 [
   {
+    "id": "246e9738c277f21750df",
+    "title": "This Bitcoin Indicator Marked the 9 Past Bottoms—Now It's 'Time for Number 10' - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0N4NDh3N3VjQ2RzLWpydTdwaDl5bzQtT0RBd3pGSEZkSUM4SVYzSzhPN2daUzZ0UXhnZUcwWm9TX3VBTDBZdC1DU0R0ZE8xRDh5UWFSSHVsSVhqSk9Kek9MNWJ0Wm9OMHRQNWNIWHB3WXZCd2xyUXJHc2IxT2c5RGFJWHNiYkdiZFhnd20tNUtNZlJXbjkyRmpBa0JoWFdQajhqMHk1VTJULTMwUVE2QkxrQjVlQ25fSUJReFIyVEZ1SEJHcXAwQzNsazdtMUw5ZUFn?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-02T17:49:35+00:00",
+    "detected_at": "2026-12-02T17:55:25.960590+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.85,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 59454.115,
+          "observed_at": "2026-12-02T17:55:27.972225+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1665.865,
+          "observed_at": "2026-12-02T17:55:28.196887+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 72.095,
+          "observed_at": "2026-12-02T17:55:28.566000+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 59454.115,
+          "observed_at": "2026-12-02T17:55:27.972225+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "c357aff349ebc225a35f",
     "title": "Ethereum Researcher Flags AI as Bigger Threat Than Quantum to Crypto: Zcash Theft Could Go Unnoticed - BigGo Finance",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aVmtUZk51d1VHNi1xS0s5U3lRRE9faHMxU0lyNUE4UmpyOFZXQV9fa0liZmNiaWR3TDIwYzVwYUxJVlpqQXVCLWRTRGtIakp1ajZhTk9CbFJDY2tCREhRdUlibTZEbVlJLVNXcm9EU1R0N21ENXc?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.9,
+          "observed_at": "2026-12-02T17:55:28.980031+00:00",
+          "returns_pct": {
+            "ETH": -0.0507,
+            "BTC": -0.0117,
+            "SOL": -0.0624
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.889,
+            "BTC": 4.8879,
+            "SOL": 4.8907
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.039,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -217,7 +350,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.9,
+          "observed_at": "2026-12-02T17:55:28.980071+00:00",
+          "returns_pct": {
+            "BTC": -0.0117,
+            "ETH": -0.0507,
+            "SOL": -0.0624
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8879,
+            "ETH": 4.889,
+            "SOL": 4.8907
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -3133,6 +3287,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.6081
+          },
+          "60": {
+            "price": 59454.115,
+            "observed_at": "2026-12-02T17:55:27.972225+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.6542
           }
         }
       }
@@ -3319,6 +3484,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.6081
+          },
+          "60": {
+            "price": 59454.115,
+            "observed_at": "2026-12-02T17:55:27.972225+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.6542
           }
         }
       }
@@ -3504,6 +3680,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.6081
+          },
+          "60": {
+            "price": 59454.115,
+            "observed_at": "2026-12-02T17:55:27.972225+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.6542
           }
         }
       }
@@ -13441,6 +13628,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.0566
+          },
+          "240": {
+            "price": 59454.115,
+            "observed_at": "2026-12-02T17:55:27.972225+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.4743
           }
         }
       }
@@ -247275,58 +247473,6 @@
       "review_candidate": false,
       "exclusions": [
         "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "e6ce065012d0d1ab4949",
-    "title": "Binance Hack: More Than $600 Million in Stolen Funds Passed Through THORChain - Kriptofoni",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01T1dQTWRaTDFnUm5YV24wYkRITWxxNlRkQnBNT1h4RF9zZ1ZacE1ndWVGQUx1ZFQxS2M4dzdJOWFoY2VXUGlBTDdubW1ZU0J2RGVlU0c3Ym41cWdCeGJoQkZVTWFuZGsyVWpzWFF4d1k4YWc?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-27T04:10:03+00:00",
-    "detected_at": "2026-11-27T05:05:29.882077+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Potentially bearish",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 55.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 55.45,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
         "original_source_unverified"
       ],
       "forecast_ready": false
