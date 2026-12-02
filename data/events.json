@@ -1,5 +1,117 @@
 [
   {
+    "id": "baf83a6f5cb281d379ae",
+    "title": "Bitcoin gets new protection against quantum attacks with Fireblocks launch - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0d5UGRVYVdlZVFtbHZtRTlXZVNkNTdBSi1yUGYyU09lbTNUdnRPbm9GMTlFMThnOGE4b1EzTUhIREZoS2tWX3RrRVlkcUthbWVKMXBPcFdkejhPRmIxLUxkeUtobjh0UGZubHZVSEhDYlp4RXpVLTB6bGprOWx1cm1scmk2akNrSWdGeEJhaUxHRnlEakw5TThIbw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-02T07:06:00+00:00",
+    "detected_at": "2026-12-02T07:10:27.346933+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 4.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 4.46,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 59624.915,
+          "observed_at": "2026-12-02T07:10:29.417735+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1661.025,
+          "observed_at": "2026-12-02T07:10:29.652303+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 72.21,
+          "observed_at": "2026-12-02T07:10:30.067968+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 59624.915,
+          "observed_at": "2026-12-02T07:10:29.417735+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d501e78cddc668d24adb",
     "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OX0hMYlA5TGNvM0c2LU1ZV2drWnU4M3NoZ0JBQ25HbHZzUi1ydE1iQ1RpLWxEWjZoOEVSY1NmOEJXd2tEazVSbzg1Qi1iU3B4R3VOTXFydlQ?oc=5",
@@ -228,6 +340,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-02T07:10:30.412304+00:00",
+          "returns_pct": {
+            "BTC": -0.4219,
+            "ETH": -0.4167,
+            "SOL": -0.2693
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0296,
+            "ETH": 15.0314,
+            "SOL": 15.0347
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -244,7 +376,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 59624.915,
+            "observed_at": "2026-12-02T07:10:29.417735+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.4219
+          }
+        }
       }
     }
   },
@@ -361,6 +505,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-02T07:10:30.412352+00:00",
+          "returns_pct": {
+            "BTC": -0.4219,
+            "ETH": -0.4167,
+            "SOL": -0.2693
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0296,
+            "ETH": 15.0314,
+            "SOL": 15.0347
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -377,7 +541,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 59624.915,
+            "observed_at": "2026-12-02T07:10:29.417735+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.4219
+          }
+        }
       }
     }
   },
@@ -245588,57 +245764,5 @@
         }
       }
     }
-  },
-  {
-    "id": "26acb7dbfeed714a33fd",
-    "title": "Stocks Could Rebound Sooner Despite AI Selloff - Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkdyNDZqSmV6aVRvSVF0cGc5aDlVdDE2dmUxUVFSb3V6ZUxzVUFWZV9mdzRnTEFDaWJ0SmV6dzJmNlJ1aGRtNm9ydWpGbzZJX3hqRmUwOFYwWVJoQ2daM09vb1NlMXdzYnVrTGtsOGtfSi1ZdTdKcXhISDNoR2xPWjhDajdFUFF6dGxJNg?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-26T12:31:50+00:00",
-    "detected_at": "2026-11-26T13:20:30.541899+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 48.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 48.68,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
