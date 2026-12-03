@@ -1,5 +1,118 @@
 [
   {
+    "id": "7eca8d5af925e2786b42",
+    "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWTR5a0VTOFZoR3Rud3d2M1gwNkIzbzNWbExucDdoQzUtWFNYT0licHFNaTVsRm1pZ1NKNEdvbXRndjZiWmQ4azAzTTR5SHBZQVljVXNIblZDZi1JajViN2g1ZGdjMGVibW9UV2lTY1otSTlYMlZqVlRFRG5qeGlwYWM0TmlTR3h4bktpaGM1M0t3aUNFRjF2THFtdjg3a0tnZEpfQ1NMUHFFRUhMYUR3TEFmWHhZSy0tdzFWeVNBTGJ0RURudmZVZkd4eUZ4Zw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-03T05:14:43+00:00",
+    "detected_at": "2026-12-03T05:25:27.704417+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 10.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 10.75,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 57879.835,
+          "observed_at": "2026-12-03T05:25:29.711425+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1623.455,
+          "observed_at": "2026-12-03T05:25:29.990913+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 69.33,
+          "observed_at": "2026-12-03T05:25:30.367823+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 57879.835,
+          "observed_at": "2026-12-03T05:25:29.711425+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "573c532bf5b72638b30c",
     "title": "Dogecoin tests $0.06 supply zone as short liquidations build - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OLUswTm5DWWJTVUtYUGNzOVI3bm5uS3BwVXBTalVscHJwVEdKcjhlMWJmWXdpeXp3RjgyWUR0NnEtVmEtdm1RVmpuSnRJdW9xUzVQelBLaDI?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.96,
+          "observed_at": "2026-12-03T05:25:30.598024+00:00",
+          "returns_pct": {
+            "DOGE": -0.4731,
+            "BTC": -0.7386,
+            "ETH": -0.8498
+          },
+          "asset_elapsed_min": {
+            "DOGE": 4.9507,
+            "BTC": 4.9482,
+            "ETH": 4.9508
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.2655,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -285,6 +419,26 @@
             "BTC": 4.9533,
             "ETH": 4.9555,
             "SOL": 4.9586
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.91,
+          "observed_at": "2026-12-03T05:25:30.598072+00:00",
+          "returns_pct": {
+            "BTC": -1.3371,
+            "ETH": -1.3463,
+            "SOL": -1.7153
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.8932,
+            "ETH": 14.8952,
+            "SOL": 14.9005
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -863,6 +1017,26 @@
             "BTC": 14.9873,
             "ETH": 14.9868,
             "SOL": 14.9837
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.96,
+          "observed_at": "2026-12-03T05:25:30.598114+00:00",
+          "returns_pct": {
+            "BTC": -1.9474,
+            "ETH": -1.9348,
+            "SOL": -2.2695
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9469,
+            "ETH": 59.9471,
+            "SOL": 59.9489
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -248268,57 +248442,5 @@
     "alert_delivered_at": "2026-11-27T13:50:32.861842+00:00",
     "alert_last_attempt_at": "2026-11-27T13:50:32.861856+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "f6dea9444b53a7355507",
-    "title": "India central bank cuts reserve ratio requirement maintenance to 90% from 99% - marketscreener.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHNjWGpJQ1RnVVVMeTFGY0dJckphSFJkSWp4NFpDUFByeU1YVjlwTzA0Y2pTTTBld2lobUdsNUdKVXo3c0hHTFJ4dXMwbk9WMUNtVWphMUNvdXFlcWpyVEE5T21YNFhSSmkzXzVMZHRtX0VfcGdaMGhrTjdFYkxxVUVrMXRvbVVLSHlERnVKUTFRUk1mTjFTX185R1FqOHRzbnJrdV9wTGVibXBHaG1wZFNWTnA1aDd2RVA5NWZ5M0N0ZVlmV29N?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-27T11:58:18+00:00",
-    "detected_at": "2026-11-27T13:50:28.431137+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 112.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 112.17,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
