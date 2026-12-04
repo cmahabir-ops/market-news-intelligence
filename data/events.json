@@ -1,5 +1,118 @@
 [
   {
+    "id": "c90e0f1e417f440c3d05",
+    "title": "Mark Cuban crashes Elon Musk's Bitcoin joke with a reality check - Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHhHdm9pbUdHVUVrTm9uUjhSMGs4c00wV3F4NDVxY2x3UnJybGZRTVRwYUJDRDliVlExLVVBTFdwenk2ODNGQ05pUVdlQjJWdXAwVFBqNjlta1J1Wk5zS0pWNHV6ajg2VGtmVm91ZEVHMXBCRUVSeGFyQjhxTTFOcmcwd2E?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-04T01:30:00+00:00",
+    "detected_at": "2026-12-04T03:30:31.632188+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 120.5,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 120.53,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 52490.555,
+          "observed_at": "2026-12-04T03:30:33.652342+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1597.405,
+          "observed_at": "2026-12-04T03:30:33.965762+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 68.795,
+          "observed_at": "2026-12-04T03:30:34.527800+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 52490.555,
+          "observed_at": "2026-12-04T03:30:33.652342+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "82b0b8272a46aeb382dd",
     "title": "Bitcoin plunges as quantum fears wipe $200bn off crypto market in 24 hours - Nation Thailand",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUmZzeWRKR19zMnBlMmc5cWZqRzRuVlZ0UlZCZ29TZDk3VDJqcWlxZTE3dUNwczRMSFVJbFNtMVFEVmtCdGdXUHJVakVMQU5oRTJQN0trZXpGbkVZajZFZEJEMlRRTkJIOVdsYmEydTc?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.11,
+          "observed_at": "2026-12-04T03:30:34.827957+00:00",
+          "returns_pct": {
+            "BTC": 0.232,
+            "ETH": 0.2146,
+            "SOL": 0.4233
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0902,
+            "ETH": 5.0924,
+            "SOL": 5.0965
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -746,6 +880,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.95,
+          "observed_at": "2026-12-04T03:30:34.828037+00:00",
+          "returns_pct": {
+            "BTC": 0.7501,
+            "ETH": -0.0454,
+            "SOL": 0.5628
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.93,
+            "ETH": 59.9318,
+            "SOL": 59.938
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -254396,57 +254550,5 @@
         }
       }
     }
-  },
-  {
-    "id": "596117c50e7813639224",
-    "title": "Trump Family’s Cryptocurrency Projects Suffer Massive Collapse as Losses Exceed 99% - Kriptofoni",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNmV0YUVNejBIdTh2MG1YMWFyVVplejNCYlBHVGt4TWRJYVFFOWxNelJTajdwVFQ2WG8tQnpwMDh1VlRwUklVQlFUOUJ6bW5feXVzemowaGNJUU1uSXNxNVUxU09xY0pzZVVJdnk5d09UbnZoUHlHclJaV09yQVYwSnVn?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-28T20:12:00+00:00",
-    "detected_at": "2026-11-28T22:10:33.578946+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 118.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 118.56,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
