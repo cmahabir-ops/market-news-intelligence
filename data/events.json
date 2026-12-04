@@ -1,5 +1,56 @@
 [
   {
+    "id": "ae429659dd6ac75eb83e",
+    "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+    "source": "SEC Press Releases",
+    "published_at": "2026-12-04T11:47:02+00:00",
+    "detected_at": "2026-12-04T13:35:38.460588+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 108.6,
+    "freshness_status": "fresh",
+    "source_tier": "official_domain",
+    "source_domain": "sec.gov",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 108.61,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "f50108651f82a7e86000",
     "title": "Musk Says “Ur Btc Is Safe (for Now).” Bitcoin Fell 11% Anyway, and Strategy Carries the Risk - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcUtzM3k0SWk5WGZCWkdzTUdUUk02S1hPdHBwTXpRUmdrcGtZRGNNdHdGRjNmb2p4VWtXaE8tVUJxazdYMnRMUnFGX1l6MGozMzJqbTNheWgzbHFrNXJqM1pBM3NCeWRvZmd3RGlGVmRxblFDTVhhNnBNbXU4bmpfY1ZiSVpHOVUzNUlQVHJuQQ?oc=5",
@@ -93,7 +144,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-04T13:35:39.807429+00:00",
+          "returns_pct": {
+            "BTC": -0.2457,
+            "ETH": -0.2585,
+            "SOL": -0.4675
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0165,
+            "ETH": 5.0131,
+            "SOL": 5.0089
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -206,7 +278,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-04T13:35:39.807500+00:00",
+          "returns_pct": {
+            "BTC": -0.2457,
+            "ETH": -0.2585,
+            "SOL": -0.4675
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0165,
+            "ETH": 5.0131,
+            "SOL": 5.0089
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1823,6 +1916,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.13,
+          "observed_at": "2026-12-04T13:35:39.807681+00:00",
+          "returns_pct": {
+            "ETH": 0.2206,
+            "BTC": 0.3938,
+            "SOL": -0.6996
+          },
+          "asset_elapsed_min": {
+            "ETH": 60.1177,
+            "BTC": 60.1212,
+            "SOL": 60.1145
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.1732,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1852,6 +1965,19 @@
             "change_pct": -0.0676,
             "benchmark_return_pct": 0.1141,
             "excess_return_pct": -0.1817
+          },
+          "60": {
+            "price": 1585.8,
+            "observed_at": "2026-12-04T13:35:39.496793+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2206,
+            "benchmark_return_pct": 0.3938,
+            "excess_return_pct": -0.1732
           }
         },
         "benchmark_asset": "BTC",
@@ -2005,6 +2131,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.13,
+          "observed_at": "2026-12-04T13:35:39.807720+00:00",
+          "returns_pct": {
+            "BTC": 0.3938,
+            "ETH": 0.2206,
+            "SOL": -0.6996
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1212,
+            "ETH": 60.1177,
+            "SOL": 60.1145
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2032,6 +2178,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1141
+          },
+          "60": {
+            "price": 52182.725,
+            "observed_at": "2026-12-04T13:35:39.352249+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3938
           }
         }
       }
@@ -6973,6 +7130,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.2263
+          },
+          "240": {
+            "price": 52182.725,
+            "observed_at": "2026-12-04T13:35:39.352249+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7847
           }
         }
       }
@@ -7169,6 +7337,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.2263
+          },
+          "240": {
+            "price": 52182.725,
+            "observed_at": "2026-12-04T13:35:39.352249+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7847
           }
         }
       }
@@ -7366,6 +7545,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.2263
+          },
+          "240": {
+            "price": 52182.725,
+            "observed_at": "2026-12-04T13:35:39.352249+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7847
           }
         }
       }
@@ -7564,6 +7754,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.2263
+          },
+          "240": {
+            "price": 52182.725,
+            "observed_at": "2026-12-04T13:35:39.352249+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7847
           }
         }
       }
@@ -256997,58 +257198,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 875.37,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "0a2f0d44235ce9be0789",
-    "title": "U.S. stock futures rise ahead of shortened post-Thanksgiving session - JournalArta",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQWRVbkxCa2c1VWc2enpid1ZTWlBMZWx5LUIwRWdzY0o4SlNfdkZzc0kxem83TTRKRGVNVGt2UmUzVDBFUGNxVDJUWDBQbHBTSG5jcnBoLVp4UDFNNkdHaEFvRkVKSHNKMFUyVUMweGZjVzFfT2VCQVpQdEY4SjYza0VKaVAtckV1YmFBR0dLSXJCbC1ybHRwVjE2S1VBeWZwYUQ0LWx1bWh4dw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-29T07:54:41+00:00",
-    "detected_at": "2026-11-29T09:35:32.102873+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 100.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 100.85,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
