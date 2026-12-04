@@ -1,5 +1,118 @@
 [
   {
+    "id": "f6864398eb5b0a5a6895",
+    "title": "Crypto News Today: Bitcoin Breaks Below $50K as Fear Hits Extreme - CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZSHJoWGNYeEhlUmctTHJqOHFuZzhwV2tlQVhFNjhMVUhBZDFFQzRIQkZFUU1ueklOQ3JES1JtRGQ3cjd4Smd5Z05YSkZGaDFwVF8zdTBsc2o2SG1XQ3luMzVtV2JRazF4M3E3UHp0bDNLQjFJR01telVn?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-04T19:13:56+00:00",
+    "detected_at": "2026-12-04T19:35:34.921512+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 21.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 21.65,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 49253.655,
+          "observed_at": "2026-12-04T19:35:35.729964+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1549.95,
+          "observed_at": "2026-12-04T19:35:35.890835+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 62.725,
+          "observed_at": "2026-12-04T19:35:36.079220+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 49253.655,
+          "observed_at": "2026-12-04T19:35:35.729964+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "80c77b3e5331c460b8b7",
     "title": "IBM CEO Says Companies Have 2 Years To Upgrade To Post-Quantum Cryptography - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVdCUmd1SGFhV0V4SG9PY3JoWU9PcnlPQkJCZk5oVWlZWE9uaHprQlFJUFdBTnZ3dHFqdnZjNDRkTXVwWkJjc215OVFlTHhEZ01zWHM3Qk5BVVpTYTdEcEV5LWNBYlVrbjhuLXV3ZVlYVkF4V2xjbGFIYVNDMm0zM0VSY2pTRVdfcWtWNDZoeFlndw?oc=5",
@@ -1919,6 +2032,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.0,
+          "observed_at": "2026-12-04T19:35:36.212042+00:00",
+          "returns_pct": {
+            "BTC": -0.6221,
+            "ETH": 0.2523,
+            "SOL": -0.4681
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.99,
+            "ETH": 59.9905,
+            "SOL": 59.9905
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2084,6 +2217,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.0,
+          "observed_at": "2026-12-04T19:35:36.212093+00:00",
+          "returns_pct": {
+            "BTC": -0.6221,
+            "ETH": 0.2523,
+            "SOL": -0.4681
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.99,
+            "ETH": 59.9905,
+            "SOL": 59.9905
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -13048,6 +13201,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.3689
+          },
+          "240": {
+            "price": 49253.655,
+            "observed_at": "2026-12-04T19:35:35.729964+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -2.9587
           }
         }
       }
@@ -13245,6 +13409,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.3689
+          },
+          "240": {
+            "price": 49253.655,
+            "observed_at": "2026-12-04T19:35:35.729964+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -2.9587
           }
         }
       }
@@ -262830,57 +263005,5 @@
     "alert_delivered_at": "2026-11-29T17:25:33.864462+00:00",
     "alert_last_attempt_at": "2026-11-29T17:25:33.864476+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "f8dbbc64dff6d310115c",
-    "title": "U.S. Stock Market Outlook: November’s Unfinished Recovery - STL.News",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zX05RYWFXOGlCQnFUcVpXRXUwYkZYdWJtSWlhUzRHU01xcUIzdGw2LU9iUS1JSjF3bTg4ZGM4dTRqdjd6T0lYM0p4RHVTRDFwNFRVX18yb0dKTmZ0X0VrQUtucVg1Z3NFdTROc1hLTHBqVjlRZVBn?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-29T16:25:14+00:00",
-    "detected_at": "2026-11-29T17:25:30.628240+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 60.3,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 60.28,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
