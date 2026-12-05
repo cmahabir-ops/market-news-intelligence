@@ -1,5 +1,57 @@
 [
   {
+    "id": "55ec3ab66b848b41e8af",
+    "title": "Wall Street has a new name for its dotcom-bubble-bursting playbook: ‘The toothpaste rally’ - inkl",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGhZWlM3enktaDVIT0JfeHJvYlN3YzFIaWdWbHdLcWpJMkl1ZmhhZ2JNSGNSdkZ0c1lKQUZ4MU4xRVpzUW9CaW1QNHRoaXFmemVYMHZQT2JLakh4WmlOSU44Z3pSUUxtRmhoLWdkbWNnS0EyajM3RlR4SktBeGNSUzlQZTdZdFczRFNYaVV2Tm9jd2FzOTE0MURGMjkyVWcxMExtOTBRa1ExeXpyNGJLbHVSWQ?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-04T20:59:10+00:00",
+    "detected_at": "2026-12-05T18:10:34.203022+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 1271.4,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 1271.4,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "df8e8c7ece0f8692b262",
     "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekMtOU1iNFV2bk5nTlBLa0hLLXAzRExwa1BxV0ktbXdvZ05mNDlqa0RrR3laR19MeEFNcUZyNzJGOGk4Zzl3T1A5cWF4aXc5aW5tcWc2cUtjN09qallpUXFBbFVmVXF6WU82OVFjZG1iZEtqaEtwN2FaWXNKcUtTbUhDLUZza0RSN0hnMHY5VFoxQnRpX2d6aXdKTThMTWY4QnhycXdDVmdtTjlyQWhlQkNKXzQ5OWhnQ0c4cEhBS1BGal8zcGlTY1QyMF85LTRGMWd6SHJHclNlcGJzS3p1d0h6Wk4xOEZ5M0E?oc=5",
@@ -92,7 +144,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.03,
+          "observed_at": "2026-12-05T18:10:36.778770+00:00",
+          "returns_pct": {
+            "BTC": 0.2129,
+            "ETH": -0.2481,
+            "SOL": -0.0967
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.015,
+            "ETH": 5.0146,
+            "SOL": 5.0143
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -360,6 +433,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.07,
+          "observed_at": "2026-12-05T18:10:36.778861+00:00",
+          "returns_pct": {
+            "DOGE": -1.0038,
+            "BTC": -0.3045,
+            "ETH": -0.6868
+          },
+          "asset_elapsed_min": {
+            "DOGE": 15.0554,
+            "BTC": 15.0555,
+            "ETH": 15.0554
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.6993,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -376,7 +469,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.04438,
+            "observed_at": "2026-12-05T18:10:36.252268+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.0038,
+            "benchmark_return_pct": -0.3045,
+            "excess_return_pct": -0.6993
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 44434.095,
@@ -1632,6 +1739,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.06,
+          "observed_at": "2026-12-05T18:10:36.778976+00:00",
+          "returns_pct": {
+            "BTC": 2.7941,
+            "ETH": 2.7145,
+            "SOL": 2.5717
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0471,
+            "ETH": 60.0476,
+            "SOL": 60.0475
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1659,6 +1786,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 2.5826
+          },
+          "60": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7941
           }
         }
       }
@@ -1845,6 +1983,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 3.2049
+          },
+          "60": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.7048
           }
         }
       }
@@ -7704,6 +7853,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -1.5726
+          },
+          "240": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.8628
           }
         }
       }
@@ -7900,6 +8060,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -1.5726
+          },
+          "240": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.8628
           }
         }
       }
@@ -8097,6 +8268,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -1.5726
+          },
+          "240": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.8628
           }
         }
       }
@@ -39586,6 +39768,19 @@
             "change_pct": -0.8581,
             "benchmark_return_pct": -2.9332,
             "excess_return_pct": 2.0751
+          },
+          "1440": {
+            "price": 0.7394,
+            "observed_at": "2026-12-05T18:10:36.743859+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -5.3023,
+            "benchmark_return_pct": -11.0963,
+            "excess_return_pct": 5.794
           }
         },
         "benchmark_asset": "BTC",
@@ -39855,6 +40050,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -2.3858
+          },
+          "1440": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -10.5949
           }
         }
       }
@@ -40062,6 +40268,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -2.3858
+          },
+          "1440": {
+            "price": 44298.795,
+            "observed_at": "2026-12-05T18:10:36.154688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -10.5949
           }
         }
       }
@@ -271974,212 +272191,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "f87d55c7aa154a1929ad",
-    "title": "Crackdowns & Failures are Shrinking Bitcoin ATMs’ Footprint - FinTech Magazine",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUhyLUUtZzEtWGYwcnhaQ2owMUN5Z3pGVVhKZ2RIa1o3WDZvRU1zTXpjUFRoQ1UwQmg2cVFQODFYdER3UV9VVHdsYmp3MVlSNHp5eF8wNEpsZ0tYM21maU5VTl9YMi13MllGUENBeFFrZm1SdlRuaGN6UHJXX3c3NW9Gd0hoMzBEVHZTUHp3ekNzNnZJd3N0Qw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-30T09:38:52+00:00",
-    "detected_at": "2026-11-30T09:40:29.582461+00:00",
-    "assets": [
-      "BTC"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": "BTC",
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "single_headline_asset",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_clear_catalyst",
-    "detection_delay_minutes": 1.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 1.63,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "BTC",
-        "ETH",
-        "SOL"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 59271.905,
-          "observed_at": "2026-11-30T09:40:31.248752+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "ETH": {
-          "price": 1651.87,
-          "observed_at": "2026-11-30T09:40:31.388217+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "SOL": {
-          "price": 71.41,
-          "observed_at": "2026-11-30T09:40:31.603250+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.08,
-          "observed_at": "2026-11-30T09:45:36.013670+00:00",
-          "returns_pct": {
-            "BTC": -0.1186,
-            "ETH": -0.1159,
-            "SOL": -0.042
-          },
-          "asset_elapsed_min": {
-            "BTC": 5.067,
-            "ETH": 5.068,
-            "SOL": 5.0681
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 3,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 15.02,
-          "observed_at": "2026-11-30T09:55:32.238553+00:00",
-          "returns_pct": {
-            "BTC": -0.1012,
-            "ETH": -0.2194,
-            "SOL": -0.2451
-          },
-          "asset_elapsed_min": {
-            "BTC": 14.9959,
-            "ETH": 14.998,
-            "SOL": 15.0019
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 3,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.07,
-          "observed_at": "2026-11-30T10:40:35.653840+00:00",
-          "returns_pct": {
-            "BTC": 0.5222,
-            "ETH": 0.6656,
-            "SOL": 0.175
-          },
-          "asset_elapsed_min": {
-            "BTC": 60.0631,
-            "ETH": 60.0626,
-            "SOL": 60.0632
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 3,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": true
-    },
-    "price_reactions": {
-      "BTC": {
-        "baseline": {
-          "price": 59271.905,
-          "observed_at": "2026-11-30T09:40:31.248752+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        },
-        "followups": {
-          "15": {
-            "price": 59211.945,
-            "observed_at": "2026-11-30T09:55:31.002587+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": -0.1012
-          },
-          "60": {
-            "price": 59581.405,
-            "observed_at": "2026-11-30T10:40:35.036830+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": 0.5222
-          },
-          "240": {
-            "price": 59188.175,
-            "observed_at": "2026-11-30T13:40:35.854367+00:00",
-            "quote_at": null,
-            "source": "Coinbase public spot indicative USD",
-            "currency": "USD",
-            "session": "continuous",
-            "valid_for_reaction": true,
-            "freshness": "provider_timestamp_unavailable",
-            "change_pct": -0.1413
-          }
-        }
-      }
-    }
   }
 ]
