@@ -1,5 +1,118 @@
 [
   {
+    "id": "b6e947a2bf8c69e8bc5d",
+    "title": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-04T23:57:05+00:00",
+    "detected_at": "2026-12-05T00:25:34.433251+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 28.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 28.49,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45218.165,
+          "observed_at": "2026-12-05T00:25:35.886041+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1417.695,
+          "observed_at": "2026-12-05T00:25:36.239175+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.975,
+          "observed_at": "2026-12-05T00:25:36.851494+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45218.165,
+          "observed_at": "2026-12-05T00:25:35.886041+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "fc602ed16f5980b4d3a0",
     "title": "Tether’s USDT edges past Ethereum in market cap at $172B - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZDNTTC04MDc0VVg1LTQ4Z3FUTGJwdUpXdDF1MkhBQjkxSzJfSlZ0ck9IUTVuZE05V3dkeWdPYWJHbzRnVzVKNGFMUFo3eEJHcUhMZzlZWm9LWm1PRWFaSl91N3lzX09idE9fUUhOemhYT0htRnJPSQ?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.04,
+          "observed_at": "2026-12-05T00:25:37.078843+00:00",
+          "returns_pct": {
+            "ETH": -0.0694,
+            "BTC": 0.0502,
+            "SOL": 0.0088
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.0254,
+            "BTC": 5.023,
+            "SOL": 5.0262
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.1196,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -217,7 +351,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.04,
+          "observed_at": "2026-12-05T00:25:37.078901+00:00",
+          "returns_pct": {
+            "BTC": 0.0502,
+            "ETH": -0.0694,
+            "SOL": 0.0088
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.023,
+            "ETH": 5.0254,
+            "SOL": 5.0262
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1256,6 +1411,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 2.1573
+          },
+          "60": {
+            "price": 45218.165,
+            "observed_at": "2026-12-05T00:25:35.886041+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.8503
           }
         }
       }
@@ -8664,6 +8830,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.196
+          },
+          "240": {
+            "price": 45218.165,
+            "observed_at": "2026-12-05T00:25:35.886041+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -6.1755
           }
         }
       }
@@ -265272,57 +265449,6 @@
       "exclusions": [
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "6aec8b12c38fc7536c4a",
-    "title": "What Is the Best Crypto to Buy With $50 a Week in 2027? - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHhRR014dTk4Q3VTTkxfYjlLSnhrbXhtbGZtRUUxN1NmQXdmR1RUeWFDQUpjVXJuRWh6RDJNd3JwWnMtQWp6V2RNcEYwdThjTENyenNMUGlwNkZ4LTNVYlNjLVppYUVwUl9iMDRfOFp3bHhpNWxrZF9DWTlzTDNsX1NRcWs2VWVuRlZoeGdseDM0RVp2TDZfWjJfTnJFUzl2Z21sNURFSjU2NDI3alViTmFB?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-29T21:58:00+00:00",
-    "detected_at": "2026-11-29T22:05:30.997393+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 7.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 7.52,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
