@@ -420,7 +420,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45197.97,
+            "observed_at": "2026-12-05T08:45:31.657182+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.9095
+          }
+        }
       }
     }
   },
@@ -573,7 +585,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45197.97,
+            "observed_at": "2026-12-05T08:45:31.657182+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.9095
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-05T08:25:37.794556+00:00",
@@ -998,6 +1022,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 1,
           "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.89,
+          "observed_at": "2026-12-05T08:45:32.212485+00:00",
+          "returns_pct": {
+            "BTC": 0.7289,
+            "ETH": 0.2126,
+            "SOL": 0.3735
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8843,
+            "ETH": 59.8812,
+            "SOL": 59.881
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
