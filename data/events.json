@@ -1,5 +1,100 @@
 [
   {
+    "id": "dd7b6989e16953c69ba8",
+    "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Business Daily",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-05T03:35:00+00:00",
+    "detected_at": "2026-12-05T10:35:32.600002+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 420.5,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 420.54,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 138.81,
+          "observed_at": "2026-12-05T10:35:34.625905+00:00",
+          "quote_at": "2026-12-04T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 654.41,
+          "observed_at": "2026-12-05T10:35:34.691471+00:00",
+          "quote_at": "2026-12-04T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "97072e6d065f22a13934",
     "title": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report - Gizmodo",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONEtPcjRubUxDNVpTV0dQekpXaEJBbl90TkFqdEF3SnlieTdfOTdRd1gxd3lNM0pZb0pVOXhkREh1RTljWTFwWmxwaG5ZeXlEMEU2S0JQSTlxa1ZGUW5Wb3ZWdElEdF9oVDlnMzhQYVRSSjNwYjBvRktUVkZ1VHFvdjBUY3JKTExPNTJZYjE2WjJpNzY3SjV0c05rV0d0dE5oUE1NelVvalhpaDg0dHNISVZ6WGxNeFJVcXRLbw?oc=5",
@@ -46269,6 +46364,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.253
+          },
+          "1440": {
+            "price": 42771.5,
+            "observed_at": "2026-12-05T10:35:34.259629+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -16.9405
           }
         }
       }
@@ -268769,58 +268875,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 12.96,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "c939dc6c0daca99abfe5",
-    "title": "Meltdown: Trump’s crypto dream has turned into a nightmare - SMH.com.au",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVjdMNGRLajN0X0J4QTRDU003Yl9jdmNSNEYtdjQ0ZkV1MmZIc1A0bFJBWkQ4YXBmX1VUS191R1VtcE9GdFB3bWJqRWFrQnp4THhDVkg0eXEzU1hNcXF3ZVU0OXFaeGVodkRKeXNrWkVPV21oTGcwY0dwWDY0cnNyRTJiLXhqTTdmVHQ4UHZkNXBEZm1NU1lMZklleDZpbElmM0xMdVpXN3VMQW5pX3FsMmpzV2czUkxwU0JVSjNXN0xiZXZqSVBRSXNXal9CR1ot?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-30T01:06:48+00:00",
-    "detected_at": "2026-11-30T02:40:29.531450+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 93.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 93.69,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
