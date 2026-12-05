@@ -1,5 +1,117 @@
 [
   {
+    "id": "97365dc7286ce19d13de",
+    "title": "Crypto Market Crash Wipes Out $203 Billion in 24 Hours as Bitcoin Plunges - UG Diplomat",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFpmcWJQdG9lWGd1cS1kaVVlMDk2LTdlS0gtUFFvUFZLLUZPQ1FMbmZGVXJ2Y1Z6V3UxaTB6Um5KS3ZibGtvOENLYUo5UHVMZ1E4UXZaZzF1d1VNRVM5Ym44b05jUG1zLWVhUGlTTU9jcEZ3VlFRY1R2enNydjJ3eTZJU0JON2M4aGR6bnJhZTh2ZEtTVUJkQjB3OWk?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-05T15:13:08+00:00",
+    "detected_at": "2026-12-05T15:15:29.740113+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 2.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 2.36,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 42388.615,
+          "observed_at": "2026-12-05T15:15:30.924528+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1296.505,
+          "observed_at": "2026-12-05T15:15:31.078229+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 54.73,
+          "observed_at": "2026-12-05T15:15:31.572525+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 42388.615,
+          "observed_at": "2026-12-05T15:15:30.924528+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "0375c893d0374296f9ff",
     "title": "Bitcoin sheds over $50 billion in market value after false Satoshi wallet alarm - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaWNJa3FCeWk3Q0RHci1nemtsVXU4Q29jVy1HWXptZ25sQTRsWVR3OGx4dGdPbUFVd3Bzc1ZMZUUtUmN5bmhscG5uX3Y2Zmw1NldzeGNHaUhDa0M1SFptbmFXR08xUXpHMW5NZlVpTEVwemVXMEdING16dDU2dw?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.05,
+          "observed_at": "2026-12-05T15:15:31.786616+00:00",
+          "returns_pct": {
+            "BTC": -0.3716,
+            "ETH": -0.2504,
+            "SOL": -0.1642
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0348,
+            "ETH": 5.0334,
+            "SOL": 5.0299
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1314,6 +1447,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.99,
+          "observed_at": "2026-12-05T15:15:31.786717+00:00",
+          "returns_pct": {
+            "BTC": -1.5493,
+            "ETH": -1.6749,
+            "SOL": -2.2067
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9762,
+            "ETH": 59.9768,
+            "SOL": 59.9809
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1527,6 +1680,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.8312
+          },
+          "60": {
+            "price": 42388.615,
+            "observed_at": "2026-12-05T15:15:30.924528+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.5726
           }
         }
       }
@@ -1712,6 +1876,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.8312
+          },
+          "60": {
+            "price": 42388.615,
+            "observed_at": "2026-12-05T15:15:30.924528+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.5726
           }
         }
       }
@@ -1898,6 +2073,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.8312
+          },
+          "60": {
+            "price": 42388.615,
+            "observed_at": "2026-12-05T15:15:30.924528+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.5726
           }
         }
       }
@@ -270441,57 +270627,6 @@
       "exclusions": [
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "4d2b641ce1d6e2867aef",
-    "title": "Russian Banks Enter Official Crypto Market - WANA News Agency",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KYVdpVkNxSHFZOG9lc3ZQTFF4WDRZcllhQzRsdFRFYUVOVlU0R2RVS0txSzBxeEFZQkg1Tlg1c0sxVGZ2dkdmYjBnWjJmeGNsUm03UWVDc0p4UUN4X1VzallGLWlQY3dTU2JscURPbw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-30T06:57:44+00:00",
-    "detected_at": "2026-11-30T07:00:36.928554+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 2.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 2.88,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
