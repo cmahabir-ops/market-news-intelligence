@@ -1,5 +1,118 @@
 [
   {
+    "id": "d20776751b5449bef3ae",
+    "title": "It's all coming undone in bitcoin as the cryptographic crash continues - investingLive",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0ZKWXpfT3ZnZFJBTEt4cDlJN05wTmRCbDdTWTYyaWZQOWpmbUhRNU5YcHVBSUJjMjVOZW1FR2xWNDFZYXV1VHZSaHFtaVkwRU9uQUJpXzRvLTVCeTl6bGlVV011REw4RDJ1Y2hscmZmNmpxV3d6OXVyRzZxLXlldWh5cHQ4VGh4UlRKYkhrTTlZeWdycjlKZEt1aTZLd05EMFRfb1FfRDRva2hwWjNydQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-05T15:34:35+00:00",
+    "detected_at": "2026-12-05T15:55:29.931620+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 20.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 20.92,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 42043.96,
+          "observed_at": "2026-12-05T15:55:31.119057+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1285.235,
+          "observed_at": "2026-12-05T15:55:31.335726+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 54.105,
+          "observed_at": "2026-12-05T15:55:31.839812+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 42043.96,
+          "observed_at": "2026-12-05T15:55:31.119057+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "c5b577a3e44760725eee",
     "title": "Bitcoin Falls Below $41,000, Hitting Its Lowest Level Since January 2024 - PrimeXBT",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbk84U3VnS004MFN1QUV1RTNwM25ReEJFTmMxQ3dCZFFMcjZlZm9GblhrbU9XMEt4Qm9NOHdrMklUZWZzNGhJbnltSkxaRVFwWjNtUTNRaVNQMWRYd3FFcWxlY2hBUlVLN0lPS3JMcWoxYWllWjZncUxUdzJoRS1OMXpNcXRSWnplYTI3ZXhBQXZhZ2JuNUJqUzRXalE?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.95,
+          "observed_at": "2026-12-05T15:55:32.111691+00:00",
+          "returns_pct": {
+            "BTC": -0.7876,
+            "ETH": -0.5305,
+            "SOL": -0.3958
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9289,
+            "ETH": 4.9301,
+            "SOL": 4.9338
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -176,7 +310,7 @@
         "QQQ",
         "SPY"
       ],
-      "status": "awaiting_baseline",
+      "status": "baseline_missed",
       "baseline": {},
       "windows": {},
       "detection_delay_eligible": false
@@ -456,6 +590,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.01,
+          "observed_at": "2026-12-05T15:55:32.111817+00:00",
+          "returns_pct": {
+            "ETH": -1.0836,
+            "BTC": -0.8469,
+            "SOL": -0.9429
+          },
+          "asset_elapsed_min": {
+            "ETH": 14.9982,
+            "BTC": 14.9972,
+            "SOL": 14.9996
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.2367,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -472,7 +626,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1285.235,
+            "observed_at": "2026-12-05T15:55:31.335726+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.0836,
+            "benchmark_return_pct": -0.8469,
+            "excess_return_pct": -0.2367
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 42403.055,
@@ -2044,6 +2212,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.05,
+          "observed_at": "2026-12-05T15:55:32.111939+00:00",
+          "returns_pct": {
+            "BTC": -1.9512,
+            "ETH": -1.8837,
+            "SOL": -2.0369
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0321,
+            "ETH": 60.0322,
+            "SOL": 60.0317
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2071,6 +2259,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.7787
+          },
+          "60": {
+            "price": 42043.96,
+            "observed_at": "2026-12-05T15:55:31.119057+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.9512
           }
         }
       }
@@ -271146,57 +271345,5 @@
     "alert_delivered_at": "2026-11-30T07:30:41.051898+00:00",
     "alert_last_attempt_at": "2026-11-30T07:30:41.051911+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "c36c3ab965398821f5ba",
-    "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-30T07:18:06+00:00",
-    "detected_at": "2026-11-30T07:30:38.103047+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 12.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 12.54,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
