@@ -1,5 +1,100 @@
 [
   {
+    "id": "4e81fa860fc0261edd16",
+    "title": "New York Stocks Plunge as NVIDIA and OpenAI Hit by Bad News - 조선일보",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnE3cjhGTUF4bVNlMk5nN3V5ZTZaRXVQUXFOSVM4Z3YyZlRYaU5rY2NpTHMwMjNrX25oMUpDNEpsaXJQUHRWTzluS1p3OTFHNDktaVJ4emtablI2Y29Pc1FwV180OVJSQUw3UGpLekJtcWtNUFdSejZrb0FHVzB4Rm4zRkx4WnExeWNwRmtn?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-05T00:51:05+00:00",
+    "detected_at": "2026-12-05T03:20:36.243713+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 149.5,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 149.52,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 138.81,
+          "observed_at": "2026-12-05T03:20:38.392884+00:00",
+          "quote_at": "2026-12-04T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 654.41,
+          "observed_at": "2026-12-05T03:20:38.447529+00:00",
+          "quote_at": "2026-12-04T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "b0a3dec1fd18b15b38df",
     "title": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan - CoinDesk",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
@@ -267072,58 +267167,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 24.5,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "6e22c0ec1d56efb62641",
-    "title": "Global Market Outlook: A Slew of Economic Data Releases Ahead, Focus on Employment Indicators - SBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iX3g5NmhubU10em9ZQ0RnZ0pnd2NMbmllRTlRWjdDRTh2RmdEclJnUHUwRzh4QWkxUjViTzRkWWd1Q18weFFWaFFQYmVKVjZCeWJpaXd2OWdnXy1qODByOU42Mm5POHFIYkFjN3lB0gFmQVVfeXFMTjY2LVF2R2VfV1pnSkMxM3Q0SVA4cjljYno0S3BVaks1bEFKTldzSnBmb2V5bEQ0MUhoWEVqSThtd08xclB5R0l0eVRNSUlGR1FGX0NaTVU3aTFtQ3pNQ0EzdkZxTER3?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-11-29T23:16:49+00:00",
-    "detected_at": "2026-11-29T23:35:30.476071+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 18.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 18.69,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
