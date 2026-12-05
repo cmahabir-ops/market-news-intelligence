@@ -1,5 +1,118 @@
 [
   {
+    "id": "eb38e4a052af893c53da",
+    "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-05T00:03:00+00:00",
+    "detected_at": "2026-12-05T00:30:40.769830+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 27.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 27.68,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45085.575,
+          "observed_at": "2026-12-05T00:30:42.320451+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1412.595,
+          "observed_at": "2026-12-05T00:30:42.555559+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.83,
+          "observed_at": "2026-12-05T00:30:42.946424+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45085.575,
+          "observed_at": "2026-12-05T00:30:42.320451+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "b6e947a2bf8c69e8bc5d",
     "title": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.12,
+          "observed_at": "2026-12-05T00:30:43.139485+00:00",
+          "returns_pct": {
+            "BTC": -0.2932,
+            "ETH": -0.3597,
+            "SOL": -0.2545
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1072,
+            "ETH": 5.1053,
+            "SOL": 5.1016
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -8369,6 +8503,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.0063
+          },
+          "240": {
+            "price": 45085.575,
+            "observed_at": "2026-12-05T00:30:42.320451+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -5.6793
           }
         }
       }
@@ -8632,6 +8777,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2297
+          },
+          "240": {
+            "price": 45085.575,
+            "observed_at": "2026-12-05T00:30:42.320451+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -6.0966
           }
         }
       }
@@ -265397,58 +265553,6 @@
       "review_candidate": false,
       "exclusions": [
         "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "c83bea5ce6b763af8c0c",
-    "title": "Tokenized Stocks Pass $4 Billion, but Ownership Rights and Costs Complicate the Switch - PrimeXBT",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjBCN3BxdG9yTTBLNjNEam1rT0piWjJiOUZLNmtYRGY4UDVURXZkc0htVkNpd2k5cHVkYkhnVGdFYWE2RXRwY1lMYmtZdUR3c0RIRXZjZnpDVGVfYzhQenlZUTVxMTJvY3hOVEh6X29lQ2ZXLXJIUFJ1UFRHd2oxdFc4OUxJNlgzT3FuaExjN3ZCYXlOZVdRQUkzanZna3NDWDFCMjBZWlNzMDA?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-29T21:01:45+00:00",
-    "detected_at": "2026-11-29T22:05:30.998548+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 63.8,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 63.77,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
         "original_source_unverified"
       ],
       "forecast_ready": false
