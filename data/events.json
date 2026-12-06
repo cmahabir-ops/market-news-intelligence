@@ -113,6 +113,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.23,
+          "observed_at": "2026-12-06T07:05:44.877603+00:00",
+          "returns_pct": {
+            "BTC": -0.4551,
+            "ETH": -0.2299,
+            "SOL": -0.3416
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.2188,
+            "ETH": 15.2159,
+            "SOL": 15.2126
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -129,7 +149,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 43552.345,
+            "observed_at": "2026-12-06T07:05:44.333557+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.4551
+          }
+        }
       }
     }
   },
@@ -665,6 +697,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 14.9926
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.14,
+          "observed_at": "2026-12-06T07:05:44.877676+00:00",
+          "returns_pct": {
+            "BTC": -0.8594
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1292
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
