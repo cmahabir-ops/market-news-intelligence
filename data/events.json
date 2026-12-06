@@ -92,7 +92,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.94,
+          "observed_at": "2026-12-06T01:45:28.358729+00:00",
+          "returns_pct": {
+            "BTC": -0.1753,
+            "ETH": -0.2131,
+            "SOL": -0.146
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9234,
+            "ETH": 4.9232,
+            "SOL": 4.9241
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -204,7 +225,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.94,
+          "observed_at": "2026-12-06T01:45:28.358778+00:00",
+          "returns_pct": {
+            "ETH": -0.2131,
+            "BTC": -0.1753,
+            "SOL": -0.146
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.9232,
+            "BTC": 4.9234,
+            "SOL": 4.9241
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0378,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -30197,6 +30239,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.6571
+          },
+          "1440": {
+            "price": 43394.765,
+            "observed_at": "2026-12-06T01:45:27.659062+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.7634
           }
         }
       }
