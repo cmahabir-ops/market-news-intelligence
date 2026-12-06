@@ -1,5 +1,117 @@
 [
   {
+    "id": "0c60eeea4b3fb5128a7b",
+    "title": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-06T08:45:16+00:00",
+    "detected_at": "2026-12-06T08:50:25.742009+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.16,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 43973.815,
+          "observed_at": "2026-12-06T08:50:27.727502+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1398.47,
+          "observed_at": "2026-12-06T08:50:27.942154+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.005,
+          "observed_at": "2026-12-06T08:50:28.422689+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 43973.815,
+          "observed_at": "2026-12-06T08:50:27.727502+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "689d3a75d49addcbe2e8",
     "title": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
@@ -112,6 +224,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.01,
+          "observed_at": "2026-12-06T08:50:28.737510+00:00",
+          "returns_pct": {
+            "BTC": 0.0343,
+            "ETH": 0.0887,
+            "SOL": -0.2114
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9924,
+            "ETH": 14.9911,
+            "SOL": 14.9889
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -128,7 +260,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 43973.815,
+            "observed_at": "2026-12-06T08:50:27.727502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0343
+          }
+        }
       }
     }
   },
@@ -276112,68 +276256,5 @@
         }
       }
     }
-  },
-  {
-    "id": "933094f17d70a4032e9a",
-    "title": "Sberbank adds a crypto wallet to its mobile app, starting with Bitcoin, Ethereum and USDT - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RNVBkQmdJZTNOUjhVenpORnR4T1ZsV1RNbjhkOGFRZ3dTWU1FV09RYkFWbTBmdV9ISVlOY1lOdDU5UENsVThsaHpvUjFXcjFmakcxbG95RTE1ekFxWVNRUTNGQVlFM2hvM2FoSFRn?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-11-30T14:25:33+00:00",
-    "detected_at": "2026-11-30T14:30:35.025989+00:00",
-    "assets": [
-      "BTC",
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 5.0,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 5.03,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-11-30T14:30:39.551235+00:00",
-    "alert_last_attempt_at": "2026-11-30T14:30:39.551250+00:00",
-    "alert_attempts": 1
   }
 ]
