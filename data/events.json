@@ -163,6 +163,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.15,
+          "observed_at": "2026-12-06T01:55:41.143719+00:00",
+          "returns_pct": {
+            "BTC": -0.3989,
+            "ETH": -0.3273,
+            "SOL": -0.0344
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1398,
+            "ETH": 15.1388,
+            "SOL": 15.1383
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -179,7 +199,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 43297.565,
+            "observed_at": "2026-12-06T01:55:40.643711+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3989
+          }
+        }
       }
     }
   },
@@ -296,6 +328,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.15,
+          "observed_at": "2026-12-06T01:55:41.143797+00:00",
+          "returns_pct": {
+            "ETH": -0.3273,
+            "BTC": -0.3989,
+            "SOL": -0.0344
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.1388,
+            "BTC": 15.1398,
+            "SOL": 15.1383
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0716,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -312,7 +364,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1344.425,
+            "observed_at": "2026-12-06T01:55:40.782880+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.3273,
+            "benchmark_return_pct": -0.3989,
+            "excess_return_pct": 0.0716
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 43470.965,
@@ -1023,6 +1089,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.16,
+          "observed_at": "2026-12-06T01:55:41.143863+00:00",
+          "returns_pct": {
+            "ETH": 0.7856,
+            "BTC": 0.3522,
+            "SOL": 1.4469
+          },
+          "asset_elapsed_min": {
+            "ETH": 60.1438,
+            "BTC": 60.1476,
+            "SOL": 60.1389
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.4334,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1052,6 +1138,19 @@
             "change_pct": -0.3089,
             "benchmark_return_pct": -0.5818,
             "excess_return_pct": 0.2729
+          },
+          "60": {
+            "price": 1344.425,
+            "observed_at": "2026-12-06T01:55:40.782880+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.7856,
+            "benchmark_return_pct": 0.3522,
+            "excess_return_pct": 0.4334
           }
         },
         "benchmark_asset": "BTC",
@@ -29969,6 +30068,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 2.4957
+          },
+          "1440": {
+            "price": 43297.565,
+            "observed_at": "2026-12-06T01:55:40.643711+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3774
           }
         }
       }
@@ -30177,6 +30287,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.9286
+          },
+          "1440": {
+            "price": 43297.565,
+            "observed_at": "2026-12-06T01:55:40.643711+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.1857
           }
         }
       }
