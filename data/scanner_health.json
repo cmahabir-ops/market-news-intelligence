@@ -1,17 +1,23 @@
 {
-  "started_at": "2026-12-06T07:05:30.046115+00:00",
+  "started_at": "2026-12-06T07:10:31.801489+00:00",
   "feeds": [
     {
       "source": "Google News - Markets",
-      "status": "error",
-      "error_type": "HTTPError",
-      "duration_seconds": 8.02
+      "status": "ok",
+      "entries": 42,
+      "dated": 42,
+      "http": 200,
+      "processed_limit": 42,
+      "duration_seconds": 0.35
     },
     {
       "source": "Google News - Crypto",
-      "status": "error",
-      "error_type": "HTTPError",
-      "duration_seconds": 5.32
+      "status": "ok",
+      "entries": 100,
+      "dated": 100,
+      "http": 200,
+      "processed_limit": 60,
+      "duration_seconds": 0.41
     },
     {
       "source": "Federal Reserve Press Releases",
@@ -20,7 +26,7 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.04
+      "duration_seconds": 0.07
     },
     {
       "source": "SEC Press Releases",
@@ -29,7 +35,7 @@
       "dated": 25,
       "http": 200,
       "processed_limit": 25,
-      "duration_seconds": 0.08
+      "duration_seconds": 0.1
     },
     {
       "source": "BLS Latest Economic Indicators",
@@ -38,7 +44,7 @@
       "dated": 1,
       "http": 200,
       "processed_limit": 1,
-      "duration_seconds": 0.06
+      "duration_seconds": 0.2
     },
     {
       "source": "Federal Reserve Speeches and Testimony",
@@ -47,7 +53,7 @@
       "dated": 15,
       "http": 200,
       "processed_limit": 15,
-      "duration_seconds": 0.03
+      "duration_seconds": 0.12
     },
     {
       "source": "NVIDIA Official Press Releases",
@@ -56,7 +62,7 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.09
+      "duration_seconds": 0.35
     }
   ],
   "edgar": [
@@ -96,8 +102,8 @@
       "filings": 0
     }
   ],
-  "completed_at": "2026-12-06T07:05:45.321519+00:00",
-  "new_events": 0,
+  "completed_at": "2026-12-06T07:10:35.670504+00:00",
+  "new_events": 2,
   "total_events": 2000,
   "alert_failures": 0
 }
