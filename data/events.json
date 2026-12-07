@@ -1,5 +1,56 @@
 [
   {
+    "id": "b22f9539024074c7511b",
+    "title": "Quantum-resistant crypto transactions are already live across several blockchains - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0NYUk95bVFGbDZRS3pWY0REeHhSY3p2QUNZYTlVT1N3VVdpRmc4aG1fUTdZNy1hUDROYkRMT090ZjFPejhnNWFienJ2b21CWXFGejRTNERuOHpsMkhSdU1aeEtScnVKb2JRQXd4WFRPMjg4cmpCRThOdzlmd2pvekFhVXZmLW9VZmxoMkpzamVoY0NMUUVoM3VtWUgzRFRkZmt6WA?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-07T05:31:00+00:00",
+    "detected_at": "2026-12-07T05:35:32.637833+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 4.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 4.54,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "8978120afc4207a0af3c",
     "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse - CoinDesk",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVluMnIxakk2YnBPejQwZGhpTlJxMzNPTVVnTnRwQ2Jzdzd2dVp4cGlmZFNTYkVnaVNXTmhHT1FMLXc3UVYtTkpkRUNNc1lyTXhpMTYxbG94dXltQnF3ZTJFZHItM3lIbmkzcXdybENsM1JiUFhVM3pOMTZYdFhFMHpEbXpxRjV4ZE5GbXBGRUU5SzIzSXJjcFFZLUxGNnRQbFJvRmxHT01UbkVPTFZicFhFNE53QQ?oc=5",
@@ -92,7 +143,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.0,
+          "observed_at": "2026-12-07T05:35:34.019478+00:00",
+          "returns_pct": {
+            "BTC": 0.0545,
+            "ETH": 0.2485,
+            "SOL": 0.2103
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9963,
+            "ETH": 4.9929,
+            "SOL": 4.9873
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -463,6 +535,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.09,
+          "observed_at": "2026-12-07T05:35:34.019572+00:00",
+          "returns_pct": {
+            "BTC": -0.0983,
+            "ETH": -0.1486,
+            "SOL": -0.2496
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0856,
+            "ETH": 15.0827,
+            "SOL": 15.0769
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -479,7 +571,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47745.975,
+            "observed_at": "2026-12-07T05:35:33.521919+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0983
+          }
+        }
       }
     }
   },
@@ -1494,6 +1598,26 @@
             "BTC": 15.0452,
             "ETH": 15.0442,
             "SOL": 15.0424
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.0,
+          "observed_at": "2026-12-07T05:35:34.019657+00:00",
+          "returns_pct": {
+            "BTC": 0.7402,
+            "ETH": 1.1305,
+            "SOL": 0.6417
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9898,
+            "ETH": 59.9887,
+            "SOL": 59.9873
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -39680,6 +39804,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0172
+          },
+          "1440": {
+            "price": 47745.975,
+            "observed_at": "2026-12-07T05:35:33.521919+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 8.5795
           }
         }
       }
@@ -39888,6 +40023,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0172
+          },
+          "1440": {
+            "price": 47745.975,
+            "observed_at": "2026-12-07T05:35:33.521919+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 8.5795
           }
         }
       }
@@ -282118,58 +282264,6 @@
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
         "possible_duplicate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "4af5ddf49c5a267bd00b",
-    "title": "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlNhVWJ6cUhZakRqaVBXM3R3MURZWkdyaUxNdWhPX1p4QlpkMnJ0Y2VkRllkbEVJcGVjREdsTEJ3eEsyTi1OZVRLNWhtWU5PTUMzTklROGlCMTItY21yYmVXMlFsSFNsRkQxT0hqRFFZeEpVM3c0WWxvMjFtYVBaajVUOTN2UktVenlnRHZzTlRNTjBIQVhnTlVjZVdTMm1VVFRFenVwOGtJUQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-01T06:56:00+00:00",
-    "detected_at": "2026-12-01T08:00:37.524963+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 64.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 64.63,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
         "original_source_unverified"
       ],
       "forecast_ready": false
