@@ -1,14 +1,11 @@
 {
-  "started_at": "2026-12-07T11:45:35.864102+00:00",
+  "started_at": "2026-12-07T11:50:33.745897+00:00",
   "feeds": [
     {
       "source": "Google News - Markets",
-      "status": "ok",
-      "entries": 57,
-      "dated": 57,
-      "http": 200,
-      "processed_limit": 57,
-      "duration_seconds": 0.5
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 0.42
     },
     {
       "source": "Google News - Crypto",
@@ -21,9 +18,12 @@
     },
     {
       "source": "Federal Reserve Press Releases",
-      "status": "error",
-      "error_type": "HTTPError",
-      "duration_seconds": 0.11
+      "status": "ok",
+      "entries": 20,
+      "dated": 20,
+      "http": 200,
+      "processed_limit": 20,
+      "duration_seconds": 0.06
     },
     {
       "source": "SEC Press Releases",
@@ -32,7 +32,7 @@
       "dated": 25,
       "http": 200,
       "processed_limit": 25,
-      "duration_seconds": 0.13
+      "duration_seconds": 0.16
     },
     {
       "source": "BLS Latest Economic Indicators",
@@ -41,7 +41,7 @@
       "dated": 1,
       "http": 200,
       "processed_limit": 1,
-      "duration_seconds": 0.23
+      "duration_seconds": 0.09
     },
     {
       "source": "Federal Reserve Speeches and Testimony",
@@ -50,7 +50,7 @@
       "dated": 15,
       "http": 200,
       "processed_limit": 15,
-      "duration_seconds": 0.08
+      "duration_seconds": 0.05
     },
     {
       "source": "NVIDIA Official Press Releases",
@@ -59,7 +59,7 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.3
+      "duration_seconds": 0.19
     }
   ],
   "edgar": [
@@ -86,7 +86,7 @@
     {
       "symbol": "TSLA",
       "status": "ok",
-      "filings": 0
+      "filings": 1
     },
     {
       "symbol": "COIN",
@@ -99,8 +99,8 @@
       "filings": 0
     }
   ],
-  "completed_at": "2026-12-07T11:45:41.633668+00:00",
-  "new_events": 2,
+  "completed_at": "2026-12-07T11:50:38.067162+00:00",
+  "new_events": 5,
   "total_events": 2000,
   "alert_failures": 0
 }
