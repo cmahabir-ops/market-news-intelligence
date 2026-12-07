@@ -1,5 +1,89 @@
 [
   {
+    "id": "46d0ab67ebe5a0bedbf4",
+    "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut - Yahoo News Canada",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTjZrM3AwSllRc0NxcWc1aFdFdWJYRkxJRTN1WkxUa1pWUERHSC13dFdCNlRYdlcxenFWQ3dNMlNRZjFENXNSNF81dUV0eGUycXdwZmtWN0NWSExqcTJvQVBNbFFLVWhBNm1MV2FnOGlqOHJ2MklfZjJTczN1VmJPYmF6RWV3SlpYOWNIU2w2Skc?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-07T02:15:00+00:00",
+    "detected_at": "2026-12-07T03:00:45.307158+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline contains potentially positive catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Potentially bullish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 45.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 45.76,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47174.635,
+          "observed_at": "2026-12-07T03:00:47.281304+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {},
+    "alert_delivered_at": "2026-12-07T03:00:48.911232+00:00",
+    "alert_last_attempt_at": "2026-12-07T03:00:48.911249+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "125b8167118c90340a51",
     "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkZBUk1sT3RnU2s5UTlQS01BNDZoYTRYaWR2TUFhOUFPM0VuaW9hTHVrU0daVUQ1OEM2T0FHdnBCMEFQYWRTcHA0LW5UYVc0MzhnTWpCRjREWmlpVDhaZWlZSTE2M2w1TDF4YjN2bjFPZmNrN2lqNGlyZDByS1FEY25tOHZYN2RNYzQwaF9FY0hnWnlRdzNPVjVyc3ltMWlO?oc=5",
@@ -157,7 +241,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.21,
+          "observed_at": "2026-12-07T03:00:48.205378+00:00",
+          "returns_pct": {
+            "BTC": 0.3235,
+            "ETH": 0.418,
+            "SOL": 0.3497
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1922,
+            "ETH": 5.1936,
+            "SOL": 5.1961
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -290,6 +395,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.16,
+          "observed_at": "2026-12-07T03:00:48.205444+00:00",
+          "returns_pct": {
+            "BTC": 0.5555,
+            "ETH": 0.9005,
+            "SOL": 0.4559
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1399,
+            "ETH": 15.1406,
+            "SOL": 15.1458
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -306,7 +431,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47174.635,
+            "observed_at": "2026-12-07T03:00:47.281304+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5555
+          }
+        }
       }
     }
   },
@@ -6040,6 +6177,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.3631
+          },
+          "240": {
+            "price": 47174.635,
+            "observed_at": "2026-12-07T03:00:47.281304+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.9495
           }
         }
       }
@@ -282003,69 +282151,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "6f9875805b655a31093b",
-    "title": "Bitcoin, Ether Post Second-Worst November Returns on Record; December Rebound Hard to Bet On - bloomingbit",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNkxkcFQ1eHkta1k0bXJhRVhIb1JQeXJyVmVJNFlKVFk3R0VrdDBLa29XUWxfcm1iMkFHWjNWVXZPc3U4V3RZNE1hV3ZhOFpPeGYwOQ?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-01T05:01:07+00:00",
-    "detected_at": "2026-12-01T06:00:38.229582+00:00",
-    "assets": [
-      "BTC",
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 59.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 59.52,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-01T06:00:41.030142+00:00",
-    "alert_last_attempt_at": "2026-12-01T06:00:41.030156+00:00",
-    "alert_attempts": 1
   }
 ]
