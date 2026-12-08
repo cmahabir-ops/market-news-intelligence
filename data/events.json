@@ -1,5 +1,110 @@
 [
   {
+    "id": "fa7e981bd3dd1b5da1c1",
+    "title": "Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the Cycle - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNk56V0FMVHJ2X1hFNDdpQlRwLVZKRkJfRVNRLUR5UWRETUt1cTAyWGk4VkJpRWUyelZ6WWVQSGF2bnFjcjN0aU9KNVFPeWxoUEZ4UEx6MnZiWEJULUlYVkhnYnhQX0lxQk9ybGhxREFpUGJyT3N1eHlOTjRieDJlM1hud1JFT2NWelhaQjlKcE9kRGVJblpqV3M1aldab05HMlgyNlpTVC15VFlZdkltU3lBQ0tsZ1NBS0VHcGJHLTR6a21jbFVoeTRRNmRBV3VvSWQ0OU93?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-08T12:15:00+00:00",
+    "detected_at": "2026-12-08T12:25:35.978461+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 10.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 10.6,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47816.56,
+          "observed_at": "2026-12-08T12:25:37.708201+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 98.55,
+          "observed_at": "2026-12-08T12:25:37.802702+00:00",
+          "quote_at": "2026-12-07T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 721.14,
+          "observed_at": "2026-12-08T12:25:38.777991+00:00",
+          "quote_at": "2026-12-07T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "0003cd1fa0bc245daf11",
     "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum - CryptoRank",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdENUOE53RmVsWTNJek0tc25MazJwTGxBU0ZwQllLUGpYbHhoTmRvNVAtd2NUYm9UUzFKOWFMTC0wczNPd2tBdG5zbEcyR0FaS1QyNmxpMTJ4cmlOaTcxdVdiMEoydGtCbmlQczR1YTRKellqZ2NCb1lZLWVqa3BJRHo4cWlDck9LTkFESjJBZ2JxdmpGTWhHTS1YZVVPLW01OHdLeGhKN2NyLV94eE41MlpiUlg1dw?oc=5",
@@ -384,6 +489,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-08T12:25:39.276671+00:00",
+          "returns_pct": {
+            "BTC": 0.133,
+            "ETH": -0.0323,
+            "SOL": 0.0747
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0039,
+            "ETH": 15.006,
+            "SOL": 15.0082
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -400,7 +525,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47816.56,
+            "observed_at": "2026-12-08T12:25:37.708201+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.133
+          }
+        }
       }
     }
   },
@@ -2018,6 +2155,26 @@
           "positive_assets": 1,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.1,
+          "observed_at": "2026-12-08T12:25:39.276818+00:00",
+          "returns_pct": {
+            "BTC": -0.1696,
+            "ETH": -0.4872,
+            "SOL": -0.1408
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0774,
+            "ETH": 60.0806,
+            "SOL": 60.0872
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2045,6 +2202,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.0526
+          },
+          "60": {
+            "price": 47816.56,
+            "observed_at": "2026-12-08T12:25:37.708201+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1696
           }
         }
       }
@@ -289971,68 +290139,5 @@
         }
       }
     }
-  },
-  {
-    "id": "1962fb8361112c8f42f0",
-    "title": "What Conditions Are Necessary for a Rise in Bitcoin (BTC) and XRP? Santiment Explains! - Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fVVRDZmtCVzJjTk5YZFNhcVE2akFWTW8wQWdnWFZybWFRcmNqaUdONzA2UkNMV2hhSklQXzQtVjhtYXdOck9tVUFYWTR3VlNaM0tJNmd1OVo?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-02T12:23:01+00:00",
-    "detected_at": "2026-12-02T12:30:32.810977+00:00",
-    "assets": [
-      "BTC",
-      "XRP"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "XRP"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "XRP": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 7.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 7.53,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-02T12:30:36.790962+00:00",
-    "alert_last_attempt_at": "2026-12-02T12:30:36.790980+00:00",
-    "alert_attempts": 1
   }
 ]
