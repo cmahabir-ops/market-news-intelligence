@@ -1,5 +1,117 @@
 [
   {
+    "id": "074aa9ebd6571bc6b2a8",
+    "title": "Bargain or burst bubble? Koreans pile into bitcoin's quantum selloff - The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xdXlRU3RWMjh0U0l5U1pFeUNMYkwwWURkMXN0aVlzRkFmVGpOQnhsQVh4QU9nc0dVZklTejZEb0ZtN1VnQ1lOREY0NWtnR0xCeEhJLXNEUQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-08T05:26:03+00:00",
+    "detected_at": "2026-12-08T05:30:31.972598+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 4.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 4.48,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47210.665,
+          "observed_at": "2026-12-08T05:30:33.007160+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1443.52,
+          "observed_at": "2026-12-08T05:30:33.199839+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.645,
+          "observed_at": "2026-12-08T05:30:33.463880+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47210.665,
+          "observed_at": "2026-12-08T05:30:33.007160+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "14490eaba6328604c9e7",
     "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ub2trLW9RbHFOeVJvanVpMUZaUVJ4d3pKOGJ6X3AwZUZscWNmdnlmRkhkMGpCZkIzaXl5U2duZWwxb19HaG5Pbjh2aVItTjdyWHdhQXhMMzg?oc=5",
@@ -92,7 +204,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.94,
+          "observed_at": "2026-12-08T05:30:33.687523+00:00",
+          "returns_pct": {
+            "BTC": -0.3066,
+            "ETH": -0.2291,
+            "SOL": 0.0
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9307,
+            "ETH": 4.9302,
+            "SOL": 4.9307
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -225,6 +358,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-08T05:30:33.687569+00:00",
+          "returns_pct": {
+            "XRP": -0.1136,
+            "BTC": -0.2277,
+            "ETH": -0.2381
+          },
+          "asset_elapsed_min": {
+            "XRP": 15.0254,
+            "BTC": 15.0371,
+            "ETH": 15.0342
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1141,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -241,7 +394,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.7914,
+            "observed_at": "2026-12-08T05:30:33.648697+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1136,
+            "benchmark_return_pct": -0.2277,
+            "excess_return_pct": 0.1141
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 47318.405,
@@ -370,6 +537,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-08T05:30:33.687603+00:00",
+          "returns_pct": {
+            "BTC": -0.2277,
+            "ETH": -0.2381,
+            "SOL": -0.159
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0371,
+            "ETH": 15.0342,
+            "SOL": 15.0292
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -386,7 +573,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47210.665,
+            "observed_at": "2026-12-08T05:30:33.007160+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2277
+          }
+        }
       }
     }
   },
@@ -503,6 +702,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-08T05:30:33.687628+00:00",
+          "returns_pct": {
+            "BTC": -0.2277,
+            "ETH": -0.2381,
+            "SOL": -0.159
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0371,
+            "ETH": 15.0342,
+            "SOL": 15.0292
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -519,7 +738,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47210.665,
+            "observed_at": "2026-12-08T05:30:33.007160+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2277
+          }
+        }
       }
     }
   },
@@ -287773,57 +288004,5 @@
         }
       }
     }
-  },
-  {
-    "id": "a626bebc945344c9de46",
-    "title": "Jamaica is preparing new stablecoin 'off-ramp' law - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEF0NmNQcFNXNHVkcjRVQVlSVm01T2pYR2F6ZElkaVFEYVdieWNCdkJVYTFkaFJYMFRzSEVtUzBMX3R0Smx3bHpFTjdHWmFRTjc0ZUNhUV95ZzItbzNOT0FVbUNoclNhSTlQYUlKTzNETGZmMG5NU0xmcUhIcUtqRHhvcndCcURDWm5La2luT1lsZmswdkRyMGc4RUpvOF9uVUpr?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-01T19:34:00+00:00",
-    "detected_at": "2026-12-02T06:50:28.557687+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 676.5,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 676.48,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
