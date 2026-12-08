@@ -1,5 +1,117 @@
 [
   {
+    "id": "9772d93faa8480b11325",
+    "title": "Bitcoin rebounds to $47,400 after roughly 20% slide since Wednesday - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlQkx5UjFfWHVwVGxGME1JRVV5UWhmZHNaY2dYSHhtWE5BT29hclg1WF90ckkwV3B6a2JMRzhJU1RPczZ6WnVTR3Fja3FIQnV2VjhRa2ZvZ0UtWTJKeTlVNmZtOGQ4VmhGeEtBLVFReDY0dw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-08T00:22:40+00:00",
+    "detected_at": "2026-12-08T00:30:36.868259+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 7.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 7.95,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47145.37,
+          "observed_at": "2026-12-08T00:30:38.386196+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1437.405,
+          "observed_at": "2026-12-08T00:30:38.568495+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.17,
+          "observed_at": "2026-12-08T00:30:38.829550+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47145.37,
+          "observed_at": "2026-12-08T00:30:38.386196+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "3074723cf71cc9f5e704",
     "title": "Bitcoin faces quantum threat, Quantus CEO warns of cryptographic vulnerabilities - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3VXMmQ1bmF6ZzY3MzBSUFVMOE9UTWsxLW9BOGZmeXJuWnZya252WDUyR2hyekZKSU9keENaQmN5ZXpXNmJrWUoyQUhjM1l0M0RnLWZadnNKOTBUbUVobWxaM2Y0aE5pX2NPRTkzVGQ3LXNZYXBQTkxRUzBtdUd2NHo0TTdoTDJ1RWFFdmE1em16WW05Z3ZSSGIwZkJ0ZFhVWGdVejVzek5Rbjg?oc=5",
@@ -112,6 +224,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.09,
+          "observed_at": "2026-12-08T00:30:39.003643+00:00",
+          "returns_pct": {
+            "BTC": -0.7659,
+            "ETH": -0.5218,
+            "SOL": -0.1097
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0799,
+            "ETH": 15.0785,
+            "SOL": 15.0754
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -128,7 +260,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47145.37,
+            "observed_at": "2026-12-08T00:30:38.386196+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.7659
+          }
+        }
       }
     }
   },
@@ -687,6 +831,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.09,
+          "observed_at": "2026-12-08T00:30:39.003728+00:00",
+          "returns_pct": {
+            "BTC": -1.8447,
+            "ETH": -1.473,
+            "SOL": -0.8546
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0783,
+            "ETH": 60.0774,
+            "SOL": 60.0773
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -714,6 +878,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.8945
+          },
+          "60": {
+            "price": 47145.37,
+            "observed_at": "2026-12-08T00:30:38.386196+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.8447
           }
         }
       }
@@ -286840,57 +287015,5 @@
     "alert_delivered_at": "2026-12-02T02:40:37.010424+00:00",
     "alert_last_attempt_at": "2026-12-02T02:40:37.010437+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "eb2bae5da2026c2d23c4",
-    "title": "David Sacks accuses Anthropic of using AI safety fears to push regulatory capture - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MdWxlLVl0NzFvZTR4cXZTY0JuZEUzZGh0YUdxOXo5cnI0RVp1SjA2ejZneUlBenhreWo0ZG5xbXBFTFYzanFLUTBuM2pwV19PRDVfRnNLcFNWYjRkaldMU2ctWHg3SUdJTkl0OTJwRjFoVUQ4azVMbU9zSQ?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-02T02:05:31+00:00",
-    "detected_at": "2026-12-02T02:30:34.463933+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 25.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 25.06,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
