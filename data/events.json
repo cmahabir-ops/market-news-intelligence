@@ -1,5 +1,118 @@
 [
   {
+    "id": "a327f27cc80ed5af5196",
+    "title": "Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MczFXTXg4c2Vua1lIbkFPeTlOUlpPOW02VWloRGNQMkc0TzdoYjUxYVFaSl9ZVDRYWG8zY1IzNlBacEtvV3VfT0hDaGFvTzczTS1QRDUzckZ0bjVva0YwdDZFZ3pSZnRr?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-08T17:30:00+00:00",
+    "detected_at": "2026-12-08T18:10:37.293294+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 40.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 40.62,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47533.025,
+          "observed_at": "2026-12-08T18:10:39.575474+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1441.84,
+          "observed_at": "2026-12-08T18:10:39.816707+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 60.775,
+          "observed_at": "2026-12-08T18:10:40.713388+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47533.025,
+          "observed_at": "2026-12-08T18:10:39.575474+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "327ed7f9926e8155fb85",
     "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
@@ -269,6 +382,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.14,
+          "observed_at": "2026-12-08T18:10:41.452597+00:00",
+          "returns_pct": {
+            "BTC": 1.554,
+            "ETH": 1.3129,
+            "SOL": 1.4777
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1135,
+            "ETH": 15.1121,
+            "SOL": 15.119
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -285,7 +418,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47533.025,
+            "observed_at": "2026-12-08T18:10:39.575474+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.554
+          }
+        }
       }
     }
   },
@@ -1533,6 +1678,30 @@
             "SMH": 14.9941,
             "XLK": 14.9899,
             "BTC": 15.0008
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 5,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.13,
+          "observed_at": "2026-12-08T18:10:41.452706+00:00",
+          "returns_pct": {
+            "SPY": 0.2216,
+            "QQQ": 0.3789,
+            "SMH": 0.5908,
+            "XLK": 0.4223,
+            "BTC": 2.6074
+          },
+          "asset_elapsed_min": {
+            "SPY": 60.1028,
+            "QQQ": 60.1014,
+            "SMH": 60.102,
+            "XLK": 60.1054,
+            "BTC": 60.0986
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -12298,6 +12467,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -1.6866
+          },
+          "240": {
+            "price": 47533.025,
+            "observed_at": "2026-12-08T18:10:39.575474+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2169
           }
         }
       }
@@ -12498,6 +12678,19 @@
             "change_pct": -1.8521,
             "benchmark_return_pct": -1.6866,
             "excess_return_pct": -0.1655
+          },
+          "240": {
+            "price": 1441.84,
+            "observed_at": "2026-12-08T18:10:39.816707+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.434,
+            "benchmark_return_pct": -0.2169,
+            "excess_return_pct": -0.2171
           }
         },
         "benchmark_asset": "BTC",
@@ -289084,58 +289277,6 @@
       "exclusions": [
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "ef2a98204f846cc8b6ff",
-    "title": "Pendle’s Boros passes $25 billion in cumulative trading volume - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QbGktaEFrYzNqZ2VXZ3NQWWtfbGg5MlBDa1RKeE56RXpQN1dVdHJpR1lhM0h6TUJJN2k5RXhuM1VuZzlsZUo1RzdJQjExWHg1U0VLcm84Q2UyZnFfdDJzMFMzYTlNZG9tbHFNSG1fcWZ5RE9h?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-02T17:06:43+00:00",
-    "detected_at": "2026-12-02T18:30:37.426962+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 83.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 83.91,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
       ],
       "forecast_ready": false
     },
