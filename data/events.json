@@ -1,5 +1,86 @@
 [
   {
+    "id": "30000e2d81c5dc765244",
+    "title": "European Shares Advance as Oil Prices Decline Ahead of Federal Reserve Interest Rate Decision - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVYRHh1QmhtbnFKSERpdS1NbC1oUmhvcFN1VlgyYjR0ODgxUGZaTjV5ckFQc2xfTktiLTVlVDBaNlBSbWZJYmJRQms1eFVIUmFQdjlkN3FSYWRRWEJsbjMxdjEtN2pMdmRYMjZ1UWc2b2RwLVRHVnk1X3ZEMFNNd2dCWGRGMmtMZmt3?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-08T09:58:17+00:00",
+    "detected_at": "2026-12-08T11:20:40.267391+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 82.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 82.39,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47821.315,
+          "observed_at": "2026-12-08T11:20:42.036336+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {}
+  },
+  {
     "id": "5931ce53cab17a7496b8",
     "title": "Hyperliquid’s weekly revenue hits record $33M, up 84% amid bitcoin volatility - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM2o3dDVQVWpuUUpCem5nMDNGeWljeXFrekl0WENUZk9GOEk1ZnNMSGwtY2xmSGU2bG1HQnZ3Q1hCbTlOOVBsRVNKcDdBMGtQbklxYWxUYXhSTHR1dDB1YmMycVdFYzFTNkg3d0dxekxlTVBFRk5BNEl6UGc4UXhXQnJhU1Jnd1oyaE5EZG5KQmlvUWtwNHE1WGc5cC1KbjJsSWlZ?oc=5",
@@ -112,6 +193,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-08T11:20:42.771945+00:00",
+          "returns_pct": {
+            "BTC": 0.3813,
+            "ETH": 0.5166,
+            "SOL": 0.2747
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0158,
+            "ETH": 15.0169,
+            "SOL": 15.0164
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -128,7 +229,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47821.315,
+            "observed_at": "2026-12-08T11:20:42.036336+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3813
+          }
+        }
       }
     }
   },
@@ -2128,6 +2241,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.06,
+          "observed_at": "2026-12-08T11:20:42.772088+00:00",
+          "returns_pct": {
+            "BTC": 0.544,
+            "ETH": 1.0098,
+            "SOL": 0.3499
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0497,
+            "ETH": 60.0508,
+            "SOL": 60.0511
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2155,6 +2288,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1072
+          },
+          "60": {
+            "price": 47821.315,
+            "observed_at": "2026-12-08T11:20:42.036336+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.544
           }
         }
       }
@@ -289919,135 +290063,5 @@
     "alert_delivered_at": "2026-12-02T11:45:31.312366+00:00",
     "alert_last_attempt_at": "2026-12-02T11:45:31.312383+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "dfe73888a7a945de8eda",
-    "title": "Hawkish expectations for the Federal Reserve are intensifying, potentially forcing the Bank of Japan to accelerate interest rate hikes! - 富途牛牛",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODRIaUV3V0JRdnJadW4wZFpkak9scjNuMVVYekxCNU5VTE1MWFFhOFFZWjdSLUNYdWNMSk9Zalc1NEg3VlNUNkJxTVdweFVpNFEtcHAyMFl4RFplWTRQcnZGV05jSnlKT1F1VXRJQjQzcXExdE41OTk1UlV0OTE4VVE5SkUyZVo2SUVjNEg4eU9MMEVVSmh1NF8xd29BMXNWTTUybUhoT0N0aEZ5YkhOMkJfM1ZCYlRoeWRnY2ZlNzVjZw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-02T10:33:17+00:00",
-    "detected_at": "2026-12-02T11:35:30.401126+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 62.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "central_bank_rate_decision",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 62.22,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 59775.165,
-          "observed_at": "2026-12-02T11:35:32.651802+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.07,
-          "observed_at": "2026-12-02T11:40:36.552487+00:00",
-          "returns_pct": {
-            "BTC": -0.0281
-          },
-          "asset_elapsed_min": {
-            "BTC": 5.0545
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 14.99,
-          "observed_at": "2026-12-02T11:50:32.046447+00:00",
-          "returns_pct": {
-            "BTC": 0.271
-          },
-          "asset_elapsed_min": {
-            "BTC": 14.9773
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.06,
-          "observed_at": "2026-12-02T12:35:36.064398+00:00",
-          "returns_pct": {
-            "BTC": 0.2931
-          },
-          "asset_elapsed_min": {
-            "BTC": 60.0489
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {}
   }
 ]
