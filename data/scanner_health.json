@@ -1,29 +1,26 @@
 {
-  "started_at": "2026-12-08T13:35:25.779720+00:00",
+  "started_at": "2026-12-08T13:40:41.702395+00:00",
   "feeds": [
     {
       "source": "Google News - Markets",
-      "status": "ok",
-      "entries": 52,
-      "dated": 52,
-      "http": 200,
-      "processed_limit": 52,
-      "duration_seconds": 0.47
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 7.67
     },
     {
       "source": "Google News - Crypto",
-      "status": "ok",
-      "entries": 100,
-      "dated": 100,
-      "http": 200,
-      "processed_limit": 60,
-      "duration_seconds": 0.5
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 8.67
     },
     {
       "source": "Federal Reserve Press Releases",
-      "status": "error",
-      "error_type": "HTTPError",
-      "duration_seconds": 0.07
+      "status": "ok",
+      "entries": 20,
+      "dated": 20,
+      "http": 200,
+      "processed_limit": 20,
+      "duration_seconds": 0.06
     },
     {
       "source": "SEC Press Releases",
@@ -32,7 +29,7 @@
       "dated": 25,
       "http": 200,
       "processed_limit": 25,
-      "duration_seconds": 0.08
+      "duration_seconds": 0.06
     },
     {
       "source": "BLS Latest Economic Indicators",
@@ -41,7 +38,7 @@
       "dated": 1,
       "http": 200,
       "processed_limit": 1,
-      "duration_seconds": 0.08
+      "duration_seconds": 0.22
     },
     {
       "source": "Federal Reserve Speeches and Testimony",
@@ -50,7 +47,7 @@
       "dated": 15,
       "http": 200,
       "processed_limit": 15,
-      "duration_seconds": 0.07
+      "duration_seconds": 0.04
     },
     {
       "source": "NVIDIA Official Press Releases",
@@ -59,7 +56,7 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.2
+      "duration_seconds": 0.19
     }
   ],
   "edgar": [
@@ -99,8 +96,8 @@
       "filings": 1
     }
   ],
-  "completed_at": "2026-12-08T13:35:29.155523+00:00",
-  "new_events": 3,
+  "completed_at": "2026-12-08T13:41:00.318782+00:00",
+  "new_events": 1,
   "total_events": 2000,
   "alert_failures": 0
 }
