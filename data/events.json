@@ -1,5 +1,86 @@
 [
   {
+    "id": "d98a1b49452bc6348d46",
+    "title": "The Federal Reserve is poised to hike interest rates for the second time this year - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXJaMjgybnFwMmsxNGRNeTBBaXFYS3AyZnNURjY0Ni1aUFhxaFBBQ05MNTRPUWlZd283MEQwa09lZWFMRUpXeWFCNEFVNXVpcnFiM2gzdURyczRRRGJhcjdwMmtrNzI2RUt3NzRPMjMzTnQtaWxnVE5OQmVDc3pGN2JPd3hVcUhJelFldzg2SndLRFdhSXdyekgwQXRGeVI0?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "detected_at": "2026-12-09T03:50:34.346962+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 230.6,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 230.57,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47180.39,
+          "observed_at": "2026-12-09T03:50:36.906656+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {}
+  },
+  {
     "id": "6ce8c458176d5a347f12",
     "title": "Keep a close watch on the Federal Reserve tonight: After NVIDIA’s fifth consecutive decline and divergence among memory chip stocks, what should investors look for in the dot plot? - 富途牛牛",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmlIYmZXQlUwYjZLaHlMRVNjNUU3YU1FNW1ZNkhrcjRPS21lMVFMUHFRUXlIVUJiMEdjTGdONWVzSDhpekdReW9jcEFmbUJ5WFh3eGRFWjhBVm56dkVEOE1obGVtSXRTcVM4VEw5MzZJYk5PcUhXSk1MRTBPcXBIX1lMQ1lqQ2NjVXFSZnBDdjEwRGFNbGFDUzQ5MkgyNWM?oc=5",
@@ -62,7 +143,7 @@
         "QQQ",
         "SPY"
       ],
-      "status": "awaiting_baseline",
+      "status": "baseline_missed",
       "baseline": {},
       "windows": {},
       "detection_delay_eligible": false
@@ -183,6 +264,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 5.0214
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.06,
+          "observed_at": "2026-12-09T03:50:38.668183+00:00",
+          "returns_pct": {
+            "BTC": 0.3797
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.029
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -288723,68 +288820,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "fe527cb0a86e8d03109e",
-    "title": "Moscow Exchange launches Bitcoin and Ether trading - grafa.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1EweThCVGhJZjFMRWxVVmNubWd0Rkp3TkwxVGM1ak9rUG1QZElIeTJtalplb2RzTGY2NXhEanJqWUVGUmVTNW9wYW10Und5dnVqeUd0YndhWHVYZVFLazFKU3h3dGlVNXRmLVdwaUl2VVpocVlRQXVhdjRYaEZXbXI2Z0NxUTJaUEVKRXY1MjI4WWxlVUpSV1lNX0tfY3N3cUg0dG10cS1TMExlSGFUaWFlZDlnbU5EZ1drRVI0ZkltbEFrRThMb1ZPdmExTXM?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-03T03:48:00+00:00",
-    "detected_at": "2026-12-03T03:50:36.531991+00:00",
-    "assets": [
-      "BTC",
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 2.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 2.61,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-03T03:50:39.003639+00:00",
-    "alert_last_attempt_at": "2026-12-03T03:50:39.003654+00:00",
-    "alert_attempts": 1
   }
 ]
