@@ -1,5 +1,89 @@
 [
   {
+    "id": "17b78bd440c1634dec8a",
+    "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-09T21:53:33+00:00",
+    "detected_at": "2026-12-09T23:30:36.738179+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Potentially bearish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 97.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 97.06,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 50325.145,
+          "observed_at": "2026-12-09T23:30:38.646818+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {},
+    "alert_delivered_at": "2026-12-09T23:30:40.731172+00:00",
+    "alert_last_attempt_at": "2026-12-09T23:30:40.731188+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "8a7dd892ab19848000f0",
     "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2FELUpOcFhmdnJCNnZQRG5fQjlhYm5qLWMzZ3BCNjBpMXg4aTZBUGZSbzJMbUlSUUtzbVN4RzR5dzVqWU84STVobG8tVWU4THVJaFhMVmQ0MGFMeldFNk5yLWwyb0hVMnBJSHZSWGlXdlN1YlFVeVdSTjU3ZDk3VzU0amNVNTdiNTJCTWdrOUlKRWxSelE?oc=5",
@@ -221,6 +305,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 4.9713
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.08,
+          "observed_at": "2026-12-09T23:30:39.943617+00:00",
+          "returns_pct": {
+            "BTC": 0.1776
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0535
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -1693,6 +1793,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.01,
+          "observed_at": "2026-12-09T23:30:39.943694+00:00",
+          "returns_pct": {
+            "BTC": 0.4145,
+            "ETH": 0.0997,
+            "SOL": -0.1289
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9865,
+            "ETH": 59.9887,
+            "SOL": 59.9946
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1720,6 +1840,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.4446
+          },
+          "60": {
+            "price": 50325.145,
+            "observed_at": "2026-12-09T23:30:38.646818+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4145
           }
         }
       }
@@ -13041,6 +13172,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.4458
+          },
+          "240": {
+            "price": 50325.145,
+            "observed_at": "2026-12-09T23:30:38.646818+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.6376
           }
         }
       }
@@ -13238,6 +13380,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.4458
+          },
+          "240": {
+            "price": 50325.145,
+            "observed_at": "2026-12-09T23:30:38.646818+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.6376
           }
         }
       }
@@ -289615,57 +289768,5 @@
         }
       }
     }
-  },
-  {
-    "id": "271aef13d6434be5e0b5",
-    "title": "Wall Street futures fall up to 1% as investors await Huang's congressional hearing - India Infoline",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaW9rQ1VFOGRtNXgzbjhlSUhlOHpNUjZYVkZaYUJ5MkxiSnBNaFNoYVpOd3NTb193Mmw1TWROYmhzekN0cjRTTzVLeWpmdVl1R2tYSzNXQXpwQXVtcXR0dkdabXoyV01vODJ3V2RXaHpRSHZwaHRSRHpPdW5ZVHdoMTh0cllCMm5JeElBWGV2TVNsaFRUZnhwTWFhMWQ1X1p6U29xeUtaMXo3SG1zU1l3ZEltU0I4NHlmSTdGb0tDN0ZIQmo4ZjFXdQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-03T13:41:38+00:00",
-    "detected_at": "2026-12-03T20:00:40.829299+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 379.0,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 379.05,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
