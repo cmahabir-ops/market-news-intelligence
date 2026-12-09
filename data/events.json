@@ -1,5 +1,56 @@
 [
   {
+    "id": "eae25f338fd7278e0c81",
+    "title": "U.S. Labor Department Finalizes 401(k) Crypto Investment 'Safe Harbor'; SEC Overhauls Broker Custody Rules - finance.biggo.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUWJ5TUxmbHIzUTBWcHIwVVZjcW1keUlVZHBDTHNUcUh2VE1yT01BOUZyYS1UTktUSnhsTUZEVGVNaUQzYUU4cUc3OFgybHVXalFMWVlwM1dyQ0xXTWFVLUNUMXdxUHBRWGR5aXRfQWtFTm1ydFE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-09T18:25:00+00:00",
+    "detected_at": "2026-12-09T18:30:45.508906+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 5.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 5.76,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "6b94148ff7d6a75fd495",
     "title": "'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going Next. - 24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPamxFNWx3UmNqckNxV0RYeUhmNHNfQUFSZi1tbmFNa1ZrV3dORmR4VGFpcVMxWW14b2V3MGg2Yk1iYnlNa2Q3VmxRdF9ObWxMNmlIT3lQdmQ0ZS1LNTBYM2xNZmlWSVRnRUhqRFdyLTFIeDdwa3JFMURvNmtRN0VRd004SjVXSTBJSEdNMk1fUzlTZnB4WkgzWFo2WVF5TnJYdlFIMHRhNzNGLU11YUNtWU9KLWVPWklfVUo2aHkwWTU0S3FWMEwyRF96Y21vU3gtMWYxcDN4c3dGNFRiZWlqUENBZnl2M3BSOFRFZUZ3?oc=5",
@@ -92,7 +143,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.31,
+          "observed_at": "2026-12-09T18:30:48.566111+00:00",
+          "returns_pct": {
+            "BTC": 0.1465,
+            "ETH": 0.1798,
+            "SOL": 0.3384
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.2915,
+            "ETH": 5.2907,
+            "SOL": 5.2932
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -359,6 +431,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.31,
+          "observed_at": "2026-12-09T18:30:48.566221+00:00",
+          "returns_pct": {
+            "BTC": -0.0867,
+            "ETH": -0.05,
+            "SOL": 0.1286
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.2915,
+            "ETH": 15.2927,
+            "SOL": 15.2944
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -375,7 +467,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 50816.595,
+            "observed_at": "2026-12-09T18:30:47.689686+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0867
+          }
+        }
       }
     }
   },
@@ -529,7 +633,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 50816.595,
+            "observed_at": "2026-12-09T18:30:47.689686+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1162
+          }
+        }
       }
     }
   },
@@ -14015,6 +14131,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 2.0911
+          },
+          "240": {
+            "price": 50816.595,
+            "observed_at": "2026-12-09T18:30:47.689686+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.3531
           }
         }
       }
@@ -14212,6 +14339,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 2.0911
+          },
+          "240": {
+            "price": 50816.595,
+            "observed_at": "2026-12-09T18:30:47.689686+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.3531
           }
         }
       }
@@ -21127,6 +21265,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -25302,6 +25453,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -28386,6 +28550,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -34127,6 +34304,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -34830,6 +35020,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -35101,6 +35304,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -37235,6 +37451,19 @@
             "change_pct": 2.1102,
             "benchmark_return_pct": -0.278,
             "excess_return_pct": 2.3882
+          },
+          "240": {
+            "price": 70.19,
+            "observed_at": "2026-12-09T18:30:48.035883+00:00",
+            "quote_at": "2026-12-09T18:30:43+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 2.572,
+            "benchmark_return_pct": -0.4315,
+            "excess_return_pct": 3.0035
           }
         },
         "benchmark_asset": "SPY",
@@ -37545,6 +37774,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -38846,6 +39088,19 @@
             "change_pct": 1.2233,
             "benchmark_return_pct": -0.1096,
             "excess_return_pct": 1.3329
+          },
+          "240": {
+            "price": 132.46,
+            "observed_at": "2026-12-09T18:30:48.095817+00:00",
+            "quote_at": "2026-12-09T18:30:46+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.908,
+            "benchmark_return_pct": -0.1433,
+            "excess_return_pct": 2.0513
           }
         },
         "benchmark_asset": "QQQ",
@@ -288290,58 +288545,6 @@
       "review_candidate": false,
       "exclusions": [
         "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "5f6ebd244d3c304791a6",
-    "title": "Stock Futures Mixed as Investors Await Huang Testimony - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNG5rYjN4Yk5BNVFjc054LVkxQW5hT3ZCTzg4bkhLZ1J5bWNIdFJnTVlQY0NQMEVIbjU3UEpyQl9BZHpTWGdJTHg5UVFnekg2T0E5c0lEbENkM2VsWGoteElucWwtYUROeGk2Q1RuUFZDN1pjbDFVcGtmY2owRm83ZFczenRDZjF6bHBicnY5S2g1Y09NckZWUTFIN1ZmVzg?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-03T09:59:00+00:00",
-    "detected_at": "2026-12-03T14:35:44.737814+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 276.7,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 276.75,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
         "original_source_unverified"
       ],
       "forecast_ready": false
