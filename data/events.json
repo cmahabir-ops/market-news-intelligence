@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.83,
+          "observed_at": "2026-12-09T16:05:37.472317+00:00",
+          "returns_pct": {
+            "BTC": 0.1636,
+            "ETH": 0.0396,
+            "SOL": -0.2546
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8031,
+            "ETH": 4.7997,
+            "SOL": 4.7979
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -229,7 +250,32 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.83,
+          "observed_at": "2026-12-09T16:05:37.472383+00:00",
+          "returns_pct": {
+            "SPY": 0.0234,
+            "QQQ": 0.078,
+            "SMH": 0.2717,
+            "XLK": 0.1368,
+            "BTC": 0.1636
+          },
+          "asset_elapsed_min": {
+            "SPY": 4.798,
+            "QQQ": 4.7968,
+            "SMH": 4.7977,
+            "XLK": 4.797,
+            "BTC": 4.8031
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 5,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {}
@@ -614,6 +660,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.0,
+          "observed_at": "2026-12-09T16:05:37.472469+00:00",
+          "returns_pct": {
+            "BTC": 0.0808,
+            "ETH": -0.1148,
+            "SOL": -0.0478
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9783,
+            "ETH": 14.9761,
+            "SOL": 14.9802
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -630,7 +696,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 50656.195,
+            "observed_at": "2026-12-09T16:05:36.046897+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0808
+          }
+        }
       }
     }
   },
@@ -2517,6 +2595,30 @@
           "primary_excess_return_pct": -0.0416,
           "positive_assets": 1,
           "negative_assets": 4,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.95,
+          "observed_at": "2026-12-09T16:05:37.472563+00:00",
+          "returns_pct": {
+            "NVDA": 1.2668,
+            "AMD": 1.7968,
+            "SMH": 0.4594,
+            "QQQ": 0.0367,
+            "SPY": -0.1413
+          },
+          "asset_elapsed_min": {
+            "NVDA": 59.9261,
+            "AMD": 59.9256,
+            "SMH": 59.931,
+            "QQQ": 59.9277,
+            "SPY": 59.9333
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": 1.2301,
+          "positive_assets": 4,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
