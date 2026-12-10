@@ -1,5 +1,86 @@
 [
   {
+    "id": "d2c48cebcf485916eb5e",
+    "title": "US Federal Reserve raises rates and signals more hikes in 2027 despite Trump's call for cuts - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjhCV1JfOXNwWk9KQkQ3NTA5RWhFWWVrai16VG5ZM1cybFFsZzF0TFQ3dnNJb0hPbWQtZWJKbkFRcHV6M2haX3Y4ZXJMZnc2WXlIWWFFdjRpWFVLRDMwZm03clJBdk52dndzaEU3cnhEZWhWZ1V0bHZZbVVEN2U5SG0zdF9XYkdzNXpOWkFoQTR0R0ZVSEg2cl9MWF9fb2M?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-09T19:43:33+00:00",
+    "detected_at": "2026-12-10T11:10:34.231457+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 927.0,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "central_bank_rate_decision",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": "c09376d3e2f485f7e84a",
+    "duplicate_status": "possible_duplicate",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "A",
+      "kind": "direct_candidate",
+      "delay_min": 927.02,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "late_or_invalid_feed_timestamp",
+        "possible_duplicate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48160.205,
+          "observed_at": "2026-12-10T11:10:36.078192+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {}
+  },
+  {
     "id": "64ca2c255e7b760837a8",
     "title": "Singapore Shares End in Green Following US Fed Reserve Chair Comments - Yahoo Finance Singapore",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3FwVjRZN3gxcUxjX1ZJTm5BOElHUG1JQUxmWHR3VnFVQmQtc3hBX3RWbnhSMnhlMXlybnVIaTg3cEc2TXA1N25vXzBQWnVkN0U4djU1VW9vdVlhdkdZeFlhVXNLdk5TNkpidTl3blk0dmhja2dWUkllX2lRd052NVVfdDhrWlVoNGZSaGdB?oc=5",
@@ -285,6 +366,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-10T11:10:36.713611+00:00",
+          "returns_pct": {
+            "BTC": 0.6282,
+            "ETH": 0.486,
+            "SOL": 0.4438
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0145,
+            "ETH": 15.0154,
+            "SOL": 15.0167
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -301,7 +402,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48160.205,
+            "observed_at": "2026-12-10T11:10:36.078192+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.6282
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-10T10:55:36.535950+00:00",
@@ -1037,6 +1150,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 2,
           "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.92,
+          "observed_at": "2026-12-10T11:10:36.713730+00:00",
+          "returns_pct": {
+            "BTC": 0.6113,
+            "ETH": 0.6562,
+            "SOL": 0.4606
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9121,
+            "ETH": 59.9109,
+            "SOL": 59.9129
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -289500,135 +289633,5 @@
         }
       }
     }
-  },
-  {
-    "id": "553921c8fabe701cf580",
-    "title": "What To Expect From the November Jobs Report on Friday - Investopedia",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWRpT0ljekhJZklTa2dQVTNxVEVRSVFXZXE5Q2s3UUFsUGhBYkZhdmNFVVMzQzVsMl83TnVGcXJGZ2UyT1VBbWdVODFaRDBfUkFwYjZhdElaaVBabC1qVUR6SkVVUzN4LTZMQlI3clM2NU53bVpTZXNiVXBCZnJmWTVOUFJ6WnlDWnhjWFZSN0NwalB2RjRuLUxRQ2RheWozRUFCYmI1UzdsSENOQzBjRG91QQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-03T17:05:49+00:00",
-    "detected_at": "2026-12-04T06:10:34.839973+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 784.8,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "employment_release",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 784.76,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 51622.095,
-          "observed_at": "2026-12-04T06:10:36.674673+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 4.97,
-          "observed_at": "2026-12-04T06:15:34.633532+00:00",
-          "returns_pct": {
-            "BTC": 0.5043
-          },
-          "asset_elapsed_min": {
-            "BTC": 4.9475
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 14.96,
-          "observed_at": "2026-12-04T06:25:34.530337+00:00",
-          "returns_pct": {
-            "BTC": 0.141
-          },
-          "asset_elapsed_min": {
-            "BTC": 14.9562
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.02,
-          "observed_at": "2026-12-04T07:10:38.081682+00:00",
-          "returns_pct": {
-            "BTC": -0.882
-          },
-          "asset_elapsed_min": {
-            "BTC": 59.9977
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {}
   }
 ]
