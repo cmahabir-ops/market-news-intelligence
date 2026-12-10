@@ -1,5 +1,118 @@
 [
   {
+    "id": "7f6ce9a7fb5fa9e8c605",
+    "title": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys - CCN.com",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFZoemFNVE5XbnFLMDZCUy1OWU82MHg0dDliU3NtOXA5UE85MW9ndEwyX2JoYnMyUUFYVDFHOVlocEJFbWJXaldQRUxYYkxBUU9Ma0JmaHNpc2ZCN1NpUGxNVm1HN3ViZV94cDh4TFdIUWVkV1BCWVNONl9xVzMwZmFnNllOY0o2aEVzQ19kajM3c2FFTEFrSlluc1g?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-10T09:56:44+00:00",
+    "detected_at": "2026-12-10T10:15:34.641897+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 18.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 18.84,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47729.405,
+          "observed_at": "2026-12-10T10:15:35.869672+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1460.47,
+          "observed_at": "2026-12-10T10:15:36.137426+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.53,
+          "observed_at": "2026-12-10T10:15:36.393724+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47729.405,
+          "observed_at": "2026-12-10T10:15:35.869672+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "0192ab0a00ae2591966d",
     "title": "BTC Price Prediction: $177M Whale Buy Ahead of US CPI - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXByYnpYSzRfWjJCMTFLRWZlUjdrWkl3Snk1Z1FIQk1zZ0FtTHZjUWI2XzJsNk9MaEU3Xy0tZC1TQjNqQU1wS2g4eU1meEg2c2JJRXMtT3YtQ2c0NmxSNVl2d1FuUi05bWRoa25HMURPd3A5c2dYZXpKQTlTOUNXMHZjSTBlemVLVGJSbkRlSllCR3NhQU5Ia2J2YUppNmI2Ml9wWG1vT0Y5b0V4ellpdkM5YTVvMzRrOXc?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.92,
+          "observed_at": "2026-12-10T10:15:36.653697+00:00",
+          "returns_pct": {
+            "BTC": -0.2887,
+            "ETH": -0.219,
+            "SOL": -0.2931
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9086,
+            "ETH": 4.9092,
+            "SOL": 4.9107
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -223,6 +357,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.83,
+          "observed_at": "2026-12-10T10:15:36.653746+00:00",
+          "returns_pct": {
+            "BTC": -0.0054,
+            "ETH": 0.0545,
+            "SOL": -0.0336
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.8198,
+            "ETH": 14.8222,
+            "SOL": 14.8227
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -289708,56 +289862,5 @@
         }
       }
     }
-  },
-  {
-    "id": "9cb740e9159f014cb8cb",
-    "title": "Latest cryptocurrency crash precipitated by NSA quantum computing warning - World Socialist Web Site",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wUU51WWNTbThMdHNQaDVIVExGOHlkOW1hbENWUWJnME9YcFo0TWExU3dXMThtR1JMX09LdHRubG8zbXR2SHZkdlpYa09PRzBYZ19aUDB5ZVVTZ1hmbUh2cFRRajIwal9M?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-04T05:11:49+00:00",
-    "detected_at": "2026-12-04T05:20:31.565793+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 8.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 8.71,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
