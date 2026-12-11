@@ -92,7 +92,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.84,
+          "observed_at": "2026-12-11T19:40:34.573704+00:00",
+          "returns_pct": {
+            "XRP": 0.0521,
+            "BTC": 0.0249,
+            "ETH": 0.0406
+          },
+          "asset_elapsed_min": {
+            "XRP": 4.8275,
+            "BTC": 4.8359,
+            "ETH": 4.8339
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0272,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -350,6 +371,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.02,
+          "observed_at": "2026-12-11T19:40:34.573769+00:00",
+          "returns_pct": {
+            "SOL": 0.2854,
+            "BTC": 0.0452,
+            "ETH": 0.1577
+          },
+          "asset_elapsed_min": {
+            "SOL": 15.0142,
+            "BTC": 15.0139,
+            "ETH": 15.0132
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.2402,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -366,7 +407,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 56.215,
+            "observed_at": "2026-12-11T19:40:34.446822+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2854,
+            "benchmark_return_pct": 0.0452,
+            "excess_return_pct": 0.2402
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 46618.815,
@@ -2005,6 +2060,26 @@
           "positive_assets": 1,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.1,
+          "observed_at": "2026-12-11T19:40:34.573892+00:00",
+          "returns_pct": {
+            "BTC": -0.2689,
+            "ETH": -0.1762,
+            "SOL": -0.8816
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0936,
+            "ETH": 60.0919,
+            "SOL": 60.0911
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -2032,6 +2107,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.0685
+          },
+          "60": {
+            "price": 46639.895,
+            "observed_at": "2026-12-11T19:40:34.037669+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2689
           }
         }
       }
