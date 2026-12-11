@@ -1,5 +1,57 @@
 [
   {
+    "id": "83c57312a2f5a8937f0d",
+    "title": "Bank capital rules expand credit insurance options - Business Insurance",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzBCMXNQYklueFJxMnoxdHl1dkRyM1VmNEVOS3RDdm1acUpPWjBRdHViM3lqMlNKOVFXbUVza1o0V3pBNk5xcWZ5WENkbVVFa3ZFc0RqRTh5LVNEVVBseFZrSVVCd0NMNTBhV0pMV1Jnb3AxU2otOTdSc1I2eUxMa3htbHQ5N1VsalpENGdn?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-10T20:52:37+00:00",
+    "detected_at": "2026-12-11T14:40:45.584212+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 1068.1,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 1068.14,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "04e803c0a9e728f3c71b",
     "title": "Ethereum’s Glamsterdam Upgrade Set For Jan 26 - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGlxWVB2aWZLUXUwUXJWSW8tNzV4OU1Sb2NMeV9jd3puRjBzdW9oWWc4TkNFSXV0akI3bWxjcm9PcjVTLXY1SGhmOFJaQUVLenl6TUtCYnRKUG9DOW9tLVhoSEhJaVp2OFNfbmZRZ3VsczRLRWtCU3BoV3ZUUEJDUGRFS1ZpR0x5RmVScHlkZXozS2JqZzBSZzVYQXVRQTFtdlM4?oc=5",
@@ -92,7 +144,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.12,
+          "observed_at": "2026-12-11T14:40:47.471090+00:00",
+          "returns_pct": {
+            "ETH": -0.3839,
+            "BTC": -0.5093,
+            "SOL": -0.4866
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.112,
+            "BTC": 5.1131,
+            "SOL": 5.1133
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1254,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -239,6 +312,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.18,
+          "observed_at": "2026-12-11T14:40:47.471177+00:00",
+          "returns_pct": {
+            "BTC": -1.1725,
+            "ETH": -1.5558,
+            "SOL": -1.2207
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1718,
+            "ETH": 15.1715,
+            "SOL": 15.1714
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -255,7 +348,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46011.14,
+            "observed_at": "2026-12-11T14:40:46.845368+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.1725
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-11T14:25:38.769129+00:00",
@@ -376,6 +481,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.18,
+          "observed_at": "2026-12-11T14:40:47.471210+00:00",
+          "returns_pct": {
+            "BTC": -1.1725,
+            "ETH": -1.5558,
+            "SOL": -1.2207
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1718,
+            "ETH": 15.1715,
+            "SOL": 15.1714
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -392,7 +517,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46011.14,
+            "observed_at": "2026-12-11T14:40:46.845368+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.1725
+          }
+        }
       }
     }
   },
@@ -1748,6 +1885,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.2,
+          "observed_at": "2026-12-11T14:40:47.471290+00:00",
+          "returns_pct": {
+            "BTC": -1.4681,
+            "ETH": -1.8991,
+            "SOL": -1.7213
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1944,
+            "ETH": 60.1944,
+            "SOL": 60.1942
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1775,6 +1932,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2637
+          },
+          "60": {
+            "price": 46011.14,
+            "observed_at": "2026-12-11T14:40:46.845368+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.4681
           }
         }
       }
@@ -1933,6 +2101,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 15.0609
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.2,
+          "observed_at": "2026-12-11T14:40:47.471308+00:00",
+          "returns_pct": {
+            "BTC": -1.4681
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1944
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -9733,9 +9917,9 @@
         "followups": {},
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 704.68,
-          "observed_at": "2026-12-11T14:35:40.506255+00:00",
-          "quote_at": "2026-12-11T14:35:38+00:00",
+          "price": 703.82,
+          "observed_at": "2026-12-11T14:40:47.303494+00:00",
+          "quote_at": "2026-12-11T14:40:46+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -10454,6 +10638,19 @@
             "change_pct": 0.1798,
             "benchmark_return_pct": 0.4529,
             "excess_return_pct": -0.2731
+          },
+          "240": {
+            "price": 0.7627,
+            "observed_at": "2026-12-11T14:40:47.438923+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -2.0358,
+            "benchmark_return_pct": -1.4319,
+            "excess_return_pct": -0.6039
           }
         },
         "benchmark_asset": "BTC",
@@ -10661,6 +10858,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.4529
+          },
+          "240": {
+            "price": 46011.14,
+            "observed_at": "2026-12-11T14:40:46.845368+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.4319
           }
         }
       }
@@ -11683,9 +11891,9 @@
         "followups": {},
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 704.68,
-          "observed_at": "2026-12-11T14:35:40.506255+00:00",
-          "quote_at": "2026-12-11T14:35:38+00:00",
+          "price": 703.82,
+          "observed_at": "2026-12-11T14:40:47.303494+00:00",
+          "quote_at": "2026-12-11T14:40:46+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -14065,9 +14273,9 @@
         "followups": {},
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 704.68,
-          "observed_at": "2026-12-11T14:35:40.506255+00:00",
-          "quote_at": "2026-12-11T14:35:38+00:00",
+          "price": 703.82,
+          "observed_at": "2026-12-11T14:40:47.303494+00:00",
+          "quote_at": "2026-12-11T14:40:46+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -279855,57 +280063,5 @@
         }
       }
     }
-  },
-  {
-    "id": "924076f57563f3a8d627",
-    "title": "Stock Market Today, Dec 5, 2026: Nasdaq Sinks 2.4% as AI Selloff Meets Fed Hike - The Eastern Herald",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95YUJaNi15NDlmU0FWTmthcmlPU05XcFNvSnNoeXhVcUE5SXVqRkdnOFhaX3c3OFZUQ2lKbno4N1JseVF0Rzl3YWhWd3RwT0k0OVloWWdOTmJ1U2VmZjRqdEhneUZpdFZkY2FEajVNT1gxcmJoWm9V?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-05T14:04:32+00:00",
-    "detected_at": "2026-12-05T16:35:31.433575+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 151.0,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 150.99,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
