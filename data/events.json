@@ -1,5 +1,117 @@
 [
   {
+    "id": "a0d900e3e95fa50c3274",
+    "title": "Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ORW5aelJlM1dFTjFFV00zSkJEUmkwT1g0bmdTbWR5TGpobWJmeDRjYTVOQ01aVk5zZ3BPMkg5UGx4NG52Z1owNk1nenpfQUVBUXNkS3ZWVm9QU00xMDRqcDFVWUlTWTNGUDJ6NWNYWFlEZ1R0cXFoYw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-11T14:06:43+00:00",
+    "detected_at": "2026-12-11T14:10:38.834111+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 3.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 3.93,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46371.36,
+          "observed_at": "2026-12-11T14:10:39.868894+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1435.91,
+          "observed_at": "2026-12-11T14:10:40.058457+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.95,
+          "observed_at": "2026-12-11T14:10:40.341469+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46371.36,
+          "observed_at": "2026-12-11T14:10:39.868894+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "1c0017a27478caa92904",
     "title": "TD Cowen cuts 2027 Bitcoin forecast, lowers Strategy and Strive targets after quantum-related selloff - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUHJmX0loV0dZbVJkcE9XV2J6TXpzekVxOVd6bVZsQ2J5Z2c4SmF5NlZ6YzdyTUtRaVNERlZ4Y3dLOWVHVEpMTEFZYVV1UEp6bXRKTnhNRFZzNUs2MV94cVdGWjk3QmJfT3M1bFB4NmpQSGhjNGVzMHpxN29VS28?oc=5",
@@ -92,7 +204,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-11T14:10:40.561155+00:00",
+          "returns_pct": {
+            "BTC": -0.2619,
+            "ETH": -0.2646,
+            "SOL": 0.0791
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.004,
+            "ETH": 5.003,
+            "SOL": 5.0031
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -279297,58 +279430,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 409.73,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "48203e2612cba7895e83",
-    "title": "US Stock Market down: Factors that pulled down S&P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street - The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTU9hSGMxUkc4U1hfWWhpd2lXM2xTWklHTXdMVFRzZGRJMlpocGFveWxDVWFhc2hjSGxNZkZUZmgyM29jMDlXRWVxOFBWVXEtT2RjTzgtT2Q1ZzVJb2FURjVqdDJLTGdTWHFoVlRPaVhNNUVlVWNIZEs2ZWdRSU9RSFFxZ1QxM2w4b21TVXAtd0VzdEwzU2RSWmR0OHhXSXZwUjhSeGlMSG5yTkRfNjN1bHhsbDI0S3JKUG5qUDlIYTliTGk1OXN4eXNvRjl1X1R2b1NEZXpKUV9wMjFjRVZEZjhOSUgzYnpxX3FoUjBQVHB5SjVHbnBGUVFB0gH_AUFVX3lxTE1FSU5BQm4yS1JHTWU2dmNfejdQWENPWjY0RUhpRHMzNHNISTFlODA1d01HdVAzWUdSdUZsVmdraHFueGs5RXNfZGtJSXJZNjVMb2diX1ZybGppTjZYQlFLZm81NHNaWFRyZzhZTVJtSUlEeXRMOUdJUkNkTjhDb2pFekY0R2tsWTRXRS1IU3pjbm5wb0doZld5SVZsenBReHFVSWxBTU1naHg3SWZPSGNVX212ck9PWkJCb0FCSHNGV3dBYUZPM2E3VmFDRC0wOWRJeDFHc2FmZUtlWGFmNGI1eVVSQ0M1d2dHU3ljSy1VQXFFNDFYcGFienVESTJLTQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-04T23:23:36+00:00",
-    "detected_at": "2026-12-05T16:00:35.525962+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 997.0,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 996.99,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
