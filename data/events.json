@@ -1,5 +1,55 @@
 [
   {
+    "id": "5683e16295369bb7834b",
+    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "source": "Federal Reserve Speeches and Testimony",
+    "published_at": "2026-12-11T19:15:00+00:00",
+    "detected_at": "2026-12-11T19:16:00.196399+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 1.0,
+    "freshness_status": "fresh",
+    "source_tier": "official_domain",
+    "source_domain": "federalreserve.gov",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 1.0,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "43ae4bf01c906e0b87d5",
     "title": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLU3pITFlFVnM3aU54VkpkaURmdVl4N3hNbnNaSEtEQU01YVRDcHJma1pVcEtaOHBrRnlYaUl0XzBlaHFfWkFZVFBPY3gzT3FxTml1dUhHWVRsd0dnYmg4TUtQMlR6LU0tNksxOHFHRlg1cXZpZWhBamEwdE1lVk0?oc=5",
@@ -92,7 +142,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.32,
+          "observed_at": "2026-12-11T19:16:02.746076+00:00",
+          "returns_pct": {
+            "ETH": -0.0031,
+            "BTC": 0.0197,
+            "SOL": -0.177
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.3025,
+            "BTC": 5.3029,
+            "SOL": 5.3044
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0228,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -340,6 +411,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.4,
+          "observed_at": "2026-12-11T19:16:02.746133+00:00",
+          "returns_pct": {
+            "BTC": 0.0082,
+            "ETH": -0.0297,
+            "SOL": -0.2917
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.3885,
+            "ETH": 15.3876,
+            "SOL": 15.3781
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -356,7 +447,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46784.585,
+            "observed_at": "2026-12-11T19:16:01.829696+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0082
+          }
+        }
       }
     }
   },
@@ -10843,6 +10946,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.8863
+          },
+          "240": {
+            "price": 46784.585,
+            "observed_at": "2026-12-11T19:16:01.829696+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.0368
           }
         }
       }
@@ -279267,135 +279381,5 @@
         }
       }
     }
-  },
-  {
-    "id": "33567ce4b36b073abc85",
-    "title": "How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? - Stocktwits",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNY2lIZGFzQ1Z4di01ZENub2hKSmNsSjg0aE1oTmhnYmJnbTd1SUhPN0R6ekEtNXZ0U3N2TzdXMWptSG5wTXQ1V3hKTVRuYVhXRzdCcXptbUN5emN3UlFVS1AxQVhYdGF2cW5JZFFCeVUtR0Y5VWFjVXE0aFR0Y3l1QmFmQmNmSURCVVFCZDBKSmlyVDVVenR3R2NvNUlGMmxvanFfVnh1WHc2MVFqaDRrSDBWQ0l5eWxNNDZpUVFBd2RrSVp6cFlaSVdrU3k5NmgzY0pjV01RZXU0eXVWSzh3cm52R1M0V1pRZ1E5YWtPQ0VmWTlmY2FHZEVOeFpOZ0VmcXNaemVDbXM0YlpEMThOVFhtRXhMLUxTdzhBOHd0QQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-05T15:04:11+00:00",
-    "detected_at": "2026-12-06T02:55:30.332009+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 711.3,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "central_bank_rate_decision",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 711.32,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 43701.315,
-          "observed_at": "2026-12-06T02:55:31.977096+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.2,
-          "observed_at": "2026-12-06T03:00:43.931358+00:00",
-          "returns_pct": {
-            "BTC": -0.0952
-          },
-          "asset_elapsed_min": {
-            "BTC": 5.1763
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 14.98,
-          "observed_at": "2026-12-06T03:10:30.751414+00:00",
-          "returns_pct": {
-            "BTC": 1.0974
-          },
-          "asset_elapsed_min": {
-            "BTC": 14.9564
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 59.99,
-          "observed_at": "2026-12-06T03:55:31.134687+00:00",
-          "returns_pct": {
-            "BTC": 0.7938
-          },
-          "asset_elapsed_min": {
-            "BTC": 59.9703
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {}
   }
 ]
