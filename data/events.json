@@ -1,5 +1,100 @@
 [
   {
+    "id": "784d6f3be7a81fe8d056",
+    "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily - Barron's",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-11T15:43:00+00:00",
+    "detected_at": "2026-12-11T21:00:45.304166+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 317.8,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 317.76,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 127.53,
+          "observed_at": "2026-12-11T21:00:48.199406+00:00",
+          "quote_at": "2026-12-11T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 640.57,
+          "observed_at": "2026-12-11T21:00:48.268249+00:00",
+          "quote_at": "2026-12-11T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "3985c8f64744475a9a43",
     "title": "Georgia man indicted in case over alleged cryptocurrency payments to ISIS affiliates - CBS News",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHByMmlYYkVmOE9uNEVjc0FFM1U0S2NBdHhkMjUxM0lJVkJoLTBheTJVTlBMSjk2UHF0VnZuZjVNMk5EQXBhdjVfa3J0SUczd0dXTGJqOTJPSlZDU0R5eHdvaWdndmtwelVmb0ZjSnJ0VUJPNnRYMmFkMklUN2xZbnhfMktjakFkdmdsekw5YXpLRXJQSWF6ZGYxREhnZ19XTXJaZFlQWV9tQjF0UEQwRGQxRm13NjBzOW00Q1Fldw?oc=5",
@@ -293,6 +388,22 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 5,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.28,
+          "observed_at": "2026-12-11T21:00:48.759868+00:00",
+          "returns_pct": {
+            "BTC": -0.2329
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.2591
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -279267,100 +279378,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "79f72558174bcf955630",
-    "title": "Wall Street sinks as Nvidia plunges 7.5% on delayed filing report - Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbURzSlh2WmYtakNWNUJuSHBITlBXcWk0OHJUSGFMY1R3QTNValN1cXpUVHE1ZGJtcUg0aHVlcnR6WjR5NksyOUNsekFlWXR6bmFRUkdwZmFQVWZ6SkFfT3RsaGJ1eTk5Mks3ZGRXU0dYRldkTVk4UDVvempWNkFtZDRqajEyOGhnanREWlJQME4zc1FtVFpKUDI0LTNWQVNqS2E4NzM0Zlpmb2JkeGNwbDFmdWFPX2I3WUU4dDFQRFBrcjNBLUhtaVRwU0dYVjQz0gHQAUFVX3lxTE9tRHNKWHZaZi1qQ1Y1Qm5IcEhOUFdxaTQ4clRIYUxjVHdBM1VqU3VxelRUcTVkYm1xSDRodWVydHpaNHk2SzI5Q2x6QWVZdHpuYVFSR3BmYVBVZnpKQV9PdGxoYnV5OTkySzdkZFdTR1hGV2RNWThQNW96alY2QW1kNGpqMTI4aGdqdERaUlAwTjNzUW1UWkpQMjQtM1ZBU2pLYTg3MzRmWmZvYmR4Y3BsMWZ1YU9fYjdZRTh0MVBEUGtyM0EtSG1pVHBTR1hWNDM?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-06T03:36:18+00:00",
-    "detected_at": "2026-12-06T05:05:29.086971+00:00",
-    "assets": [
-      "NVDA"
-    ],
-    "market": "Stocks",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": "NVDA",
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "single_headline_asset",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "NVDA": "Stocks"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_clear_catalyst",
-    "detection_delay_minutes": 89.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 89.18,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "NVDA",
-        "AMD",
-        "SMH",
-        "QQQ",
-        "SPY"
-      ],
-      "status": "baseline_missed",
-      "baseline": {},
-      "windows": {},
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {
-      "NVDA": {
-        "baseline": {
-          "price": 138.81,
-          "observed_at": "2026-12-06T05:05:32.153023+00:00",
-          "quote_at": "2026-12-04T21:00:01+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "outside_regular_hours",
-          "valid_for_reaction": false,
-          "freshness": "stale_or_unverified"
-        },
-        "followups": {},
-        "benchmark_asset": "QQQ",
-        "benchmark_baseline": {
-          "price": 654.41,
-          "observed_at": "2026-12-06T05:05:32.232593+00:00",
-          "quote_at": "2026-12-04T21:00:01+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "outside_regular_hours",
-          "valid_for_reaction": false,
-          "freshness": "stale_or_unverified"
-        }
-      }
-    }
   }
 ]
