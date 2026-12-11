@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.23,
+          "observed_at": "2026-12-11T08:30:44.866101+00:00",
+          "returns_pct": {
+            "BTC": 0.5517,
+            "ETH": 0.4969,
+            "SOL": 0.3518
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.2232,
+            "ETH": 5.2228,
+            "SOL": 5.2231
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -598,7 +619,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46548.415,
+            "observed_at": "2026-12-11T08:30:44.456702+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4364
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-11T08:10:41.916463+00:00",
@@ -808,6 +841,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 14.9712
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.05,
+          "observed_at": "2026-12-11T08:30:44.866195+00:00",
+          "returns_pct": {
+            "BTC": -0.4628
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0435
           },
           "benchmark": "QQQ",
           "primary_excess_return_pct": null,
