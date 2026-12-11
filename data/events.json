@@ -1,5 +1,110 @@
 [
   {
+    "id": "32c876581db53b8a636f",
+    "title": "Federal Staking Rule Sinks Washington’s $4 Million Case Against Coinbase - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRjBKbGhpMk5hWGpSS01YQ3ZIX1VZQ0I2V2FBbExWTjFEakx5X3ItZDltekRqeWdNLVlEZ25VUWN5ajRDODh3R2h4Z2xCNl9pUXJ0dW00TmZZeHBaS2EyUHRaNkFwRGpCT2JKUW9ZMkpKR3ppRWQ0RjJNanVwWjJ2VnlWU2N0WHpIalY0TXN0TkxSTWNJRXpzLVF4MTBhb1h5ZXdfRg?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-11T09:30:12+00:00",
+    "detected_at": "2026-12-11T10:10:31.903840+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 40.3,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 40.33,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46889.67,
+          "observed_at": "2026-12-11T10:10:33.921888+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 100.59,
+          "observed_at": "2026-12-11T10:10:34.001153+00:00",
+          "quote_at": "2026-12-10T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 703.5,
+          "observed_at": "2026-12-11T10:10:34.794964+00:00",
+          "quote_at": "2026-12-10T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "0952c2c110c46cfacfb4",
     "title": "XRP Slips to $0.78 as Uphold Opens XRP-Backed RLUSD Loans - PrimeXBT",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlBFaWpydTdGbWdBRUY5YWE0LTdLaks2Rm4tdkpHQXY4bV9xejVjZlNnYUJlXy1PQXQzaEFBeUNMc0gwWlNVcFd3NUlnajVqQ3EyVE5CYmVLdjZFcnJMUUtqWGpIV3ZPWjdocGVNN1V3TzlqcWZmdUhqaTJlUkk4MDBjcXVCTHdIYXZr?oc=5",
@@ -682,6 +787,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 14.9027
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.01,
+          "observed_at": "2026-12-11T10:10:35.155822+00:00",
+          "returns_pct": {
+            "BTC": 0.9358
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9863
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -279044,100 +279165,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "e5f0d2ee3e84700f3052",
-    "title": "Why the S&P 500 sinks nearly 1.5% today as Nvidia (NVDA) stock crashes 12% amid 10-Q delay: US economy los - The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa2F5ZHotN0lsSS1GUXhEMEtXUjZldVdCa3d4Wm9mMHh4b1RmbF9HM0tCMVhXMFNSX1JiWXJpRGNUYlVodnBlSl9yZjd6SERBckpJWGdBaURYeFU0OE1KcWdxRE03LTVBME5oaWhYWHRLS1dhTzI3ZW9sdFJPdW5WVXY0NWxlSnBrOGNrZzdYeUtmQTlXTFk4UUthUFJYLVo3SkJSemxKTDI0OFhQVnBWbWd4ZnlndXU5azc4ZDBCX0lMNmhjQ2ttd2l1d1Vaa1ZPckFIWW5DM3hFMHpfSjdTSUxTOUNydXNrdVRLY0I1c25ZMjh2dmVIVnVDTzhJNHlod2JmZWd5SDl4eFlCbWE3azBIVWZIN0VPUndtakV3VTI5M1NwamdjX2NCcjB0Sy1GZEHSAbcCQVVfeXFMUDFKc3hsNEZlR2pMcmR6SEZ5MktBY2tSNko1bmRmaC01YWlYckl3N2hpWWRidWlDaEhnckY3Zk1GWm45U1RSSXVGWjhRNzRINEl2bjJSYllrOTJWYTdfbld2S2F4RmYwZkxfQlczUVE3bW5McE05eXZhdENkaThESHZkSElTaW5Jd0tCOGJjMjVKVGtoUWcxbWpNWVRVVDVNUU9TT1Q3X0k1amx4UXk3dTZSMmxPVlFEeEtXLTVEMHNFU0dtb1I3djNfRloxQV9ZeUY1RThTcG5RNWtQZDNLNGVpc096QUM1UURMT2pnaUp4WFAydVlzR3ZUdkJUNXhFcnFkVWpHOHlnTmtEQkVGQWQ4dkxrNjVlNkxoOWU0OWkyTmxCb2cySm9TUmJqTXFqTzM5LU1xNFk?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-04T16:48:09+00:00",
-    "detected_at": "2026-12-05T10:15:33.109947+00:00",
-    "assets": [
-      "NVDA"
-    ],
-    "market": "Stocks",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": "NVDA",
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "single_headline_asset",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "NVDA": "Stocks"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_clear_catalyst",
-    "detection_delay_minutes": 1047.4,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 1047.4,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "NVDA",
-        "AMD",
-        "SMH",
-        "QQQ",
-        "SPY"
-      ],
-      "status": "baseline_missed",
-      "baseline": {},
-      "windows": {},
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {
-      "NVDA": {
-        "baseline": {
-          "price": 138.81,
-          "observed_at": "2026-12-05T10:15:35.594392+00:00",
-          "quote_at": "2026-12-04T21:00:01+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "outside_regular_hours",
-          "valid_for_reaction": false,
-          "freshness": "stale_or_unverified"
-        },
-        "followups": {},
-        "benchmark_asset": "QQQ",
-        "benchmark_baseline": {
-          "price": 654.41,
-          "observed_at": "2026-12-05T10:15:35.621022+00:00",
-          "quote_at": "2026-12-04T21:00:00+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "outside_regular_hours",
-          "valid_for_reaction": false,
-          "freshness": "stale_or_unverified"
-        }
-      }
-    }
   }
 ]
