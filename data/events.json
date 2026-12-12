@@ -1,5 +1,118 @@
 [
   {
+    "id": "e64a7917b9ea174a199f",
+    "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back - Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBObmM5d21HeWJuUFdEdDM4TXkxZ1JCY280cWU0QmNDUGpyREU4RXB1YzZOZGdkTkVaU09LaVE1ZGE0ZHRJR1JQOTgzQnNmbkNCaG1RdXlQZkk?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-12T02:35:21+00:00",
+    "detected_at": "2026-12-12T02:50:30.193759+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 15.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 15.15,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47413.935,
+          "observed_at": "2026-12-12T02:50:32.251112+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1454.805,
+          "observed_at": "2026-12-12T02:50:32.540680+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.5,
+          "observed_at": "2026-12-12T02:50:33.258081+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47413.935,
+          "observed_at": "2026-12-12T02:50:32.251112+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "4fb4e66a382f256aa1a2",
     "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.98,
+          "observed_at": "2026-12-12T02:50:33.462986+00:00",
+          "returns_pct": {
+            "BTC": -0.0919,
+            "ETH": -0.1171,
+            "SOL": -0.0435
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9553,
+            "ETH": 4.9575,
+            "SOL": 4.9651
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -278351,57 +278485,5 @@
         }
       }
     }
-  },
-  {
-    "id": "4f099c30431a6f68b29a",
-    "title": "Fed policy decision, FPI flows, crude oil prices to guide markets this week - Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX0gHcAUFVX3lxTE9malREamlELVBwZTJQb3MwZGdvVmNoME1RWVhCUG9tU19mMmpzcUpycDk3bWhZMUZnUTAxbm93T1NPVFJ1UTJSUlNXdGV6Ykh3NTQwZkRRakxtSVNLaXNUcGxYTnJsQjFtWkJaQkUwTXR3R3ZTWXBNQUFqdHNzWmZoSlpqU19IOGpfRm9ySHRTVmFMbVlwUVp0UUswNER5RUlEZVBNQ1hnNjVxWVZ4Mms4QVVSeDExM3NLaWc5eTN2UVRJa2t0Mkt1cGZmY013NDdzeXFGcU9qYjdpZVc?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-06T09:27:00+00:00",
-    "detected_at": "2026-12-06T10:45:25.747030+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 78.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 78.43,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
