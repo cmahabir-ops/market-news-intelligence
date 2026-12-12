@@ -1,5 +1,117 @@
 [
   {
+    "id": "47f982555f4676d05815",
+    "title": "Bitcoin’s market cap adds $26 billion in a single day - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZUF81OUVZQ1V3VG9wUXZOa0puRFZaWXBUb19WYVJIN3h5dnJMdEVBbDgzNnpuU0Y4SGhCQUtNb3BHNlpTdjFNS05jMm1jMkZqa2FRNTJfcHNGejNtRnp4eHZlZ0pVMHMySGNEMDBzSQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-12T21:56:21+00:00",
+    "detected_at": "2026-12-12T22:05:38.525711+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 9.3,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 9.29,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48002.745,
+          "observed_at": "2026-12-12T22:05:40.698600+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1467.38,
+          "observed_at": "2026-12-12T22:05:41.067158+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.56,
+          "observed_at": "2026-12-12T22:05:41.548876+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48002.745,
+          "observed_at": "2026-12-12T22:05:40.698600+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "808dbb8a8e8d35d81189",
     "title": "Bitcoin down about 45% in 2026 as gold slides roughly 14% - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RnFmWDhsNFc1QkhNU1FFSWFySHBPOFFCZ2dVdWZHM21KQlEyVlFlRENPNEF1Z1p4S2xIUm9mOW50V1ZjSEdPOHd0LUl5dnZWWXlUdDRhVVpaZXFabE9ZR1hhOEh4aWpXcUh0czBpdnNGQQ?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.04,
+          "observed_at": "2026-12-12T22:05:41.854864+00:00",
+          "returns_pct": {
+            "BTC": 0.0071,
+            "ETH": 0.0119,
+            "SOL": 0.0087
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0168,
+            "ETH": 5.0189,
+            "SOL": 5.019
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1641,6 +1774,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0579
+          },
+          "60": {
+            "price": 48002.745,
+            "observed_at": "2026-12-12T22:05:40.698600+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3995
           }
         }
       }
@@ -7783,6 +7927,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.417
+          },
+          "240": {
+            "price": 48002.745,
+            "observed_at": "2026-12-12T22:05:40.698600+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3032
           }
         }
       }
@@ -29369,6 +29524,19 @@
             "change_pct": 0.9763,
             "benchmark_return_pct": 1.8801,
             "excess_return_pct": -0.9038
+          },
+          "1440": {
+            "price": 0.047745,
+            "observed_at": "2026-12-12T22:05:40.976983+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.3372,
+            "benchmark_return_pct": 2.8365,
+            "excess_return_pct": -1.4993
           }
         },
         "benchmark_asset": "BTC",
@@ -274662,58 +274830,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 80.38,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "bf005b659ebd4c2d6da6",
-    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zOTViTGlEMmV4cWVKLUFnbnVvU29KMWtzRzZwVUloSFU2SnVKcXBkNmVOWTViMTA4RDY0VXhlNGR0T1F3UUtMamhqQW5Qazg1TzcwMlRaSUk5WGs3c1ZuekxxQkticU4zaXpKMFVIbnIyVGhzWTIwcFVwX3NSbk0?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-07T02:59:17+00:00",
-    "detected_at": "2026-12-07T03:40:28.916963+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 41.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 41.2,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
