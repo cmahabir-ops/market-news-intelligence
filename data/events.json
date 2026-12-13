@@ -1,5 +1,117 @@
 [
   {
+    "id": "8ed93ad6aba60cb1e0fe",
+    "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years - CryptoPotato",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzdTcVVVSXdlMDhlZld1SHlDSVVqY3g4ZlU5TVhhRU55MW1DSUlvNzFLVUtKZzZPSTg0UVc5MGZnQ0pCS2gxUE5iSV9EY2s2NEFyMHhiTEw3SzBWeFBYbXlGUGpMZEhlUnNnRjducExnOHZpQTM3ejBaQTBxc3pydUxTVjhXc3Utalh3azBEZnU?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-13T17:06:00+00:00",
+    "detected_at": "2026-12-13T17:15:34.847296+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 9.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 9.58,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47612.235,
+          "observed_at": "2026-12-13T17:15:35.547808+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1468.41,
+          "observed_at": "2026-12-13T17:15:35.706790+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.44,
+          "observed_at": "2026-12-13T17:15:35.842519+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47612.235,
+          "observed_at": "2026-12-13T17:15:35.547808+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "4c1143f286bc9c616253",
     "title": "XRP Ledger Adds 146,000 Accounts as XRP Price Falls Nearly 58% in 2026 - CryptoRank",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUW1xcUR5Y1E1Q25aVWcyVEFuUVVqeTZ0VlB0RExScW85bnVzM2hrdFJRcDZnSXgtaDdfdFhmNjl0QWR2RHpTX2ZOS0YxZk8zZ2ZhWl9KdWxYdGg3TkcwQXNBQTVxTlJibzZqMFJGdmRiZV81alJpUlA1bEFZcXFDai1weklaMFpyblE5dlUxNDVuX2VtbjYxSkhGdDRTdE9hb3lNdm56TVp2QkU?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.0,
+          "observed_at": "2026-12-13T17:15:35.946321+00:00",
+          "returns_pct": {
+            "XRP": -0.0511,
+            "BTC": -0.0079,
+            "ETH": -0.0051
+          },
+          "asset_elapsed_min": {
+            "XRP": 4.9925,
+            "BTC": 4.995,
+            "ETH": 4.9949
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0432,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -267770,57 +267903,5 @@
     "alert_delivered_at": "2026-12-07T15:20:38.938742+00:00",
     "alert_last_attempt_at": "2026-12-07T15:20:38.938757+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "3cb33952e1eb681bcdfd",
-    "title": "Which assets are most at risk from the AI threat to encryption? - Euronews.com",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN21Ob1dHWWtjcXVhelFwSERtNzZjOEpycjJfbEZfbFdzZEZ5SGNYS2VUT2Z3TU0wXzM4ZnRtYmxtWTR1WnNLVWFpR3BkTnF5YVFaN3V5ZDdLbHRLNzM1Mk50V3hyZ0c1YzFPQkdEU2pPbnVqX1oxa09KS1ZWTjN4VG14R2RibUVETkhYOTllRlFmXzdoM255cXNyMzQ2QzV2cUFwbUVqazZmMWtJWVE?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-07T15:07:11+00:00",
-    "detected_at": "2026-12-07T15:20:36.424944+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 13.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 13.42,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
