@@ -1076,6 +1076,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.07,
+          "observed_at": "2026-12-13T23:10:38.198162+00:00",
+          "returns_pct": {
+            "DOGE": 0.3979,
+            "BTC": 0.1143,
+            "ETH": 0.3156
+          },
+          "asset_elapsed_min": {
+            "DOGE": 60.0649,
+            "BTC": 60.0661,
+            "ETH": 60.0648
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.2836,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1105,6 +1125,19 @@
             "change_pct": -0.1466,
             "benchmark_return_pct": -0.1544,
             "excess_return_pct": 0.0078
+          },
+          "60": {
+            "price": 0.047945,
+            "observed_at": "2026-12-13T23:10:37.768026+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.3979,
+            "benchmark_return_pct": 0.1143,
+            "excess_return_pct": 0.2836
           }
         },
         "benchmark_asset": "BTC",
@@ -6545,6 +6578,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1077
+          },
+          "240": {
+            "price": 47839.385,
+            "observed_at": "2026-12-13T23:10:37.682867+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2292
           }
         }
       }
