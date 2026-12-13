@@ -196,7 +196,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.1,
+          "observed_at": "2026-12-13T13:45:35.592682+00:00",
+          "returns_pct": {
+            "BTC": 0.1157,
+            "ETH": 0.1664,
+            "SOL": 0.0435
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0894,
+            "ETH": 5.0867,
+            "SOL": 5.0841
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -1849,6 +1870,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.061
+          },
+          "60": {
+            "price": 47958.845,
+            "observed_at": "2026-12-13T13:45:35.054706+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4938
           }
         }
       }
@@ -6488,6 +6520,19 @@
             "change_pct": -0.9303,
             "benchmark_return_pct": -1.0427,
             "excess_return_pct": 0.1124
+          },
+          "240": {
+            "price": 1481.085,
+            "observed_at": "2026-12-13T13:45:35.186551+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.445,
+            "benchmark_return_pct": -0.5689,
+            "excess_return_pct": 0.1239
           }
         },
         "benchmark_asset": "BTC",
