@@ -1,5 +1,118 @@
 [
   {
+    "id": "d5e92a830823f69ff3fc",
+    "title": "OpenAI Skydive Gives ChatGPT Voice Control of a Mac - Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWtHS0VFZGJGRWNlZ1lPZnlXRmRFME1aTXdveHVhNjJCdUp0RWVtUDdyQ3hpS0wxU2hMd0xDa3hoTVhyckRzSVpyTWt5QTZfcWp2Z05kckdWTXFJU0V6UmNEdGVabW5ZMXNDWXc3VTNwanYteDRrTm1wMFhSdThxVUxCX0lNY2JvTDVsTTl3dThHVm1n?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-14T19:17:00+00:00",
+    "detected_at": "2026-12-14T19:50:35.639597+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 33.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 33.59,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46747.245,
+          "observed_at": "2026-12-14T19:50:36.575773+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1445.945,
+          "observed_at": "2026-12-14T19:50:36.948310+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.975,
+          "observed_at": "2026-12-14T19:50:37.148923+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46747.245,
+          "observed_at": "2026-12-14T19:50:36.575773+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d0d7503274d868f53bc0",
     "title": "Mapping the Market: Bitcoin on the verge of bigger losses - Reuters",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanpxRUFLUHBMZjhTWWZjYmtfbUloRUhqQWIwWXhqYXVPTTJTeG5UeDUxNUhVdEt3YVY5WkVfSy02Wks1Ni1OZUp2bzA4SVVFQlRGQW5oUEo1TmZuMmtSZXNNekxRRWlWV21VWUUyWXRsU3dxWjREaXdzbEJXTDZxemZaaw?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.98,
+          "observed_at": "2026-12-14T19:50:37.294842+00:00",
+          "returns_pct": {
+            "BTC": -0.0876,
+            "ETH": -0.084,
+            "SOL": -0.0351
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9704,
+            "ETH": 4.9748,
+            "SOL": 4.9737
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -206,7 +340,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.98,
+          "observed_at": "2026-12-14T19:50:37.294893+00:00",
+          "returns_pct": {
+            "BTC": -0.0876,
+            "ETH": -0.084,
+            "SOL": -0.0351
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9704,
+            "ETH": 4.9748,
+            "SOL": 4.9737
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -263871,267 +264026,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "8da1681f4e49b29baa42",
-    "title": "Nvidia admits SEC filings on Jensen Huang’s $26B stock were wrong - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOG5xVTBkemhEdVUtUXdmTU4wS05CcmpJb3E5YVpYM1ZMTnFYRkFkT1g0N3AybW1xYnczTE1Mc1JxbVh1R0ZrdFMtZzhrVDA1U0x6RHpiYjNYem1odHIyazZXcVh2WExiblBELW5YVGMzODd1TERYRXVISTJmeFk?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-08T17:43:05+00:00",
-    "detected_at": "2026-12-08T18:20:34.108544+00:00",
-    "assets": [
-      "NVDA"
-    ],
-    "market": "Stocks",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": "NVDA",
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "single_headline_asset",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "NVDA": "Stocks"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_clear_catalyst",
-    "detection_delay_minutes": 37.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 37.49,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "NVDA",
-        "AMD",
-        "SMH",
-        "QQQ",
-        "SPY"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "NVDA": {
-          "price": 130.713,
-          "observed_at": "2026-12-08T18:20:35.655746+00:00",
-          "quote_at": "2026-12-08T18:20:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "AMD": {
-          "price": 421.17,
-          "observed_at": "2026-12-08T18:20:35.261592+00:00",
-          "quote_at": "2026-12-08T18:20:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "SMH": {
-          "price": 422.8,
-          "observed_at": "2026-12-08T18:20:35.783725+00:00",
-          "quote_at": "2026-12-08T18:20:35+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "QQQ": {
-          "price": 648.565,
-          "observed_at": "2026-12-08T18:20:35.711466+00:00",
-          "quote_at": "2026-12-08T18:20:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "SPY": {
-          "price": 723.51,
-          "observed_at": "2026-12-08T18:20:35.897667+00:00",
-          "quote_at": "2026-12-08T18:20:24+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 4.97,
-          "observed_at": "2026-12-08T18:25:33.517177+00:00",
-          "returns_pct": {
-            "NVDA": -0.1171,
-            "AMD": -0.0641,
-            "SMH": -0.0792,
-            "QQQ": -0.01,
-            "SPY": -0.0194
-          },
-          "asset_elapsed_min": {
-            "NVDA": 4.9581,
-            "AMD": 4.959,
-            "SMH": 4.9583,
-            "QQQ": 4.9575,
-            "SPY": 4.9582
-          },
-          "benchmark": "QQQ",
-          "primary_excess_return_pct": -0.1071,
-          "positive_assets": 0,
-          "negative_assets": 5,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 15.0,
-          "observed_at": "2026-12-08T18:35:35.174582+00:00",
-          "returns_pct": {
-            "NVDA": -0.0711,
-            "AMD": -0.2778,
-            "SMH": -0.1679,
-            "QQQ": -0.0594,
-            "SPY": -0.0249
-          },
-          "asset_elapsed_min": {
-            "NVDA": 14.9821,
-            "AMD": 14.982,
-            "SMH": 14.9826,
-            "QQQ": 14.9825,
-            "SPY": 14.9833
-          },
-          "benchmark": "QQQ",
-          "primary_excess_return_pct": -0.0117,
-          "positive_assets": 0,
-          "negative_assets": 5,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.35,
-          "observed_at": "2026-12-08T19:20:56.351374+00:00",
-          "returns_pct": {
-            "NVDA": 0.6671,
-            "AMD": 0.0867,
-            "SMH": 0.4872,
-            "QQQ": 0.2444,
-            "SPY": 0.1852
-          },
-          "asset_elapsed_min": {
-            "NVDA": 60.3363,
-            "AMD": 60.3377,
-            "SMH": 60.3358,
-            "QQQ": 60.3359,
-            "SPY": 60.337
-          },
-          "benchmark": "QQQ",
-          "primary_excess_return_pct": 0.4227,
-          "positive_assets": 5,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {
-      "NVDA": {
-        "baseline": {
-          "price": 130.713,
-          "observed_at": "2026-12-08T18:20:35.655746+00:00",
-          "quote_at": "2026-12-08T18:20:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "followups": {
-          "15": {
-            "price": 130.925,
-            "observed_at": "2026-12-08T18:40:41.721325+00:00",
-            "quote_at": "2026-12-08T18:40:33+00:00",
-            "source": "Yahoo Finance chart indicative USD",
-            "currency": "USD",
-            "session": "regular_candidate",
-            "valid_for_reaction": true,
-            "freshness": "recent",
-            "change_pct": 0.1622,
-            "benchmark_return_pct": 0.0362,
-            "excess_return_pct": 0.126
-          },
-          "60": {
-            "price": 131.585,
-            "observed_at": "2026-12-08T19:20:55.831056+00:00",
-            "quote_at": "2026-12-08T19:20:49+00:00",
-            "source": "Yahoo Finance chart indicative USD",
-            "currency": "USD",
-            "session": "regular_candidate",
-            "valid_for_reaction": true,
-            "freshness": "recent",
-            "change_pct": 0.6671,
-            "benchmark_return_pct": 0.2444,
-            "excess_return_pct": 0.4227
-          },
-          "240": {
-            "price": 129.98,
-            "observed_at": "2026-12-09T14:30:39.657129+00:00",
-            "quote_at": "2026-12-09T14:30:24+00:00",
-            "source": "Yahoo Finance chart indicative USD",
-            "currency": "USD",
-            "session": "regular_candidate",
-            "valid_for_reaction": true,
-            "freshness": "recent",
-            "change_pct": -0.5608,
-            "benchmark_return_pct": -0.2691,
-            "excess_return_pct": -0.2917
-          }
-        },
-        "benchmark_asset": "QQQ",
-        "benchmark_baseline": {
-          "price": 648.565,
-          "observed_at": "2026-12-08T18:20:35.711466+00:00",
-          "quote_at": "2026-12-08T18:20:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        }
-      }
-    },
-    "alert_delivered_at": "2026-12-08T18:20:37.124570+00:00",
-    "alert_last_attempt_at": "2026-12-08T18:20:37.124583+00:00",
-    "alert_attempts": 1
   }
 ]
