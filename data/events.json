@@ -1,5 +1,118 @@
 [
   {
+    "id": "da4bd6d5547d02306992",
+    "title": "TON Strategy joins Russell 2000 as MSCI ejects Bitcoin treasury firms - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81SmIwejJ3dG5CYnJ2UDF2c2dzR1EyVlhvZG5MbWhJbG5PYV80N0UtOE1hR2FiT2NDSUJTM2o2S2pXeVVSa3BRSDlyTnlyanJVM0xnemVBYzRWOVNpWUJjVnJIb2dUX3JpWVE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-14T19:43:49+00:00",
+    "detected_at": "2026-12-14T19:55:29.536012+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 11.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 11.68,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46698.155,
+          "observed_at": "2026-12-14T19:55:31.586551+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1444.195,
+          "observed_at": "2026-12-14T19:55:31.870853+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.885,
+          "observed_at": "2026-12-14T19:55:32.471423+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46698.155,
+          "observed_at": "2026-12-14T19:55:31.586551+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d5e92a830823f69ff3fc",
     "title": "OpenAI Skydive Gives ChatGPT Voice Control of a Mac - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWtHS0VFZGJGRWNlZ1lPZnlXRmRFME1aTXdveHVhNjJCdUp0RWVtUDdyQ3hpS0wxU2hMd0xDa3hoTVhyckRzSVpyTWt5QTZfcWp2Z05kckdWTXFJU0V6UmNEdGVabW5ZMXNDWXc3VTNwanYteDRrTm1wMFhSdThxVUxCX0lNY2JvTDVsTTl3dThHVm1n?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.94,
+          "observed_at": "2026-12-14T19:55:32.932075+00:00",
+          "returns_pct": {
+            "BTC": -0.105,
+            "ETH": -0.121,
+            "SOL": -0.158
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9168,
+            "ETH": 4.9154,
+            "SOL": 4.922
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1347,6 +1481,28 @@
           },
           "benchmark": "QQQ",
           "primary_excess_return_pct": 0.0399,
+          "positive_assets": 0,
+          "negative_assets": 4,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.95,
+          "observed_at": "2026-12-14T19:55:32.932180+00:00",
+          "returns_pct": {
+            "MSFT": -0.5324,
+            "XLK": -0.2832,
+            "QQQ": -0.2239,
+            "SPY": -0.1806
+          },
+          "asset_elapsed_min": {
+            "MSFT": 59.9284,
+            "XLK": 59.9284,
+            "QQQ": 59.9298,
+            "SPY": 59.9287
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": -0.3085,
           "positive_assets": 0,
           "negative_assets": 4,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
@@ -263974,57 +264130,5 @@
         }
       }
     }
-  },
-  {
-    "id": "b85e31b117d4bbe7ad01",
-    "title": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjRXY1I0S1FkNFFVSWFHX0o4Rld4V1RnNWt6TFEzdUcxNkl0RVdpRDNZSnZYQzJWTWs2ZE9td1ZqVEVyUlNVWXlqU1ROMWVPZjVHWkpUUnozT2hNaWpwM19JYTZZc0VKdHoyenhpTmZtVThVRlU3aVRpUlBOeVhHUmxyRHJQT1UxT2d3SW1kUkJiTkNENUIwbmMxTHo5QlE4NlZpcFBn?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-08T17:41:01+00:00",
-    "detected_at": "2026-12-08T18:25:30.828553+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 44.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 44.5,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
