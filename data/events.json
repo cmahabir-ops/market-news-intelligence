@@ -201,7 +201,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47733.025,
+            "observed_at": "2026-12-14T00:50:31.338895+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2846
+          }
+        }
       }
     }
   },
@@ -931,6 +943,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.9,
+          "observed_at": "2026-12-14T00:50:32.415293+00:00",
+          "returns_pct": {
+            "BTC": 0.345,
+            "ETH": 0.513,
+            "SOL": 0.2962
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8791,
+            "ETH": 59.8805,
+            "SOL": 59.8816
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1145,6 +1177,19 @@
             "change_pct": 0.2406,
             "benchmark_return_pct": -0.0952,
             "excess_return_pct": 0.3358
+          },
+          "60": {
+            "price": 0.048055,
+            "observed_at": "2026-12-14T00:50:31.510024+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.523,
+            "benchmark_return_pct": 0.1684,
+            "excess_return_pct": 0.3546
           }
         },
         "benchmark_asset": "BTC",
@@ -5235,6 +5280,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1432
+          },
+          "240": {
+            "price": 47733.025,
+            "observed_at": "2026-12-14T00:50:31.338895+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.4365
           }
         }
       }
