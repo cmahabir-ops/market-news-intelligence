@@ -1,5 +1,118 @@
 [
   {
+    "id": "432c6b224b320d1c089d",
+    "title": "Bitcoin keys could be broken as early as 2027, cryptographer says - CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzZ4LXRLUk5PeGRaenA5aTNDQXJtNk5MSmloV0ZEVklWWmU4Vml1YlFNSXZKM0VtTjRzYldDX1RDVWI1MkpERGJTcnFUamJUT3c5d215dk80ZDZWMXhhcTR1WjhJZTNzUThKRzZTY2pxOVNTdmJhUEdyeU5LNGJ1TEJ3?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-15T09:54:44+00:00",
+    "detected_at": "2026-12-15T11:25:37.087207+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 90.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 90.88,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45287.285,
+          "observed_at": "2026-12-15T11:25:38.450904+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1382.48,
+          "observed_at": "2026-12-15T11:25:38.590095+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 55.61,
+          "observed_at": "2026-12-15T11:25:38.941173+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45287.285,
+          "observed_at": "2026-12-15T11:25:38.450904+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "952125f075f5439263f3",
     "title": "Why Did Australia's Central Bank Sell Nearly Half Its Gold, and Who Is Buying? - CryptoRank",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xd2hldl9jV2U2UHNjYUdldU5FRVNxb29HdUtsdURaVWJKWmtEd3YwYm15b05KMjB2a3RFTndSZkdxSHdWVjkzWHBucjRjLVpwZEh6UzQzNmxpMjdBcWlQZWhNN1NHNGhPV2RKbkk1aDRMR0xKZko1UmpUam1lTEU?oc=5",
@@ -163,6 +276,26 @@
           "primary_excess_return_pct": -0.0218,
           "positive_assets": 1,
           "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.98,
+          "observed_at": "2026-12-15T11:25:39.136892+00:00",
+          "returns_pct": {
+            "ETH": -0.2281,
+            "BTC": -0.2087,
+            "SOL": -0.3226
+          },
+          "asset_elapsed_min": {
+            "ETH": 14.9703,
+            "BTC": 14.9704,
+            "SOL": 14.9707
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0194,
+          "positive_assets": 0,
+          "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -1756,6 +1889,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 15.1483
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.12,
+          "observed_at": "2026-12-15T11:25:39.137046+00:00",
+          "returns_pct": {
+            "BTC": -0.0466
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1064
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -6687,6 +6836,19 @@
             "change_pct": -0.8274,
             "benchmark_return_pct": -0.575,
             "excess_return_pct": -0.2524
+          },
+          "240": {
+            "price": 1382.48,
+            "observed_at": "2026-12-15T11:25:38.590095+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.1357,
+            "benchmark_return_pct": 2.5125,
+            "excess_return_pct": -1.3768
           }
         },
         "benchmark_asset": "BTC",
@@ -264571,57 +264733,5 @@
         }
       }
     }
-  },
-  {
-    "id": "31e487b716dc09b8e644",
-    "title": "US stocks close higher as chipmakers fall and software shares rise - www.theconnectmoney.com",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CZ3FSUWgyaHpRc0g5NVZlMk5rbEljc0tnNGxaUG5fRERNNWlHNTZ0SzBldzhQSU9BQmg3eWJ2blVfV21GWXdhSE0xbDVFb3BJMFltRnJiUUw5SERWQTdfbw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-08T22:33:00+00:00",
-    "detected_at": "2026-12-09T09:10:28.699044+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 637.5,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 637.48,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
