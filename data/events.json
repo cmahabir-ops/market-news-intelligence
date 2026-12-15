@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.9,
+          "observed_at": "2026-12-15T19:05:38.881193+00:00",
+          "returns_pct": {
+            "BTC": 0.1073,
+            "ETH": 0.1351,
+            "SOL": 0.2328
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8818,
+            "ETH": 4.8853,
+            "SOL": 4.8867
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1639,6 +1660,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.06,
+          "observed_at": "2026-12-15T19:05:38.881332+00:00",
+          "returns_pct": {
+            "BTC": 0.0415,
+            "ETH": 0.1376,
+            "SOL": 0.188
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0457,
+            "ETH": 60.0478,
+            "SOL": 60.0497
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1666,6 +1707,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.5322
+          },
+          "60": {
+            "price": 45374.88,
+            "observed_at": "2026-12-15T19:05:37.814029+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0415
           }
         }
       }
@@ -1904,6 +1956,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.1276
+          },
+          "60": {
+            "price": 45374.88,
+            "observed_at": "2026-12-15T19:05:37.814029+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.634
           }
         }
       }
@@ -2109,6 +2172,19 @@
             "change_pct": 0.9141,
             "benchmark_return_pct": -0.0274,
             "excess_return_pct": 0.9415
+          },
+          "60": {
+            "price": 90.085,
+            "observed_at": "2026-12-15T19:05:37.981399+00:00",
+            "quote_at": "2026-12-15T19:05:31+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.418,
+            "benchmark_return_pct": -0.2668,
+            "excess_return_pct": 0.6848
           }
         },
         "benchmark_asset": "SPY",
@@ -2309,6 +2385,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.1276
+          },
+          "60": {
+            "price": 45374.88,
+            "observed_at": "2026-12-15T19:05:37.814029+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.634
           }
         }
       }
