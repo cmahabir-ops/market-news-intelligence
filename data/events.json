@@ -1,5 +1,118 @@
 [
   {
+    "id": "966fa0b18469df369ce3",
+    "title": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnp4cWd0WUpTQnVveHQ0NkhLWm5QcGwtYjlyVnF1am1DLWQxeTRNWFlUd3Q0WU1LbWFDWFBxNmdHeUN6Y2VobVlLYzEwWWV2VlBJWkExaHlDel9RcFZycEVza0VzRVJyN2dMbjB6LUlxZnFkeC0tRXloSXh5WjZYSk13MjNOSGxKd0J5LUwyV3Y3TGNBYlZJWkNkX0JwNHktX0RSWVhyU2lhd1pY?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-16T19:59:00+00:00",
+    "detected_at": "2026-12-16T20:20:33.153830+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 21.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 21.55,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 43675.375,
+          "observed_at": "2026-12-16T20:20:34.361673+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1350.075,
+          "observed_at": "2026-12-16T20:20:34.622658+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 53.795,
+          "observed_at": "2026-12-16T20:20:35.105894+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 43675.375,
+          "observed_at": "2026-12-16T20:20:34.361673+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d1fc5f51415c3258d867",
     "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity. - MarketWatch",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzZ2QUt2OEZXQ0EwUXFyOVlpZHdtMkl4QzVfQ3hjQTNTUjljMEJ0cnZ5N2tCVE4ydjgwU2pWd3lpdmI1dnlvX2J5MUhrNVB3ajFZaUtOU3BiN2J4eXhPM01SRTBHcE9WRGVEZGQ5Q2F1akZxbU1WSTRvcG1JdDliX3F1MVNXSlJZQ0ZPRURCdDFuaFE1aW1ZcWdtVGNhNFZpU1RqVUdnZlQ4aDF6M2s3TDBjeUJlZVNOTndDSQ?oc=5",
@@ -796,6 +909,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.12,
+          "observed_at": "2026-12-16T20:20:35.312245+00:00",
+          "returns_pct": {
+            "BTC": 0.4428,
+            "ETH": 0.6426,
+            "SOL": 0.0744
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1006,
+            "ETH": 60.1018,
+            "SOL": 60.1026
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -823,6 +956,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0395
+          },
+          "60": {
+            "price": 43675.375,
+            "observed_at": "2026-12-16T20:20:34.361673+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4428
           }
         }
       }
@@ -260451,69 +260595,5 @@
     },
     "alert_status": "below_threshold",
     "price_reactions": {}
-  },
-  {
-    "id": "6b542ea134f8b120377d",
-    "title": "XRP vs. Bitcoin: XRP Ledger Advances Quantum Security Testing - Coinpaper",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb05FNURnU2FsZ0x2Z2lzVWtySEJpNV9FOTNadlViVk13bDJ1Wkw5b2NQN3VXSlpzSVlDYjlqSnB1bFpvM3g1OFVrWlVqdjc1b2ZNUDdvYkxJcFNXWDI0eXdXN05jRjBmalFneVFBYVQ5eUVwUXdwTS1TUGZ0X2NxZC00N2VJVnVxUjlpczhNanY?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-10T13:57:20+00:00",
-    "detected_at": "2026-12-10T14:50:36.314236+00:00",
-    "assets": [
-      "BTC",
-      "XRP"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "XRP",
-      "BTC"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "XRP": "Crypto",
-      "BTC": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 53.3,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 53.27,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-10T14:50:39.790093+00:00",
-    "alert_last_attempt_at": "2026-12-10T14:50:39.790111+00:00",
-    "alert_attempts": 1
   }
 ]
