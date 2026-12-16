@@ -1,5 +1,118 @@
 [
   {
+    "id": "2e5baf5e4c2bd9f5d361",
+    "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC: CryptoQuant - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcldERmI5cmFjUkxvOTQ5MFdYbGVWMHZCaHhaWF95QmhEbUNrV1VmTlFySElWSE9FWGVKQ0VCZDJqbWtJbU5tcUk1YnlSSlh2RmVCV29uVkt0MHpPUEY3WlFmR0hacTJfQV8zbDF5cXBtSFA1eDdxaVpGV20wTnY0WlNFYUhFaWotelpLUmZqbzllTmNYTkNwQndKYlhBTjA?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-16T18:15:23+00:00",
+    "detected_at": "2026-12-16T19:15:44.422012+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 60.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 60.36,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 43553.58,
+          "observed_at": "2026-12-16T19:15:47.417718+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1343.875,
+          "observed_at": "2026-12-16T19:15:47.569059+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 53.925,
+          "observed_at": "2026-12-16T19:15:47.886465+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 43553.58,
+          "observed_at": "2026-12-16T19:15:47.417718+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "1ba303a5f410ba651383",
     "title": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions - Benzinga",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlU4SzBWWDNJYkg2c1hLQnAxbEYtamotUzdITUlrU1hfVjczYlprYl94TnYwT2JhQTlTTlVyQzhTWG1KVUxtbU40Ym51RzNlZnFTSmF5eWRnT2VpR0x2R2dUM0J2dHFpN2ZGUXV6Rm5reVhyS19sYkdXTXZxOVhOMEItZzJFTWN3VGlRMnNkVDkybHdDenlmbzhmMnR6NGp0bklHaFh3OWVVM25aWXd3TC1uRkpYalhEMFE?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.99,
+          "observed_at": "2026-12-16T19:15:48.148504+00:00",
+          "returns_pct": {
+            "BTC": 0.0563,
+            "ETH": -0.084,
+            "SOL": -0.2036
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9737,
+            "ETH": 4.9731,
+            "SOL": 4.9725
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -14058,6 +14192,19 @@
             "change_pct": -1.4642,
             "benchmark_return_pct": -1.4619,
             "excess_return_pct": -0.0023
+          },
+          "240": {
+            "price": 1343.875,
+            "observed_at": "2026-12-16T19:15:47.569059+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.9052,
+            "benchmark_return_pct": 0.6452,
+            "excess_return_pct": 0.26
           }
         },
         "benchmark_asset": "BTC",
@@ -14319,6 +14466,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -1.4619
+          },
+          "240": {
+            "price": 43553.58,
+            "observed_at": "2026-12-16T19:15:47.417718+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.6452
           }
         }
       }
@@ -259834,69 +259992,5 @@
         }
       }
     }
-  },
-  {
-    "id": "4545ec1c58a808ffbc98",
-    "title": "Another $24 million of Irish drug dealer Clifton Collins’ lost Bitcoin moves to Coinbase - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IamQxeEFGRjk4TmhpSG5ybDI1bWktYk42SzdmMEZYd3VMbUVoN0h4Z3ZCWUNNNXB3RnZhMXJOZVU4WVhCeWUwQllzcDNmS1ZTbE1nVEJmX3UxU295THBvaUE4dk1UQlZLcVhwUlV1RGdDR0th?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-10T14:14:19+00:00",
-    "detected_at": "2026-12-10T14:35:31.879517+00:00",
-    "assets": [
-      "BTC",
-      "COIN"
-    ],
-    "market": "Both",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "COIN"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "COIN": "Stocks"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 21.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 21.21,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-10T14:35:35.020925+00:00",
-    "alert_last_attempt_at": "2026-12-10T14:35:35.020943+00:00",
-    "alert_attempts": 1
   }
 ]
