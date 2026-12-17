@@ -1,5 +1,129 @@
 [
   {
+    "id": "7a21a0bd0b1fe0385722",
+    "title": "Algorand Solidity Support Enables Ethereum Smart Contracts - The Cryptonomist",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uTDlBWUtOQkdCN3hTNHp1WHpvcnkyY2JJOEdjZDZRZk9Va0dVRHpvLS1XOTJ1bmk3VXNMVUFnRDJicUNGTzFxSEZ1TWxxRWV3WU9ySmJ2NUh0Q2VZTXFJOTZEclJBM2FnTHJnaUxsYmNSZw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-17T05:22:43+00:00",
+    "detected_at": "2026-12-17T09:30:34.426297+00:00",
+    "assets": [
+      "ETH"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "ETH",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "ETH": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 247.9,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 247.86,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "ETH",
+        "BTC",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "ETH": {
+          "price": 1410.82,
+          "observed_at": "2026-12-17T09:30:36.963501+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "BTC": {
+          "price": 44916.485,
+          "observed_at": "2026-12-17T09:30:36.647829+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.43,
+          "observed_at": "2026-12-17T09:30:37.418787+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "ETH": {
+        "baseline": {
+          "price": 1410.82,
+          "observed_at": "2026-12-17T09:30:36.963501+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {},
+        "benchmark_asset": "BTC",
+        "benchmark_baseline": {
+          "price": 44916.485,
+          "observed_at": "2026-12-17T09:30:36.647829+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      }
+    }
+  },
+  {
     "id": "553f87b08f7aad18f214",
     "title": "$30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTG9ERWtYOFdaTjlBNGpjVFlDM0pWQ2dhekJnNWlHSFR5aXphb1dwNlpxel9mR0phTGtmdmJpOVVGMUVrSG4wZzhxN01YLS1QYmI3aFM2amFNNWRReEZDQ3hqM1hiUkk2YWVXaHlBYXRUX0VVWVAwOTRBNWYzU29YS3FkRVVqNUtmZTJRZE92dVpvZGg2dWRETV9tdk8?oc=5",
@@ -93,7 +217,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.11,
+          "observed_at": "2026-12-17T09:30:37.989199+00:00",
+          "returns_pct": {
+            "BTC": 0.2044,
+            "ETH": 0.5072,
+            "SOL": 0.32
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0911,
+            "ETH": 5.0934,
+            "SOL": 5.0979
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -514,6 +659,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.93,
+          "observed_at": "2026-12-17T09:30:37.989257+00:00",
+          "returns_pct": {
+            "BTC": -0.3798,
+            "ETH": 0.3664,
+            "SOL": 0.3378
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9113,
+            "ETH": 59.9148,
+            "SOL": 59.92
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -254926,57 +255091,6 @@
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
         "possible_duplicate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "f784c76f36ea7e168c0a",
-    "title": "Stocks tank after Fed hikes rates again - The Hill",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJN2VSUTlkTHlSU3lPX3c0TG5rZEZNYUFsaDROV3pXUVc0TlZTYklrRjlPQldCMjV6NHpiNDBqQkt4WGZIX1Z6eVJHd0VMeWNqNkttZXBPX3FORlFBWUJZdkl3TV82T0xDZ1d0SWRIU1NJSFlFRVpKY0JTc9IBgAFBVV95cUxOdy1taEY2N25taU5OQWRKS2duVk9yT09vQXhUVUlsOTdDVTAyUlBqU3FwQU0wdV9UaVI1ZG5hMmZYdzBfX0JxbGpDTGQxZ0NsUVpsOU5Wd0czUzh1azA3dFhoQ1IxbWQ2VTVQSG9kRksxVzJsMUJTQnhEU2E2UG80VQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-10T21:52:00+00:00",
-    "detected_at": "2026-12-10T22:00:39.049137+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 8.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 8.65,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
