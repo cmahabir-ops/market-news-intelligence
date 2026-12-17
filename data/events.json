@@ -1,5 +1,128 @@
 [
   {
+    "id": "2b9a9b48936ea9e09d5e",
+    "title": "Can You Stake XRP (Ripple)? - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZVFlWmt2RDNVRXhscUZONVJXYUM0QWtmaVBNWV9DOGYzWlU0NDRidDAwX1gyVVVXMkZmLUdkcFdnN1k5cnBNN2gyeWQxXzY2US1pNlhlVjZGMkVMeERvSGI5VldqWEhyRTdycHZPVFdzcW1ScURCWWZhNHVONzVoNUZCRmJxNHhSVG1n?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-17T00:57:00+00:00",
+    "detected_at": "2026-12-17T01:05:37.596992+00:00",
+    "assets": [
+      "XRP"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "XRP",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "XRP": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 8.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 8.63,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "XRP",
+        "BTC",
+        "ETH"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "XRP": {
+          "price": 0.73695,
+          "observed_at": "2026-12-17T01:05:40.611266+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "BTC": {
+          "price": 44611.47,
+          "observed_at": "2026-12-17T01:05:39.783870+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1376.85,
+          "observed_at": "2026-12-17T01:05:39.953352+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "XRP": {
+        "baseline": {
+          "price": 0.73695,
+          "observed_at": "2026-12-17T01:05:40.611266+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {},
+        "benchmark_asset": "BTC",
+        "benchmark_baseline": {
+          "price": 44611.47,
+          "observed_at": "2026-12-17T01:05:39.783870+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      }
+    }
+  },
+  {
     "id": "1387cc02dad93e6a2fce",
     "title": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ranB4RmYzZzdnbU9SZlZZOVFHcWE0RDloTVQzbnVWUE9zOTZZTExNS2IzZDNxRFRlbUt0R3lfdmpGNDhQOWx3d2p5SjM0bllSaXkxcnUtandJcVpNdlNfeWtvRktyNWRGcE5NVVhWX0VHd3pj?oc=5",
@@ -93,7 +216,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.88,
+          "observed_at": "2026-12-17T01:05:40.650505+00:00",
+          "returns_pct": {
+            "BTC": 0.5594,
+            "ETH": 0.5866,
+            "SOL": 0.4044
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8613,
+            "ETH": 4.8615,
+            "SOL": 4.8614
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -2367,6 +2511,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.05,
+          "observed_at": "2026-12-17T01:05:40.650628+00:00",
+          "returns_pct": {
+            "BTC": 1.488,
+            "ETH": 1.3761,
+            "SOL": 0.9239
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0348,
+            "ETH": 60.0326,
+            "SOL": 60.0285
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -2394,6 +2558,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1596
+          },
+          "60": {
+            "price": 44611.47,
+            "observed_at": "2026-12-17T01:05:39.783870+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.488
           }
         }
       }
@@ -259490,57 +259665,5 @@
     "alert_delivered_at": "2026-12-10T18:00:47.696001+00:00",
     "alert_last_attempt_at": "2026-12-10T18:00:47.696019+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "bba6b3c25f9891dda1f4",
-    "title": "The S&P 500 tumbles 2%, Dow drops 1,200 points in near wipeout on Wall Street - The Korea Times",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQTEyVm0ycC11V1A1M3lZNlhQeDVPVGJRa1Z1XzZzZEJ0WTI1cUswSDV0WnVxUXVRbGNZaDdZTHFzeFVqRmRPREJ5b0tpRW9LSlNtd25lMUlraFVZVVdtOG5yVjlvcEVPVXJ1a1p1OWt3WDJ6Snk2a2hrUzdaS292cGd6eU5ITkstdzFWZmQwanAyc21jdGx5YW5pWkJHNHJUdHpDRHNkSlZiUGNGellMNW1naU04NDF20gG-AUFVX3lxTFBKZlhxd0VEVEk5aGtBNF9paTVHZ3did0ZFTkZzelJReEZJZHJ3RHhSejVzS1o0WTVOUms2Q2UtamFJYmdqNzJEUkxYSzU2QnJBcnlsdnkwNHJBYUZqUTBlVEFWUnduMHducHBTckZWSXBIcmx3Szl3RF8tazM0MW5WMlkzbVBnWnNUcHBIRkhNQkU2d3hEQUR5NUl1VmxnNFVIMDJ6RDY3WEpQVUxKUWVoZ1M2b29lcFdLdmlGYmc?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-10T16:21:00+00:00",
-    "detected_at": "2026-12-10T18:00:44.453626+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 99.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 99.74,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
