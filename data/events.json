@@ -452,6 +452,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.93,
+          "observed_at": "2026-12-17T17:55:38.631066+00:00",
+          "returns_pct": {
+            "BTC": 0.0809,
+            "ETH": -0.0221,
+            "SOL": 0.2063
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9165,
+            "ETH": 14.9161,
+            "SOL": 14.9164
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2258,6 +2278,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.04,
+          "observed_at": "2026-12-17T17:55:38.631197+00:00",
+          "returns_pct": {
+            "BTC": 0.9789,
+            "ETH": 0.9719,
+            "SOL": 1.2416
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0244,
+            "ETH": 60.0251,
+            "SOL": 60.0244
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2285,6 +2325,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.7622
+          },
+          "60": {
+            "price": 46197.11,
+            "observed_at": "2026-12-17T17:55:37.884405+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.9789
           }
         }
       }
@@ -2543,6 +2594,28 @@
           "positive_assets": 1,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.04,
+          "observed_at": "2026-12-17T17:55:38.631231+00:00",
+          "returns_pct": {
+            "AAPL": 0.1719,
+            "XLK": 0.0761,
+            "QQQ": 0.0808,
+            "SPY": 0.0992
+          },
+          "asset_elapsed_min": {
+            "AAPL": 60.0196,
+            "XLK": 60.0255,
+            "QQQ": 60.0243,
+            "SPY": 60.0254
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": 0.0911,
+          "positive_assets": 4,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2572,6 +2645,19 @@
             "change_pct": 0.0517,
             "benchmark_return_pct": -0.1038,
             "excess_return_pct": 0.1555
+          },
+          "60": {
+            "price": 329.335,
+            "observed_at": "2026-12-17T17:55:37.495494+00:00",
+            "quote_at": "2026-12-17T17:55:36+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.1719,
+            "benchmark_return_pct": 0.0808,
+            "excess_return_pct": 0.0911
           }
         },
         "benchmark_asset": "QQQ",
