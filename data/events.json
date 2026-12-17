@@ -1,5 +1,129 @@
 [
   {
+    "id": "1fdd26e8e539315b664c",
+    "title": "Ethereum leads way as large cryptocurrencies post increases - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMjFPRU5WbjQ1czNaS2NENDRSR3JNd3QtZElraThSVzVwLTVjRS1KSXBtS0l6WUdvUU1uM0N5NmlkNnJUSEMyQUJUZlNGZ00zM2ZSeFJUdkpiUU9STFNPNGxITTNjUnB6MzhJODB2aWVxSVFORVdpTWZJYVFyLWkxNTA2cVFaMHVZeE9naVg4M0JMcWktcllnNWlWWnEyR01GY1VOVktaa05zcGh5dExuQl9hcHRHNmN1NXgxbW15SkxKWXlqQUtUTTVJNnI0R081Z0Fj?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-17T15:00:00+00:00",
+    "detected_at": "2026-12-17T15:45:31.808472+00:00",
+    "assets": [
+      "ETH"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "ETH",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "ETH": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 45.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 45.53,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "ETH",
+        "BTC",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "ETH": {
+          "price": 1462.1,
+          "observed_at": "2026-12-17T15:45:33.416811+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "BTC": {
+          "price": 45445.06,
+          "observed_at": "2026-12-17T15:45:33.225886+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.15,
+          "observed_at": "2026-12-17T15:45:33.730907+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "ETH": {
+        "baseline": {
+          "price": 1462.1,
+          "observed_at": "2026-12-17T15:45:33.416811+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {},
+        "benchmark_asset": "BTC",
+        "benchmark_baseline": {
+          "price": 45445.06,
+          "observed_at": "2026-12-17T15:45:33.225886+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      }
+    }
+  },
+  {
     "id": "cefb588793b2c7cdc248",
     "title": "Ethereum AI Security Advances with PQAI and 3.0 Development - The Cryptonomist",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80VXYtN3hsVENFNURBdDJrNEdfV1RVUXQyU05EQk1UZ3ExN3ItQW1oT3BkSklPSDgyNWNyX3lzTmVNOEZ2SjRDOXBRU09ZQjRwVzcwUHlIbzVrRTh0aHNtOUVER1pJcDdaQ0hN?oc=5",
@@ -93,7 +217,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.88,
+          "observed_at": "2026-12-17T15:45:33.992204+00:00",
+          "returns_pct": {
+            "ETH": 0.0096,
+            "BTC": 0.1667,
+            "SOL": 0.1226
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.8713,
+            "BTC": 4.8708,
+            "SOL": 4.8729
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.1571,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -217,7 +362,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.88,
+          "observed_at": "2026-12-17T15:45:33.992255+00:00",
+          "returns_pct": {
+            "ETH": 0.0096,
+            "BTC": 0.1667,
+            "SOL": 0.1226
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.8713,
+            "BTC": 4.8708,
+            "SOL": 4.8729
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.1571,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -405,7 +571,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.88,
+          "observed_at": "2026-12-17T15:45:33.992290+00:00",
+          "returns_pct": {
+            "BTC": 0.1667,
+            "ETH": 0.0096,
+            "SOL": 0.1226
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8708,
+            "ETH": 4.8713,
+            "SOL": 4.8729
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -678,7 +865,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45445.06,
+            "observed_at": "2026-12-17T15:45:33.225886+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4436
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-17T15:25:57.762970+00:00",
@@ -1963,6 +2162,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.88,
+          "observed_at": "2026-12-17T15:45:33.992360+00:00",
+          "returns_pct": {
+            "BTC": 0.3762,
+            "ETH": 1.3061,
+            "SOL": 0.6428
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8672,
+            "ETH": 59.8674,
+            "SOL": 59.8706
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2280,6 +2499,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.6112
+          },
+          "60": {
+            "price": 45445.06,
+            "observed_at": "2026-12-17T15:45:33.225886+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5448
           }
         }
       }
@@ -2466,6 +2696,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.6112
+          },
+          "60": {
+            "price": 45445.06,
+            "observed_at": "2026-12-17T15:45:33.225886+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5448
           }
         }
       }
@@ -2651,6 +2892,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.6112
+          },
+          "60": {
+            "price": 45445.06,
+            "observed_at": "2026-12-17T15:45:33.225886+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5448
           }
         }
       }
@@ -257181,57 +257433,5 @@
     "alert_delivered_at": "2026-12-11T09:15:36.433640+00:00",
     "alert_last_attempt_at": "2026-12-11T09:15:36.433658+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "c9f0cf9d1c0b116ec28d",
-    "title": "Federal Reserve Plans Year-End Vote on Capital Rules for Big Banks - TOKENPOST",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50aVd0a1RidmFid0VrczZkNjl0MjVCOWp3UWRhNkJGb3V5bDB3YkdfaERLN2V6V3Rld2o2bEFqcTRUYWJuYkNLUWJyNGd0d01ORUNOeUM4dmpnRjA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-10T23:37:08+00:00",
-    "detected_at": "2026-12-11T09:15:32.268255+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 578.4,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 578.4,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
