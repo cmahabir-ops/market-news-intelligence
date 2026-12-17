@@ -92,7 +92,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.1,
+          "observed_at": "2026-12-17T22:25:41.550821+00:00",
+          "returns_pct": {
+            "BTC": -0.3591,
+            "ETH": -0.4364,
+            "SOL": -0.4698
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.088,
+            "ETH": 5.0878,
+            "SOL": 5.089
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -1291,6 +1312,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2195
+          },
+          "60": {
+            "price": 45576.76,
+            "observed_at": "2026-12-17T22:25:40.824079+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.764
           }
         }
       }
@@ -6482,6 +6514,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.4043
+          },
+          "240": {
+            "price": 45576.76,
+            "observed_at": "2026-12-17T22:25:40.824079+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.438
           }
         }
       }
