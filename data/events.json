@@ -1,5 +1,56 @@
 [
   {
+    "id": "ac94d7ebac78ed3f3343",
+    "title": "Deep Dive: When Fiat Reigns, It ’Poors’ - Sanbase",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYlkzMWJEOHRFLVFlZVBBU3U1V2lHSk55SjZ6YkhoYUgwRk5fRkVrNW5lSGxMTTRENjZMZE9Dc3NQTDRPTWU4TERPeWpZX3lWdTRQNU9hTGZCM1dVVHIxSGJIUXY2dGM0UW5PRm1BS2FqQU9MYTBKVS1aam1PS3ZKZFFIQ0VUOXYt?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-17T04:04:38+00:00",
+    "detected_at": "2026-12-17T04:05:40.386260+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 1.0,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 1.04,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "a84f649e343e9126a7eb",
     "title": "Will Bitcoin Price Crash to $40K by the End of 2026? Here’s Why - CoinGape",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEoxeUFOd2RuNGhfZ1AyZE5BZW9oLUo4Z0JPUktkNWl2XzNfd1hWOW9NWjVjYnFQLVJUa1RxUGF4bnFpX184aUhXRkI2SnJvejJ1bjRrc0YtR1NnS0RkclVTazRUVEpyOGFEZXJwUEhaQkF6NktSeEJHUktubG9xTkZCVmxsYXoyNUZMX1NhN1hjOGt1?oc=5",
@@ -432,6 +483,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.23,
+          "observed_at": "2026-12-17T04:05:43.065398+00:00",
+          "returns_pct": {
+            "ETH": 0.1168,
+            "BTC": 0.219,
+            "SOL": 0.1626
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.2177,
+            "BTC": 15.2191,
+            "SOL": 15.2173
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.1022,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -448,7 +519,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1396.8,
+            "observed_at": "2026-12-17T04:05:42.616483+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1168,
+            "benchmark_return_pct": 0.219,
+            "excess_return_pct": -0.1022
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 44989.42,
@@ -6466,6 +6551,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 1.488
+          },
+          "240": {
+            "price": 45087.95,
+            "observed_at": "2026-12-17T04:05:42.470816+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.5719
           }
         }
       }
@@ -257397,58 +257493,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 166.51,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "d9f1fba4bda8ae1ba112",
-    "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2V0alBmRXNTVzZ1bmxwOUFoQnFRZ0ZJMVZtQnJTMFptV3hsZmNkLUt5ZUgwVU1CSmF4N3VTTVVvRnVDZENOeVdiRGJJWndsWjRVRkRpQURzOFR0UG03c3gtWnlIM21vcUg1WmdNWnhHUjVHanpWSEhCUWVVZXFGUVRyX1Z5QWxmUmswb0tNTGh3RG5hdDlNYVFCM0hMN21oa0ljTzlZbmszUjNrdTJVcDV5dGtGSlZC?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-10T15:21:37+00:00",
-    "detected_at": "2026-12-10T19:35:28.981383+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 253.9,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 253.87,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
