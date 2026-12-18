@@ -1,5 +1,117 @@
 [
   {
+    "id": "16ebc7b468567fa0e145",
+    "title": "Did Zcash just beat Bitcoin to quantum resistance? - AMBCrypto",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14Snotb1BLU0dwRkNoWWlRZlBXZ2lhb2FCR3JYRWpIZ3dubEVlbFhwWHBqM2hMbUZNR1FjUmZmWWplZTlLa05hc1BxeVBBMnYzSzJZWHBhbWNOc1MyOWtlYkhUd3NVSHY5dkQ5YmV6eG4xbE5ZbHdiS0hoZE8?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-18T10:00:35+00:00",
+    "detected_at": "2026-12-18T10:05:39.145043+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.07,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 44249.3,
+          "observed_at": "2026-12-18T10:05:40.479600+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1422.4,
+          "observed_at": "2026-12-18T10:05:40.688605+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 54.88,
+          "observed_at": "2026-12-18T10:05:40.928585+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 44249.3,
+          "observed_at": "2026-12-18T10:05:40.479600+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "b92abb157afc6fb69e02",
     "title": "What Is CLAWD Crypto? Base AI Agent Advertises $1 Audits - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanNsLWNSM3c2Z0ctWTJQMjVYUkZuMG9QZHN4bG5rZFNLSTdZbDRGNE52YmdLaHc4ZzFOWmZka0xxbmJIOVBPX0dxZGpDcHJid2U5MmZ4NkpWZWtUSE9kMTh0T1RUU2FTVGl1ZzBOUWhEQ3NycFJtakFuR0JVMUZ0V0loQ085MXVHZjF6SnhwNjUycjdxTmlPRkdBYUJPRTJD?oc=5",
@@ -92,7 +204,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.87,
+          "observed_at": "2026-12-18T10:05:41.047295+00:00",
+          "returns_pct": {
+            "BTC": 0.0227,
+            "ETH": -0.0408,
+            "SOL": -0.0182
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8615,
+            "ETH": 4.8604,
+            "SOL": 4.8528
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -471,6 +604,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.78,
+          "observed_at": "2026-12-18T10:05:41.047386+00:00",
+          "returns_pct": {
+            "BTC": -0.4695,
+            "ETH": -0.4228,
+            "SOL": -0.4715
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.7678,
+            "ETH": 14.7695,
+            "SOL": 14.7691
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -602,6 +755,26 @@
             "BTC": 4.6275,
             "ETH": 4.6272,
             "SOL": 4.6265
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.78,
+          "observed_at": "2026-12-18T10:05:41.047419+00:00",
+          "returns_pct": {
+            "BTC": -0.4695,
+            "ETH": -0.4228,
+            "SOL": -0.4715
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.7678,
+            "ETH": 14.7695,
+            "SOL": 14.7691
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -4878,6 +5051,19 @@
             "change_pct": -0.1403,
             "benchmark_return_pct": -0.0058,
             "excess_return_pct": -0.1345
+          },
+          "240": {
+            "price": 1422.4,
+            "observed_at": "2026-12-18T10:05:40.688605+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.7009,
+            "benchmark_return_pct": -1.3448,
+            "excess_return_pct": 0.6439
           }
         },
         "benchmark_asset": "BTC",
@@ -249760,58 +249946,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 828.1,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "fb69012d6e41f149fc5c",
-    "title": "Overnight U.S. Stocks | Federal Reserve Resumes Reserve Management Bond Purchases After Four-Month Hiatus; Three Major Indices Close Lower for the Week; Dollar Posts Longest Consecutive Weekly Gain Since Trump's 2024 Election Victory - 富途牛牛",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFN2SHliazB2d21iald0MXhFX1A2RjZLbzNZQVRDeVkzcjN4WkZ6VmR3Yk9sLURMbzg0RlZtX01yLUg1WlQzWHlHYlA2dTc2QlJma2pmMFphT3BNWU8tSDdkLWZHWkljOFNXT1FoMFBPLXhZOEpoeGZoenBwVTlZd2RIOUVKTE0zcW5xU2NValIwN1c2R3lobEhaSUwtRGlmOGFPYnZMRTZCREdKZVg4YzdzU25OamwwQlhybA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-12T00:13:22+00:00",
-    "detected_at": "2026-12-12T00:50:28.025200+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 37.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 37.1,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
