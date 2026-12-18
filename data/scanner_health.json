@@ -1,23 +1,17 @@
 {
-  "started_at": "2026-12-18T14:55:29.749286+00:00",
+  "started_at": "2026-12-18T15:01:02.008368+00:00",
   "feeds": [
     {
       "source": "Google News - Markets",
-      "status": "ok",
-      "entries": 45,
-      "dated": 45,
-      "http": 200,
-      "processed_limit": 45,
-      "duration_seconds": 0.43
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 0.42
     },
     {
       "source": "Google News - Crypto",
-      "status": "ok",
-      "entries": 100,
-      "dated": 100,
-      "http": 200,
-      "processed_limit": 60,
-      "duration_seconds": 0.41
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 0.34
     },
     {
       "source": "Federal Reserve Press Releases",
@@ -35,7 +29,7 @@
       "dated": 25,
       "http": 200,
       "processed_limit": 25,
-      "duration_seconds": 0.24
+      "duration_seconds": 0.13
     },
     {
       "source": "BLS Latest Economic Indicators",
@@ -44,7 +38,7 @@
       "dated": 1,
       "http": 200,
       "processed_limit": 1,
-      "duration_seconds": 0.07
+      "duration_seconds": 0.09
     },
     {
       "source": "Federal Reserve Speeches and Testimony",
@@ -62,14 +56,14 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.24
+      "duration_seconds": 0.16
     }
   ],
   "edgar": [
     {
       "symbol": "NVDA",
-      "status": "error",
-      "error_type": "ReadTimeout"
+      "status": "ok",
+      "filings": 0
     },
     {
       "symbol": "AMD",
@@ -102,8 +96,8 @@
       "filings": 0
     }
   ],
-  "completed_at": "2026-12-18T14:55:42.607535+00:00",
-  "new_events": 3,
+  "completed_at": "2026-12-18T15:01:05.133818+00:00",
+  "new_events": 0,
   "total_events": 2000,
   "alert_failures": 0
 }
