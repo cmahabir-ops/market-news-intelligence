@@ -1,5 +1,118 @@
 [
   {
+    "id": "c30eafe8600418d72462",
+    "title": "Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLVy1lbXRHY3pfRnVQeW5JSWQ2S2dPS1F1SjlrU1hCYldJOWt1ZWk2ZVAyYTJDdUs0N3A0S1M3ZnlFWVNLS1QtZVcyNFBHTkJxMVFISTlOby1oMXdvb0g3OG1qR3dDd0hGSDd2TXFvdTR0M2xmRGlmUk83azc?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-18T10:00:00+00:00",
+    "detected_at": "2026-12-18T10:10:47.994721+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 10.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 10.8,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 44201.15,
+          "observed_at": "2026-12-18T10:10:49.196307+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1422.21,
+          "observed_at": "2026-12-18T10:10:49.350752+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 54.84,
+          "observed_at": "2026-12-18T10:10:49.622321+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 44201.15,
+          "observed_at": "2026-12-18T10:10:49.196307+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "16ebc7b468567fa0e145",
     "title": "Did Zcash just beat Bitcoin to quantum resistance? - AMBCrypto",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14Snotb1BLU0dwRkNoWWlRZlBXZ2lhb2FCR3JYRWpIZ3dubEVlbFhwWHBqM2hMbUZNR1FjUmZmWWplZTlLa05hc1BxeVBBMnYzSzJZWHBhbWNOc1MyOWtlYkhUd3NVSHY5dkQ5YmV6eG4xbE5ZbHdiS0hoZE8?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-18T10:10:49.795041+00:00",
+          "returns_pct": {
+            "BTC": -0.1088,
+            "ETH": -0.0134,
+            "SOL": -0.0729
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1453,
+            "ETH": 5.1444,
+            "SOL": 5.1449
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -460,6 +594,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.3,
+          "observed_at": "2026-12-18T10:10:49.795106+00:00",
+          "returns_pct": {
+            "ETH": -0.0576,
+            "BTC": -0.355,
+            "SOL": -0.2002
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.2867,
+            "BTC": 15.2856,
+            "SOL": 15.2875
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.2974,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -476,7 +630,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1422.21,
+            "observed_at": "2026-12-18T10:10:49.350752+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0576,
+            "benchmark_return_pct": -0.355,
+            "excess_return_pct": 0.2974
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 44358.64,
@@ -640,7 +808,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 44201.15,
+            "observed_at": "2026-12-18T10:10:49.196307+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.5778
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-18T09:50:55.472917+00:00",
@@ -797,7 +977,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 44201.15,
+            "observed_at": "2026-12-18T10:10:49.196307+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.5778
+          }
+        }
       }
     }
   },
@@ -249905,57 +250097,5 @@
     "alert_delivered_at": "2026-12-12T01:10:36.277342+00:00",
     "alert_last_attempt_at": "2026-12-12T01:10:36.277360+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "4c521abe341edec30810",
-    "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - KTEN",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWRCRkFMbm05ekdFT2FIQUh3MEQwcjFGNUlwcnB2TzNWZkNiUnBpUFpJQXR0S0QtVXlwR2dlU0dGX1BZSEw0M2xzVUpBVkRhZ1BYcFVwcHVfaW1iMDVSU1ZFeTl3a0ZGXzRGRnpkajNNNW1zUC0tcU5kLUJKbHVnSW1CVjNMUldweG1QWkhmUnA3a0VCUEhXWl9QSVZuUWtjcUY0UlhFN0F1ay1PN3dzTjhCVkhabmRjUHFxOE9SVVhNamtvRGxKa1B5QmV0bXNHaXhPYlhiWDhhaXpMVF9lLVY5UVJYMkE4S05QTWc2U1dZMG1QNEtuaw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-11T11:22:26+00:00",
-    "detected_at": "2026-12-12T01:10:32.001029+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 828.1,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 828.1,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
