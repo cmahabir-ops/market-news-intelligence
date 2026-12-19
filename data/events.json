@@ -1,5 +1,118 @@
 [
   {
+    "id": "cf84b4af5a1da2592106",
+    "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades - CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEVacS1VODU0ZkdBN2RuZEJheE80SGNqcDdMRy1TN0V4eWdsM2xncFUycmZpNEtyWUdLRGtUZFJoa1RXeVFCZk42VjQzMzhIWWx0U0FIb2xUUUJOaS1MTTF3LV9jakgxeG8tWFVwNnJLTFBPYnkwRy1EdFpYeXdjTVZjQ2xaMlAwdjhtVlNqWjdLSW9lc0FxOE85ZVFnejY5Z1AwY3dVNTRlNkI3VUE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-19T10:18:23+00:00",
+    "detected_at": "2026-12-19T11:20:35.965366+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 62.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 62.22,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47125.29,
+          "observed_at": "2026-12-19T11:20:37.738447+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1566.6,
+          "observed_at": "2026-12-19T11:20:38.043167+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.91,
+          "observed_at": "2026-12-19T11:20:38.739951+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47125.29,
+          "observed_at": "2026-12-19T11:20:37.738447+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "e0540c5647d19f3205fb",
     "title": "Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqY3FGeHk5RjBNckh1cjZ3QjBuR0JMeEE3R1lhbEEwY3dnUUlFcjh3a05yZXlxbnhrRlVteGRVNkhZV3g5dVBsRjJnMVZpcDRTMHJ2ODhWM2JBNmVzZldwTmxHZDg2alNmWlR5OFVPbFFLS0hVb3gw?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.9,
+          "observed_at": "2026-12-19T11:20:39.212405+00:00",
+          "returns_pct": {
+            "ETH": -0.0089,
+            "BTC": -0.0191,
+            "SOL": 0.0668
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.8716,
+            "BTC": 4.8709,
+            "SOL": 4.8713
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0102,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -236,6 +370,26 @@
           "positive_assets": 1,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.99,
+          "observed_at": "2026-12-19T11:20:39.212454+00:00",
+          "returns_pct": {
+            "BTC": 0.0515,
+            "ETH": -0.0536,
+            "SOL": -0.0334
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9676,
+            "ETH": 14.9702,
+            "SOL": 14.9763
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -369,6 +523,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 1,
           "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.99,
+          "observed_at": "2026-12-19T11:20:39.212486+00:00",
+          "returns_pct": {
+            "BTC": 0.0515,
+            "ETH": -0.0536,
+            "SOL": -0.0334
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9676,
+            "ETH": 14.9702,
+            "SOL": 14.9763
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -590,7 +764,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1566.6,
+            "observed_at": "2026-12-19T11:20:38.043167+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1033,
+            "benchmark_return_pct": -0.0043,
+            "excess_return_pct": -0.099
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 47127.31,
@@ -1817,6 +2005,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 1,
           "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.98,
+          "observed_at": "2026-12-19T11:20:39.212559+00:00",
+          "returns_pct": {
+            "BTC": 0.3353,
+            "ETH": 0.0843,
+            "SOL": -0.0834
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.954,
+            "ETH": 59.957,
+            "SOL": 59.9647
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -250505,58 +250713,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 113.62,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "7d7364fcf19fdd07bb8f",
-    "title": "OKX Referral Code \"QW4AURF6\" – Unlock 30% Trading Fee Savings - Steady",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenZ3SzZxUFdPd3NLX3NHbElFSlM0ak0zWGJaX04yYzhuREFYTDlmUWZsSnppdGxYcFlZZGVRQmhLaXNWMlZBQ1J3bHRVV1RlS1dhbmpaOFFfdm9GMXNDSmk1RVlCcms4aFNpQzgtX0IzbWtvMXBZSWZkSnhqcWtHWl9YYU84M1plTHR3b3BnMndUTm5WS1ZNeTdDbXN5dDlUNnFnTw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-13T12:31:07+00:00",
-    "detected_at": "2026-12-13T14:00:38.087697+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 89.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 89.52,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
