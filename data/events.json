@@ -1,5 +1,118 @@
 [
   {
+    "id": "0ae9c1d0a57d179996d4",
+    "title": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors - Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1lFMkgxVGQ0RndIOEZCRE9teGJlYnhQckpLbWpneEtlbXlPN0xFVTN0UFJIcGMtcTBnLVJYZE95RE5tVVdjUU5vWFBlYzJ6WmlTdDNKbDZSTTBXSGtfN0dwY3VXYWxsUGs4TVBUSXM4ZVJvNVpRUUlkY3ZtY2hIOV82SWhFWGdocEo1MUpJVGFhZzktMEVPZFZsSjlpM2oyb18yVHFkcUgyQk1hc3dRVFNfek8tOU0?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-19T01:30:00+00:00",
+    "detected_at": "2026-12-19T04:40:37.102307+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 190.6,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 190.62,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46946.93,
+          "observed_at": "2026-12-19T04:40:39.082956+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1557.21,
+          "observed_at": "2026-12-19T04:40:39.388947+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.69,
+          "observed_at": "2026-12-19T04:40:39.710449+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46946.93,
+          "observed_at": "2026-12-19T04:40:39.082956+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "8e5e9356920e56180215",
     "title": "Bitcoin Price Breaks Above $47,000 as Crypto Market Recovers - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PVk82cW1aeTBZa1BYR2ExanZRVk9iNWpnOF94MzVJazNCeVRfclUwa1dKYWg5bllUOU0xM2tYVExKVFlTM1NtdW10aFhBNzBJd0tLcUptQXM?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.04,
+          "observed_at": "2026-12-19T04:40:39.961080+00:00",
+          "returns_pct": {
+            "BTC": 0.0883,
+            "ETH": 0.1099,
+            "SOL": -0.234
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0223,
+            "ETH": 5.0228,
+            "SOL": 5.0217
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -204,7 +338,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.04,
+          "observed_at": "2026-12-19T04:40:39.961131+00:00",
+          "returns_pct": {
+            "BTC": 0.0883,
+            "ETH": 0.1099,
+            "SOL": -0.234
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0223,
+            "ETH": 5.0228,
+            "SOL": 5.0217
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -3290,6 +3445,19 @@
             "change_pct": 0.9913,
             "benchmark_return_pct": 2.0103,
             "excess_return_pct": -1.019
+          },
+          "240": {
+            "price": 1557.21,
+            "observed_at": "2026-12-19T04:40:39.388947+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.6958,
+            "benchmark_return_pct": 1.8139,
+            "excess_return_pct": -1.1181
           }
         },
         "benchmark_asset": "BTC",
@@ -248123,57 +248291,5 @@
     "alert_delivered_at": "2026-12-13T10:20:45.070191+00:00",
     "alert_last_attempt_at": "2026-12-13T10:20:45.070205+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "418a793fc91206a45f4a",
-    "title": "Weekly wrap: SENSEX gains 1%, NIFTY50 ends at 25,921 this week; large-cap stocks outperform; check top movers - Dailyhunt",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaTY2WFdaVXp0LWExeXZPUW1CbktONEY0ZmR2WGJaRHZjeGdDZ0ZZM3JnQVEyUU9zY0ZxY2pqZTRXLW10NHJZNlBIbjVOOWRlbExzUEJ0d0tFMkM5WU4xOHo4VEZJckhnaHVubmRHN2hRcElReTI2Vi1VNE1FS0FFZzhYMHp0TFhhTTVmWXBLblVTb09fMTZVLTZYd0RaUzl5TEp4ME1JdWl4N1JEYld1Q09oRklNeDFxM2ZaNllMR1JpOW5YcnFkbVFrdmJGLVV3ZUxhX1BOdzlhaXdwR2xHb2VRUmlySXYwV0c3c2l5SVJHemVHbEg4UW9jREw0YmpZVFo0VUlLYXZzcV9ic0RPMg?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-12T19:10:01+00:00",
-    "detected_at": "2026-12-13T10:20:41.251245+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 910.7,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 910.67,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
