@@ -246,6 +246,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.08,
+          "observed_at": "2026-12-19T19:15:48.067719+00:00",
+          "returns_pct": {
+            "BTC": 0.0849,
+            "ETH": 0.1042,
+            "SOL": 0.0837
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0757,
+            "ETH": 15.0732,
+            "SOL": 15.0716
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -262,7 +282,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46905.77,
+            "observed_at": "2026-12-19T19:15:47.659354+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0849
+          }
+        }
       }
     }
   },
@@ -30343,6 +30375,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2837
+          },
+          "1440": {
+            "price": 46905.77,
+            "observed_at": "2026-12-19T19:15:47.659354+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 2.4304
           }
         }
       }
