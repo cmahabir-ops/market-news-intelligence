@@ -1,5 +1,118 @@
 [
   {
+    "id": "adb3553cf47d2f4446c6",
+    "title": "Jake Paul thought Bitcoin was the safest asset, then he sold it all - www.thestreet.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEN1TXRzMHdYRnVCbUQ2dUllOFJsX1pVWDBLY3JaV3N0MmE0dnY0bDhEVk5XX1RJc29tNTBsNDVCcEEzNGhrYUV2UmJJUlBHZmV0dWVzRGRKT0JYRlBkYVlfMGhPbVd4dUJXV0U0RWRrd2tkSmpFcVowNERIRXFXY0dsSGJ1bUpiOVhsOXE1YmY0RjA4ZDludWNQRzZFRU5EZTMyMlhldU5pckk?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-20T11:25:05+00:00",
+    "detected_at": "2026-12-20T11:45:39.813274+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 20.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 20.58,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46503.56,
+          "observed_at": "2026-12-20T11:45:40.711318+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1551.88,
+          "observed_at": "2026-12-20T11:45:40.805481+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.88,
+          "observed_at": "2026-12-20T11:45:40.995324+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46503.56,
+          "observed_at": "2026-12-20T11:45:40.711318+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "cdde69d1560a6a39b91a",
     "title": "BNB Price Prediction: Binance Flow Link Hits Record 0.81 - Bitcoin Foundation",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzR3RFd3SnE4cUd0VDNJaDcxRmw4ZGJZNExDeERTWVZCMlZMcFI4V3liWU9ONzFaWkRRNEg2NUtEV2dFNWQyWVBKUmdKWnpqeHhqZ1pGeVV5VzBWX19EWjh0THpnT2l6OWhQX2FRdXI4Uzk5QzZmZV9GSjNzTFRRN05XbXUxbjVJZy1vRGxEZGlkWGZWcjR6dUFBVS1YZzdlU2FPR1R4cV9xVm1mRGc?oc=5",
@@ -92,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-20T11:45:41.211525+00:00",
+          "returns_pct": {
+            "BTC": 0.025,
+            "ETH": 0.0471,
+            "SOL": 0.0836
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0098,
+            "ETH": 5.0066,
+            "SOL": 5.0005
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -204,7 +338,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-20T11:45:41.211580+00:00",
+          "returns_pct": {
+            "ETH": 0.0471,
+            "BTC": 0.025,
+            "SOL": 0.0836
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.0066,
+            "BTC": 5.0098,
+            "SOL": 5.0005
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0221,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -249090,57 +249245,5 @@
     "alert_delivered_at": "2026-12-14T10:10:33.456573+00:00",
     "alert_last_attempt_at": "2026-12-14T10:10:33.456609+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "019b68d7c96aecddb196",
-    "title": "Bitwise Borsa Italiana: 10 Crypto ETPs for Retail Jan. 11 - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGZZWGtrWWdvRk13VzBsRHhEVlY2ZGdpUG02QTZrSU1yN0hCUFJURm8yYkxLTUM4MnVlNzVRRGd3RzZkaHhoelh6N09heUlVOXU0NTRjR2tyaGhHMlgycmNPRDJmVEt6al9Id1JnYWwtRFNfVW04cFNlU1ZTT051R1NwWU1TU3YycndzU3RBQktkSWRWMExyQ1hSVW4?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-14T09:06:26+00:00",
-    "detected_at": "2026-12-14T10:10:30.027784+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 64.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 64.07,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
