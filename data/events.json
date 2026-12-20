@@ -1,5 +1,98 @@
 [
   {
+    "id": "2fa0c635fab588720d2c",
+    "title": "Microsoft Pulls Its Post-Quantum Deadline Forward to the End of 2027 and Joins the Post-Quantum Cryptography Alliance - Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SN3JuMk9GbXlvZjdOMzJEQTBxQUdhM3R4M3I5NWZwbEFYZXZpdzh5UUtpV0xGa05QRUZr?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-20T20:25:17+00:00",
+    "detected_at": "2026-12-20T20:30:48.581880+00:00",
+    "assets": [
+      "MSFT"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "MSFT",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "MSFT": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.53,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "MSFT",
+        "XLK",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "MSFT": {
+        "baseline": {
+          "price": 452.15,
+          "observed_at": "2026-12-20T20:30:50.764842+00:00",
+          "quote_at": "2026-12-18T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 677.9,
+          "observed_at": "2026-12-20T20:30:50.890313+00:00",
+          "quote_at": "2026-12-18T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "a2d9557e49ec827b4072",
     "title": "Ethereum narrowly leads tokenized ETF market cap at $347.1M, Token Terminal data shows - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UUhPX0N6b2VkaEhXeXRVYnJRLW5uMHdseWd2QXJsVkRWYUUxU0FkMUNLOHZpUFJHTHBjeXlPSVBNUEJwUHhSX1I3VlFWeERoU1FSdThFcG5Ma241U0RQb2ZleTlSeHpfM3FNUGoxYjV1NUhrR2c?oc=5",
@@ -93,7 +186,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.22,
+          "observed_at": "2026-12-20T20:30:51.303089+00:00",
+          "returns_pct": {
+            "ETH": -0.2238,
+            "BTC": -0.1893,
+            "SOL": -0.1655
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.2058,
+            "BTC": 5.2058,
+            "SOL": 5.204
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0345,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -368,6 +482,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.11,
+          "observed_at": "2026-12-20T20:30:51.303148+00:00",
+          "returns_pct": {
+            "BTC": -0.2416,
+            "ETH": -0.1788,
+            "SOL": -0.281
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0979,
+            "ETH": 15.0976,
+            "SOL": 15.0955
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -384,7 +518,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46758.41,
+            "observed_at": "2026-12-20T20:30:50.510094+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2416
+          }
+        }
       }
     },
     "alert_delivered_at": "2026-12-20T20:15:48.001211+00:00",
@@ -250361,57 +250507,5 @@
     "alert_delivered_at": "2026-12-14T14:45:37.201815+00:00",
     "alert_last_attempt_at": "2026-12-14T14:45:37.201829+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "183fcc10df6ffc55b183",
-    "title": "Why Dan Niles sees echoes of the 2018 market crash in 2026 - The Financial Express",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUZWTUw3X3V1Rzd3d1FrWFppY3hVbzA5dVlZR3hGcTlUa01hTzNSRWIwVkZOZnRUM1R3S1RCYzZKUFpDRWg2ZGx3cG5IYXl2SnUwN2tqa3VpYlhzclp1SWJEZEFkZTVwVmhXekhKR1U5UnJQRjRJZlVYVFN1cTNnSjdNR3puZFM2ZnhoQ1dIbFRnVHJ5Y21uU0hHTXJGMTdocEdscEczVE0xSy00clpHVU1QbjhSSV9LejhhZFgzMXJmWjJQMHpTdDJkLVpyekR2SjJzX1plaVdUd29KakFRYW9Pd9IB6gFBVV95cUxQNk00czh6bklZOXl3TUljV0diT3ZxZXFnb2hHTmQ3Q1ZCMlNYLURLNV9NWFBRYWt5aFBjZmNYdlBQYTFleW92SFl2RC1lZ0Y1NmdMR05PMXFIU1kySWVQQXJMU2xjYVBSeWN6blZpY2VZRWhfbzJQaVdyZ2trNXN4bXBVSVlBdGpoalZUSTdaRWNEdFFSYWlldktENkRVVlVkLXhmYi03Yi1sNGh1Um5XRW13OXRGZ2hzaF82T1gydnQwUzhuSks4QnlFUnZzcXFFSFpiNUwwRFZTeHVRYTlhVE5PQ1lmV1ZIZGc?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-14T12:50:38+00:00",
-    "detected_at": "2026-12-14T14:40:32.200386+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 109.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 109.9,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
