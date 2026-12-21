@@ -1,5 +1,118 @@
 [
   {
+    "id": "b27fb71f0807139c1eef",
+    "title": "Adam Back thinks Satoshi is alive and will move his 1.1M BTC, calls lost-keys theory speculation - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSlc5VkUtZmVEeUJzUXFiTG05QWlVMUxFRndOUnFBMGMzU2hBNGJ4dFQxdGI3MUdmMHhSZ21tSll3cDB3ajBEYXNLaUdqQndSNHVJZFJhMUFkUWowZDlPOFNfUUx6eHAwa1BnQmhhc0pIUUVZaERhXzRYeFJ3Zw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-21T05:30:43+00:00",
+    "detected_at": "2026-12-21T05:40:43.623503+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 10.0,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 10.01,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45603.77,
+          "observed_at": "2026-12-21T05:40:44.504095+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1508.62,
+          "observed_at": "2026-12-21T05:40:44.635233+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.07,
+          "observed_at": "2026-12-21T05:40:45.089472+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45603.77,
+          "observed_at": "2026-12-21T05:40:44.504095+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "4872335685ae99d66f92",
     "title": "Coinbase CEO Declares Crypto Speculation ‘Over’—Names 5 Things That Work - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pUEM3VzJLRDcteC1lOUNrQUZsNnFfd1lsWDVCZDJkWVVwR2JFM0pQRzRvcVdpRkVxMlpxbGZjNW91VTY3emRtTEVIenNibUpOR0RzaUd1UQ?oc=5",
@@ -74,7 +187,24 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-21T05:40:45.267544+00:00",
+          "returns_pct": {
+            "BTC": 0.1753
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1475
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -34328,6 +34458,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.3712
+          },
+          "1440": {
+            "price": 45603.77,
+            "observed_at": "2026-12-21T05:40:44.504095+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -1.5716
           }
         }
       }
@@ -248592,57 +248733,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 5.1,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "938eb2279e39a7a47608",
-    "title": "Stock market correction raises questions - WTMJ",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWE1WHRTNDNPbjdMc1JGWE1vZ0VyT2ZMdWdEYmRRZndDZHdXSzVSQkY2Q1M0WFNCX2VacWROR1ppM08zaUFFQ0JVYlBfVW5VbUc3Zi1wRmdqSHBxMEI3LXIxNDVMRGU4eHNVdGlhNnVkQmU4RjM0NDFtMHY5UmU1NEcwWDZLSzZ2VFdHbXlJVHU?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-14T21:59:28+00:00",
-    "detected_at": "2026-12-14T22:05:42.728814+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 6.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 6.25,
       "fresh": true,
       "review_candidate": false,
       "exclusions": [
