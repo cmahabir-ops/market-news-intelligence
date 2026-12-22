@@ -92,7 +92,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-22T18:30:49.324956+00:00",
+          "returns_pct": {
+            "BTC": 0.2037,
+            "ETH": 0.3049,
+            "SOL": 0.2278
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1525,
+            "ETH": 5.1519,
+            "SOL": 5.1504
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -1981,7 +2002,21 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 93.415,
+            "observed_at": "2026-12-22T18:30:49.004075+00:00",
+            "quote_at": "2026-12-22T18:30:32+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.3276,
+            "benchmark_return_pct": 0.1115,
+            "excess_return_pct": 0.2161
+          }
+        },
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
           "price": 726.27,
@@ -2145,7 +2180,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.7401,
+            "observed_at": "2026-12-22T18:30:49.292178+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5981,
+            "benchmark_return_pct": 0.4403,
+            "excess_return_pct": 0.1578
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 44949.98,
@@ -2671,6 +2720,19 @@
             "change_pct": 0.0559,
             "benchmark_return_pct": 0.0904,
             "excess_return_pct": -0.0345
+          },
+          "60": {
+            "price": 134.966,
+            "observed_at": "2026-12-22T18:30:49.140784+00:00",
+            "quote_at": "2026-12-22T18:30:47+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.5483,
+            "benchmark_return_pct": 0.4067,
+            "excess_return_pct": 0.1416
           }
         },
         "benchmark_asset": "QQQ",
@@ -19566,6 +19628,19 @@
             "change_pct": -1.6536,
             "benchmark_return_pct": 0.1636,
             "excess_return_pct": -1.8172
+          },
+          "240": {
+            "price": 93.415,
+            "observed_at": "2026-12-22T18:30:49.004075+00:00",
+            "quote_at": "2026-12-22T18:30:32+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -3.457,
+            "benchmark_return_pct": -0.0481,
+            "excess_return_pct": -3.4089
           }
         },
         "benchmark_asset": "SPY",
@@ -23229,6 +23304,19 @@
             "change_pct": -1.6536,
             "benchmark_return_pct": 0.1636,
             "excess_return_pct": -1.8172
+          },
+          "240": {
+            "price": 93.415,
+            "observed_at": "2026-12-22T18:30:49.004075+00:00",
+            "quote_at": "2026-12-22T18:30:32+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -3.457,
+            "benchmark_return_pct": -0.0481,
+            "excess_return_pct": -3.4089
           }
         },
         "benchmark_asset": "SPY",
@@ -32428,6 +32516,19 @@
             "change_pct": 1.3403,
             "benchmark_return_pct": 0.1617,
             "excess_return_pct": 1.1786
+          },
+          "240": {
+            "price": 134.966,
+            "observed_at": "2026-12-22T18:30:49.140784+00:00",
+            "quote_at": "2026-12-22T18:30:47+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.4959,
+            "benchmark_return_pct": -0.1797,
+            "excess_return_pct": 0.6756
           }
         },
         "benchmark_asset": "QQQ",
@@ -32563,6 +32664,19 @@
             "change_pct": 1.3403,
             "benchmark_return_pct": 0.1617,
             "excess_return_pct": 1.1786
+          },
+          "240": {
+            "price": 134.966,
+            "observed_at": "2026-12-22T18:30:49.140784+00:00",
+            "quote_at": "2026-12-22T18:30:47+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.4959,
+            "benchmark_return_pct": -0.1797,
+            "excess_return_pct": 0.6756
           }
         },
         "benchmark_asset": "QQQ",
@@ -33036,6 +33150,19 @@
             "change_pct": 1.3403,
             "benchmark_return_pct": 0.1617,
             "excess_return_pct": 1.1786
+          },
+          "240": {
+            "price": 134.966,
+            "observed_at": "2026-12-22T18:30:49.140784+00:00",
+            "quote_at": "2026-12-22T18:30:47+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.4959,
+            "benchmark_return_pct": -0.1797,
+            "excess_return_pct": 0.6756
           }
         },
         "benchmark_asset": "QQQ",
