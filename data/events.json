@@ -1,5 +1,57 @@
 [
   {
+    "id": "39ef53a42eb93980e3d1",
+    "title": "Goldman Sachs: January next year may be the last rate hike, after which the window for rate cuts will open. - Longbridge",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcGNqWm8wSkhPejl2VjVXcDk4ZFJyYzNsZ2lMa3NBd1RCOTlibW91WUw4Y2dVc1k3TGVZRFBjSHRqX2UzQ0p5aXNfLTRiNjBTeXc?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-21T14:20:21+00:00",
+    "detected_at": "2026-12-22T12:55:36.611508+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Potentially bearish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 1355.3,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 1355.26,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "327cb0fc44882428a8e2",
     "title": "Prediction: What Is a Realistic Dogecoin Price in 2030? - 24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3loRTFSRGhxYzVLbXAydXcydFMzUzl6VnVQb3FTc3pQVGlHcEdoVGtRRFlSY21GVkxCOUY4ODE0TkgwcUlQclVycWdrNmNIeUhBY0JrMExjUXA2REtNTDRoUkdTY3ZVcF9FSkppdGxNb1ljTUxMTnA0dzJRRndCU2MzMTVCNEZ1MXoxcEM2cktQOHBNc3IwdlRjVUNnSDRsRXk4Ty1rNHpxU1BYREVzSzJB?oc=5",
@@ -92,7 +144,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.85,
+          "observed_at": "2026-12-22T12:55:40.134675+00:00",
+          "returns_pct": {
+            "DOGE": -0.1056,
+            "BTC": -0.234,
+            "ETH": -0.2325
+          },
+          "asset_elapsed_min": {
+            "DOGE": 4.8319,
+            "BTC": 4.8287,
+            "ETH": 4.8331
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1284,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -288,6 +361,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-22T12:55:40.134744+00:00",
+          "returns_pct": {
+            "ETH": -0.1222,
+            "BTC": -0.2541,
+            "SOL": -0.2095
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.0309,
+            "BTC": 15.028,
+            "SOL": 15.0339
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1319,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -304,7 +397,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1462.97,
+            "observed_at": "2026-12-22T12:55:39.357574+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1222,
+            "benchmark_return_pct": -0.2541,
+            "excess_return_pct": 0.1319
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 45276.6,
@@ -433,6 +540,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-22T12:55:40.134781+00:00",
+          "returns_pct": {
+            "ETH": -0.1222,
+            "BTC": -0.2541,
+            "SOL": -0.2095
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.0309,
+            "BTC": 15.028,
+            "SOL": 15.0339
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1319,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -449,7 +576,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1462.97,
+            "observed_at": "2026-12-22T12:55:39.357574+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1222,
+            "benchmark_return_pct": -0.2541,
+            "excess_return_pct": 0.1319
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 45276.6,
@@ -631,6 +772,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-22T12:55:40.134808+00:00",
+          "returns_pct": {
+            "BTC": -0.2541,
+            "ETH": -0.1222,
+            "SOL": -0.2095
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.028,
+            "ETH": 15.0309,
+            "SOL": 15.0339
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -647,7 +808,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45161.53,
+            "observed_at": "2026-12-22T12:55:39.015266+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2541
+          }
+        }
       }
     }
   },
@@ -7438,6 +7611,19 @@
             "change_pct": -0.4823,
             "benchmark_return_pct": -0.3098,
             "excess_return_pct": -0.1725
+          },
+          "240": {
+            "price": 1462.97,
+            "observed_at": "2026-12-22T12:55:39.357574+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.6263,
+            "benchmark_return_pct": -0.7285,
+            "excess_return_pct": 0.1022
           }
         },
         "benchmark_asset": "BTC",
@@ -247412,58 +247598,5 @@
         }
       }
     }
-  },
-  {
-    "id": "54efd650b716f3ea8e20",
-    "title": "Gold Hits 26.64% of Giottus Crypto Futures Turnover - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNME9JMW9LVkQ0OFdNRWVqUmVCbHdTMEtNRnlkbW5ndGM0MmhISDdMZ3V3MksxT3UwSlpuRDQxblcwLXBndVB4alVBdEd2ZS14Y2pOc1FWOEV6b0ZzZHJQOC1ncklnT0U0d2RUNDVlQXBkTkRCODNOVEs1Z1E4alZCSGdqbjFFXzhkc2FyaGJRd1FKcTlUSmt3Tg?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-16T14:35:22+00:00",
-    "detected_at": "2026-12-16T15:15:37.744249+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 40.3,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": "0f3f23bf8ff48ddc95bd",
-    "duplicate_status": "possible_duplicate",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 40.26,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "possible_duplicate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
