@@ -1,5 +1,110 @@
 [
   {
+    "id": "9f5a27adeccf8c8a79ff",
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUpMekFjX3pkbUVMS29oYXFqczhNTVkzZ2FIZ1pNdDh0VFcyRElRSEtvSlAtZjAtZDJzbGJycFY1MUNNemlKdFpXMmZFWlo2U2lSY3ZEQWpFZGVtT3JQWG5CdHo5YVVUbHFDa01VaUY4dy04TjdvUUlnckNPVHpZanZ6U1ZtcUNkZmotSHhUS1BCeHJiWTczT2lvM0F2Z1RpRDVmTVhPVDRILUJXSUNOcWt0SmdsS3NyZzNJeGJJNU9haUR0TzhVNDQtcHVKdUU5VkFKYTlMZUoxYTQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-22T09:32:09+00:00",
+    "detected_at": "2026-12-22T09:50:45.369137+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 18.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 18.61,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45334.32,
+          "observed_at": "2026-12-22T09:50:46.220344+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 96.83,
+          "observed_at": "2026-12-22T09:50:46.254927+00:00",
+          "quote_at": "2026-12-21T21:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 731.48,
+          "observed_at": "2026-12-22T09:50:46.773440+00:00",
+          "quote_at": "2026-12-21T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "b75db5897e1a23645ded",
     "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
@@ -85,6 +190,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 5.0074
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.15,
+          "observed_at": "2026-12-22T09:50:46.940966+00:00",
+          "returns_pct": {
+            "BTC": -0.1218
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1384
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -248531,56 +248652,5 @@
         }
       }
     }
-  },
-  {
-    "id": "79182a94912107bece0b",
-    "title": "Jim Cramer has three rules for surviving Wall Street's brutal selloff - Invezz",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTRTWXRma1ptRktOUDZReW9XQ3NDeFZwQUliQmE2ZVVldWNMUUxhV3BKNUNCcnE4SWdQczlqemk3a0dRMTZqdGcwZnNieUdLTFVKWHFJSVRRUzluSDc5enBhXzNRY1RYWHAyUExxUzRWTlotU0Jzem5RdGs3YUxfbzgxX19mMkFJUjlybnBqWDN0dTBQekp5ZDY1OEFIMXppVE11UmJDRUhTWE9UMk1j?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T11:29:36+00:00",
-    "detected_at": "2026-12-16T11:30:28.962206+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 0.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 0.88,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
