@@ -1,5 +1,118 @@
 [
   {
+    "id": "86f95a0700c7b7f9fc4e",
+    "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 - CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSnNEd21mU1NFc0MtZGhYYktqN1dvWjNVTzhOYzZJSXNFQkJMZ0QyMmJaT1p1X2ljQlQ1Q3pBdjA0Q2tHcnRKdW9zNHdLYkMtNXA1LW1HQm9jVVFwY0dqUFZzOE53UWNSbnBIUk4zamVUMTFDSGV1a3BrTzFpdkk?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-22T15:36:23+00:00",
+    "detected_at": "2026-12-22T16:40:39.018489+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 64.3,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 64.27,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45389.2,
+          "observed_at": "2026-12-22T16:40:39.874377+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1471.31,
+          "observed_at": "2026-12-22T16:40:40.033862+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.42,
+          "observed_at": "2026-12-22T16:40:40.243890+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45389.2,
+          "observed_at": "2026-12-22T16:40:39.874377+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "e163b58a57f41fe28179",
     "title": "Coinbase, BNY, Kraken Join Ethereum Post-Quantum Alliance - CoinMarketCap",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjllWlRmQVFSMWJwMDRVNG9LNUM0VWctMDhBTFQtRTRfMklMOG9tRUhUQUNCNzZmUTFQeEJ4SGxNQkNWWWpIaV9Mc1FTSDJQaExLWEZrTmVZemdiSTU4VkhmSDdDdS1aMDRoMVNYUF9aN1p4ckRZc3pXdEVCc3dyRlpvYVhHM1NwM3kwSUdmbmNVT1NtWHI0NGtNRzItX1NtYU9JNFdCZ3J2dmdRNm00VUZpNGQ?oc=5",
@@ -538,7 +651,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45389.2,
+            "observed_at": "2026-12-22T16:40:39.874377+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2115
+          }
+        }
       }
     }
   },
@@ -691,7 +816,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.7401,
+            "observed_at": "2026-12-22T16:40:40.336405+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.027,
+            "benchmark_return_pct": 0.2115,
+            "excess_return_pct": -0.1845
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 45293.4,
@@ -2140,6 +2279,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.3721
+          },
+          "60": {
+            "price": 45389.2,
+            "observed_at": "2026-12-22T16:40:39.874377+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0029
           }
         }
       }
@@ -8133,6 +8283,19 @@
             "change_pct": 0.114,
             "benchmark_return_pct": -0.2862,
             "excess_return_pct": 0.4002
+          },
+          "240": {
+            "price": 1471.31,
+            "observed_at": "2026-12-22T16:40:40.033862+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4472,
+            "benchmark_return_pct": 0.2487,
+            "excess_return_pct": 0.1985
           }
         },
         "benchmark_asset": "BTC",
@@ -8345,6 +8508,19 @@
             "change_pct": 0.114,
             "benchmark_return_pct": -0.2862,
             "excess_return_pct": 0.4002
+          },
+          "240": {
+            "price": 1471.31,
+            "observed_at": "2026-12-22T16:40:40.033862+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4472,
+            "benchmark_return_pct": 0.2487,
+            "excess_return_pct": 0.1985
           }
         },
         "benchmark_asset": "BTC",
@@ -8606,6 +8782,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2862
+          },
+          "240": {
+            "price": 45389.2,
+            "observed_at": "2026-12-22T16:40:39.874377+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2487
           }
         }
       }
@@ -245917,58 +246104,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 292.82,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "b3eb835daedb88538d5d",
-    "title": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T17:23:41+00:00",
-    "detected_at": "2026-12-16T18:05:36.314821+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 41.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 41.92,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
