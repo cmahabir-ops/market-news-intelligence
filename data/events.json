@@ -1,5 +1,120 @@
 [
   {
+    "id": "3f796e2577d85b978951",
+    "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmFqZGJsNVQwMlhfU0NPYkJoM1Q1WHNYTXNRSXB1RFFla1REd09TUTJVY2pOQ3ZETU9qSW9Ubk93Z01IdzZFN1MxWmV5TTV1LWItX05sYXNVMHA1Q2xmemQtVzl0bEJSQVUzMjRtcVFqbUJBT0pudkNYWTZveFRXX3VIV0xYc1dMNWowVVVTRnJYdHVSYnd0ak5hUFNhbk8ybjhzcnpTZEFOcjlBQjZzQVBUS0ZfbHR1ODRYaHhLV1lXdw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-22T20:09:00+00:00",
+    "detected_at": "2026-12-22T20:15:39.638108+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 6.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 6.66,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45423.97,
+          "observed_at": "2026-12-22T20:15:40.832534+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1479.1,
+          "observed_at": "2026-12-22T20:15:40.992034+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 58.01,
+          "observed_at": "2026-12-22T20:15:41.199920+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45423.97,
+          "observed_at": "2026-12-22T20:15:40.832534+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    },
+    "alert_delivered_at": "2026-12-22T20:15:42.343150+00:00",
+    "alert_last_attempt_at": "2026-12-22T20:15:42.343165+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "77593dece7079e0f8dc5",
     "title": "Vitalik Buterin Says Ethereum Could Enable Asset Management Without Exposing Links Between Accounts - bloomingbit",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0YUxuczlsQUJMVTk4bnZta0tkZXI4YTdSR2JHcnh1N2RvLWlXTkFZa0JaNzlvZkZJOWxtMm5TbUZtSTFLX2JjVWFObGk1MHBWaVhXZw?oc=5",
@@ -92,7 +207,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.63,
+          "observed_at": "2026-12-22T20:15:41.331144+00:00",
+          "returns_pct": {
+            "ETH": -0.1054,
+            "BTC": -0.0943,
+            "SOL": -0.0517
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.6196,
+            "BTC": 4.6193,
+            "SOL": 4.6205
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0111,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -247101,57 +247237,5 @@
         }
       }
     }
-  },
-  {
-    "id": "7c2177004f4411599160",
-    "title": "U.S. bank stocks plunge into bear market after record 12-day losing streak on yield and cyber risks - MLQ.ai",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcE9mcGhJYnZvWEtvXzQ4aHFlX3JUckM5eDYwN2hXeHRSLUZVVUVDY3N0M3ZpSV8zZHlCdV84bk05eDN3MzNSeXZfRllVc0dXVUFMSUI5djhESDhtVmFsX2R0LUVxNUZRLXBYX2hORzR1ME91LVM3VVdzNkJyQXJvdVV6WFNYZjNwSGNYem10RFRodkREOVF0QlNNbVY3MEZMN3p2dkVmWUxocms4WUNJZE1icUJVZ3pwVEE?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T18:05:33+00:00",
-    "detected_at": "2026-12-16T20:50:36.583306+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 165.1,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 165.06,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
