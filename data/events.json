@@ -1,5 +1,57 @@
 [
   {
+    "id": "43f5c225e6fcf3b2647a",
+    "title": "US consumer confidence falls in December amid stock market selloff - WNWN-FM",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2pocFU4VHc1M2R4S0xObG5tTjhVQm03QTIyUFR2TGRvLV9XazRlMk1KbHVwZnRHRU94V1Z3YWxRaTRoNVk3ekhNT0VrOUg3RHFPeUhuQVRCaElKYVZlQ0tBWWRicG1mNW9hblhwbDdNNnY3enVXRl9wVTNpQ2k0WjVKSDZNUnFXZzZaZFF3LVgtRmF2aUIzejJWLUJ3VDdBQXdN?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-22T15:27:08+00:00",
+    "detected_at": "2026-12-22T15:30:42.480227+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 3.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": "a43d0b5d78f0cb45397f",
+    "duplicate_status": "possible_duplicate",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 3.57,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "possible_duplicate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "37f239139b281a7f005f",
     "title": "What Could 1 Ethereum or 25 Solana Be Worth in 2030? - 24/7 Wall St.",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNNeWUyaksyZnpMVVBONzAzOUlWVlJVRS1vRXBPNGxhZTQtWnMtc0Rtb2xpMzVqSE1kWTNXZ1hGVno1WGs4UnBXUjdVOTBuRnFrckpnelpIZmw3SkplYUtudFNkdmFFbDZxWXpkWk5CeU9EMy00Y2dCX3VMLTRVUVFHT2pFZDF4SzlvbExVVWtJVFpxTHFMTEVuclVtZG5uVTZhLUo1Mk1tNURuM1A0?oc=5",
@@ -425,6 +477,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.04,
+          "observed_at": "2026-12-22T15:30:46.090105+00:00",
+          "returns_pct": {
+            "BTC": -0.2853,
+            "ETH": -0.2285,
+            "SOL": -0.4346
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.015,
+            "ETH": 15.0173,
+            "SOL": 15.0204
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -441,7 +513,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45332.31,
+            "observed_at": "2026-12-22T15:30:44.629822+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2853
+          }
+        }
       }
     }
   },
@@ -11564,6 +11648,19 @@
             "change_pct": -1.2505,
             "benchmark_return_pct": 0.0,
             "excess_return_pct": -1.2505
+          },
+          "60": {
+            "price": 95.16,
+            "observed_at": "2026-12-22T15:30:44.688184+00:00",
+            "quote_at": "2026-12-22T15:30:39+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -1.6536,
+            "benchmark_return_pct": 0.1636,
+            "excess_return_pct": -1.8172
           }
         },
         "benchmark_asset": "SPY",
@@ -15214,6 +15311,19 @@
             "change_pct": -1.2505,
             "benchmark_return_pct": 0.0,
             "excess_return_pct": -1.2505
+          },
+          "60": {
+            "price": 95.16,
+            "observed_at": "2026-12-22T15:30:44.688184+00:00",
+            "quote_at": "2026-12-22T15:30:39+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -1.6536,
+            "benchmark_return_pct": 0.1636,
+            "excess_return_pct": -1.8172
           }
         },
         "benchmark_asset": "SPY",
@@ -24400,6 +24510,19 @@
             "change_pct": 0.7893,
             "benchmark_return_pct": 0.0,
             "excess_return_pct": 0.7893
+          },
+          "60": {
+            "price": 136.1,
+            "observed_at": "2026-12-22T15:30:45.069007+00:00",
+            "quote_at": "2026-12-22T15:30:44+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.3403,
+            "benchmark_return_pct": 0.1617,
+            "excess_return_pct": 1.1786
           }
         },
         "benchmark_asset": "QQQ",
@@ -24522,6 +24645,19 @@
             "change_pct": 0.7893,
             "benchmark_return_pct": 0.0,
             "excess_return_pct": 0.7893
+          },
+          "60": {
+            "price": 136.1,
+            "observed_at": "2026-12-22T15:30:45.069007+00:00",
+            "quote_at": "2026-12-22T15:30:44+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.3403,
+            "benchmark_return_pct": 0.1617,
+            "excess_return_pct": 1.1786
           }
         },
         "benchmark_asset": "QQQ",
@@ -24982,6 +25118,19 @@
             "change_pct": 0.7893,
             "benchmark_return_pct": 0.0,
             "excess_return_pct": 0.7893
+          },
+          "60": {
+            "price": 136.1,
+            "observed_at": "2026-12-22T15:30:45.069007+00:00",
+            "quote_at": "2026-12-22T15:30:44+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 1.3403,
+            "benchmark_return_pct": 0.1617,
+            "excess_return_pct": 1.1786
           }
         },
         "benchmark_asset": "QQQ",
@@ -245941,198 +246090,5 @@
     "alert_delivered_at": "2026-12-16T17:05:37.968648+00:00",
     "alert_last_attempt_at": "2026-12-16T17:05:37.968663+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "497b21ad019eba6b2bc9",
-    "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T17:00:02+00:00",
-    "detected_at": "2026-12-16T17:05:32.736757+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 5.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "central_bank_rate_decision",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 5.51,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "SPY": {
-          "price": 693.21,
-          "observed_at": "2026-12-16T17:05:36.907223+00:00",
-          "quote_at": "2026-12-16T17:05:35+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "QQQ": {
-          "price": 634.14,
-          "observed_at": "2026-12-16T17:05:36.737561+00:00",
-          "quote_at": "2026-12-16T17:05:34+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "SMH": {
-          "price": 425.209,
-          "observed_at": "2026-12-16T17:05:36.792269+00:00",
-          "quote_at": "2026-12-16T17:05:35+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "XLK": {
-          "price": 154.9,
-          "observed_at": "2026-12-16T17:05:36.968993+00:00",
-          "quote_at": "2026-12-16T17:05:33+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "BTC": {
-          "price": 42904.775,
-          "observed_at": "2026-12-16T17:05:36.259989+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.13,
-          "observed_at": "2026-12-16T17:10:43.850413+00:00",
-          "returns_pct": {
-            "SPY": -0.0577,
-            "QQQ": -0.093,
-            "SMH": -0.0209,
-            "XLK": -0.0581,
-            "BTC": 0.0855
-          },
-          "asset_elapsed_min": {
-            "SPY": 5.1076,
-            "QQQ": 5.1047,
-            "SMH": 5.1058,
-            "XLK": 5.1081,
-            "BTC": 5.1008
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 4,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 15.04,
-          "observed_at": "2026-12-16T17:20:38.585324+00:00",
-          "returns_pct": {
-            "SPY": -0.0995,
-            "QQQ": -0.1427,
-            "SMH": -0.2502,
-            "XLK": -0.2615,
-            "BTC": 0.1325
-          },
-          "asset_elapsed_min": {
-            "SPY": 15.0252,
-            "QQQ": 15.0236,
-            "SMH": 15.0248,
-            "XLK": 15.025,
-            "BTC": 15.0218
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 4,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.1,
-          "observed_at": "2026-12-16T18:05:42.458139+00:00",
-          "returns_pct": {
-            "SPY": -0.026,
-            "QQQ": -0.071,
-            "SMH": -0.2079,
-            "XLK": -0.1259,
-            "BTC": -0.5186
-          },
-          "asset_elapsed_min": {
-            "SPY": 60.0892,
-            "QQQ": 60.09,
-            "SMH": 60.0894,
-            "XLK": 60.0886,
-            "BTC": 60.0878
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 5,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": true
-    },
-    "price_reactions": {}
   }
 ]
