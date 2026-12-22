@@ -1,5 +1,117 @@
 [
   {
+    "id": "f64de82c4b36dc30786e",
+    "title": "Are Bitcoin’s Biggest Gains Already Behind It? - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlpwbmRBdklvMGJudk5fS2ZsQzlEU2ZOcGt5YWpkNXRJTVBOVUw1TlowN2RLT3hXMmh3T0JFQ2FGOFJrMTN2VmdOaGx0Y3J2ZDYwZzlCU1dWSlBkRm1oT2I0T1UxSEJGUEc2akpxTC1UMVdtcGtoRzRic2lEMTRNdmtrcDMzUERGdzNmcXJQRG5DbXRRTFhrTTVLOE9JOXh6dFpHQXFB?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-22T14:03:00+00:00",
+    "detected_at": "2026-12-22T14:10:34.996206+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 7.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 7.58,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 45286.96,
+          "observed_at": "2026-12-22T14:10:36.447832+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1471.8,
+          "observed_at": "2026-12-22T14:10:36.820188+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.36,
+          "observed_at": "2026-12-22T14:10:37.283290+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 45286.96,
+          "observed_at": "2026-12-22T14:10:36.447832+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "81322356d914f11c5230",
     "title": "The stock market rally is a false dawn - UnHerd",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzRma1pXLUlUUE5LWVJvMDJNQ0NrYjhkaWVBa0dtZTdFaFJROVdJWkhnU3RiaXBaR0pYMVprNWRFcm54bDJsLVo5SDhqMlNXd3BTdlVrWnM5WEJBeG83TEk1ajZFbWZpZTVpbTYwMHZfdGh3b1ByR3lrQ1R5WHVsZTV2dzY?oc=5",
@@ -1690,6 +1802,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.6,
+          "observed_at": "2026-12-22T14:10:37.602390+00:00",
+          "returns_pct": {
+            "BTC": 0.2806,
+            "ETH": 0.6393,
+            "SOL": 0.4905
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.5786,
+            "ETH": 59.5802,
+            "SOL": 59.5841
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1906,6 +2038,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 1,
           "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.6,
+          "observed_at": "2026-12-22T14:10:37.602429+00:00",
+          "returns_pct": {
+            "BTC": 0.2806,
+            "ETH": 0.6393,
+            "SOL": 0.4905
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.5786,
+            "ETH": 59.5802,
+            "SOL": 59.5841
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -247246,57 +247398,5 @@
     "alert_delivered_at": "2026-12-16T16:10:44.105335+00:00",
     "alert_last_attempt_at": "2026-12-16T16:10:44.105349+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "18ab6e11b701255b8077",
-    "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2% - CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOam9iZGZJNkhPTlhidWNJUlJKQUFGbXpUb05RajJBdFZ5cXhJMXExeXFVSnZyY0JBU1FQRThSdlVTRVNpWHlKOTZrTkNwMHJiWEUxU2d2TzNFUlowMmNreXRWZW5wX19rZ0pVU3VnbVRqcjBPU1JBNC1uTFlZYklRM1ZJeDNSMExldlU4TmdSeEMtMUpYRERBeUY5RmliUmJXOVByUUEzVGIwMXN5M3dQRUJEMVNVcHRpRlJ6aWV6blBBY2prMjNr?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-16T16:00:00+00:00",
-    "detected_at": "2026-12-16T16:10:38.208344+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 10.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 10.64,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
