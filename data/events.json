@@ -1,5 +1,57 @@
 [
   {
+    "id": "4e379ac46cc1addaea70",
+    "title": "U.S. Stocks Selloff and Rate-Hike Cloud Weigh on Sentiment: U.S. December Consumer Confidence Plunges 10.2 Points, Below the Most Pessimistic Forecast - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVEtmVzJIQ0ptZTFUcmktOTF3WkdHSERWUWtEYWVrMktGMlk2eFhnRFREbExscmJWM2xxUkotVHE1dTdKVl9EQ3ppTS0zQ1RkQ19WaXVkVnhjU3czcWxrMTFUcjdPa29ibFhoNTRZTzBvMTdJYXc?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-22T16:55:00+00:00",
+    "detected_at": "2026-12-22T17:20:34.585644+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 25.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 25.58,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "67445a10e1e20828cade",
     "title": "SEC clears a roadblock for blockchain stocks - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUpwRlZ3czJVb3hnTGhGUDNSa3QtWVQtSkRVa01fdUNwN09jR1VGZFJEVHNWSHVSWV83QjlzXy1vX0xyLXBrbXR3QXlhODBKeFdDSTFVUkg2ejdCWkJ1SzQ3UXlRTlhsQlhmYVZzZ180UzRqUDE0VmlTNE0zSGxWU2xBRGpuWFVTemFERThsT04wUEZyNEE?oc=5",
@@ -144,7 +196,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.89,
+          "observed_at": "2026-12-22T17:20:36.716764+00:00",
+          "returns_pct": {
+            "BTC": -0.1447,
+            "ETH": -0.1528,
+            "SOL": -0.1921
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.8847,
+            "ETH": 4.8808,
+            "SOL": 4.8762
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -659,6 +732,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-22T17:20:36.716860+00:00",
+          "returns_pct": {
+            "ETH": -0.1419,
+            "BTC": -0.3096,
+            "SOL": -0.1223
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.0413,
+            "BTC": 15.0425,
+            "SOL": 15.0416
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1677,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -675,7 +768,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1463.88,
+            "observed_at": "2026-12-22T17:20:36.393232+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1419,
+            "benchmark_return_pct": -0.3096,
+            "excess_return_pct": 0.1677
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 45215.69,
@@ -840,7 +947,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 45075.71,
+            "observed_at": "2026-12-22T17:20:36.239801+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.5208
+          }
+        }
       }
     }
   },
@@ -2160,6 +2279,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.91,
+          "observed_at": "2026-12-22T17:20:36.716927+00:00",
+          "returns_pct": {
+            "BTC": -0.4806,
+            "ETH": -0.2698,
+            "SOL": -0.1223
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9054,
+            "ETH": 59.9035,
+            "SOL": 59.8987
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2324,6 +2463,26 @@
           "primary_excess_return_pct": -0.1879,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.91,
+          "observed_at": "2026-12-22T17:20:36.716949+00:00",
+          "returns_pct": {
+            "XRP": -0.4595,
+            "BTC": -0.4806,
+            "ETH": -0.2698
+          },
+          "asset_elapsed_min": {
+            "XRP": 59.8946,
+            "BTC": 59.9054,
+            "ETH": 59.9035
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0211,
+          "positive_assets": 0,
+          "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -246774,58 +246933,6 @@
       "tier": "C",
       "kind": "commentary_or_speculation",
       "delay_min": 439.84,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "bf7c2b6ab95f7ae4eea8",
-    "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels - Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0hnMXZNTmdoR3ZLaHpiM3ZtSVhQdl9odDRsYUF4RkFZMDZuTXhVWlNSZlh2SERoTWRBa3hPSkdCWXl2Snc3eTF6b1pST0thSXhCVkpmWU1ybnVKekdWTzZYcTloR2N6UTdIblVQSEtYU3d0b1pvT3pmQlNBTzBRdWZ0NUpHczMxNzhqNTNzNWNpT3FHZGVwMm13NVRITWdfWWtuOFc3ZHVacnRmUWltekxLYjBOdw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T09:30:56+00:00",
-    "detected_at": "2026-12-16T18:05:36.325513+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 514.7,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 514.67,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
