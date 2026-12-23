@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.07,
+          "observed_at": "2026-12-23T17:55:43.187931+00:00",
+          "returns_pct": {
+            "BTC": -0.3246,
+            "ETH": -0.1936,
+            "SOL": -0.1186
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0441,
+            "ETH": 5.0464,
+            "SOL": 5.0496
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -2137,6 +2158,30 @@
             "SMH": 15.0299,
             "XLK": 15.03,
             "BTC": 15.029
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 5,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.02,
+          "observed_at": "2026-12-23T17:55:43.188143+00:00",
+          "returns_pct": {
+            "SPY": 0.2431,
+            "QQQ": 0.294,
+            "SMH": 0.5687,
+            "XLK": 0.3338,
+            "BTC": 0.1046
+          },
+          "asset_elapsed_min": {
+            "SPY": 59.9998,
+            "QQQ": 59.9994,
+            "SMH": 59.9986,
+            "XLK": 60.0023,
+            "BTC": 59.9923
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -8191,6 +8236,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.6864
+          },
+          "240": {
+            "price": 46839.66,
+            "observed_at": "2026-12-23T17:55:41.735882+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0646
           }
         }
       }
