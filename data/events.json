@@ -1,5 +1,117 @@
 [
   {
+    "id": "b17d07f2e200c66037db",
+    "title": "DIA Upbit Listing: 175% Rally and Oracle Utility - Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2gxb05sTHA1TXpWQUJ5NWw2Q0FUMGJOUEZLckxlWnBPOG15OEZSSUxqMS1TUUI5YWR6SVE2Y0ZGcFFKT1lYRTZ2MEsxQzBSaVhkWlV2N1hkSmVSLUhkRmxSUjEtRnFqajNpaUZaS1BwT2czSk5LOTBUclJmMGt2d1VzQzBPTE42UnpSa2FiOHM4WUg0RGdxRmpOc1FIX2VOckhPLWJNZDBWdw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-23T09:43:28+00:00",
+    "detected_at": "2026-12-23T09:45:49.521159+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 2.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 2.36,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47119.6,
+          "observed_at": "2026-12-23T09:45:50.732489+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1518.05,
+          "observed_at": "2026-12-23T09:45:50.965279+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 58.91,
+          "observed_at": "2026-12-23T09:45:51.227713+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47119.6,
+          "observed_at": "2026-12-23T09:45:50.732489+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "a6b78bc0788c03364f50",
     "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin - BeInCrypto",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONU1LYlJiYVkySF85NFZUSVp1X0lRS21PRDdXRXB2MVdtQlFnNW1ESzM1RW41Wk5Zc2FLZExEMWJtajB5bVJHLVBoZG84ejZTQ3JfNDZVNURlU0ZpSXVQNUozRDl6bnVsaVVPSzVXVDJkbTJ4S1BPZ0VueUVENmx2SnJUaWp1VXg5SkhFVldmcGVCd3JQcmlQM0pmdjNfa1M2U2l0SllEcG9CUUtyS2d4TlJEelU5c0U?oc=5",
@@ -149,6 +261,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 4.8349
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.07,
+          "observed_at": "2026-12-23T09:45:51.481112+00:00",
+          "returns_pct": {
+            "BTC": -0.038
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0564
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -1402,6 +1530,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1042
+          },
+          "60": {
+            "price": 47119.6,
+            "observed_at": "2026-12-23T09:45:50.732489+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1211
           }
         }
       }
@@ -252193,58 +252332,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 278.43,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "38447d4843d4681439e2",
-    "title": "Morgan Stanley Sees Buying Opportunity in US Stocks as Fed Hawkishness Peaks - kaohoon international",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNSmFLWGlFcWdwekxIRmZGZTVGblg4Y1VydE5RWGJWNnlBVkFxLUh6bTJBS1hudWNrNzBkUU5JQzRvR3V0ZGMxZVBnZjlGazRCWm5KbkR0b3dQMmpHZUJqTg?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-17T02:52:40+00:00",
-    "detected_at": "2026-12-17T07:05:25.619469+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 252.8,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 252.76,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
