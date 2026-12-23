@@ -247,7 +247,12 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "missed_window",
+          "elapsed_min": 13.38
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -373,7 +378,12 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "missed_window",
+          "elapsed_min": 13.38
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -497,7 +507,12 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "missed_window",
+          "elapsed_min": 13.38
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -610,7 +625,12 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "missed_window",
+          "elapsed_min": 13.38
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -830,7 +850,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1499.89,
+            "observed_at": "2026-12-23T16:25:59.546674+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.06,
+            "benchmark_return_pct": 0.2076,
+            "excess_return_pct": -0.2676
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 46673.32,
