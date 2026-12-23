@@ -62,7 +62,7 @@
         "QQQ",
         "SPY"
       ],
-      "status": "awaiting_baseline",
+      "status": "baseline_missed",
       "baseline": {},
       "windows": {},
       "detection_delay_eligible": false
@@ -1838,6 +1838,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.76,
+          "observed_at": "2026-12-23T22:30:49.264435+00:00",
+          "returns_pct": {
+            "BTC": 0.5011,
+            "ETH": 0.6205,
+            "SOL": 0.766
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.7467,
+            "ETH": 59.7451,
+            "SOL": 59.7437
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
