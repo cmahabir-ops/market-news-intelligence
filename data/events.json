@@ -145,7 +145,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.25,
+          "observed_at": "2026-12-23T13:15:57.945485+00:00",
+          "returns_pct": {
+            "ETH": -0.1308,
+            "BTC": -0.0807,
+            "SOL": -0.0677
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.2433,
+            "BTC": 5.2437,
+            "SOL": 5.2421
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0501,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -396,6 +417,26 @@
           "positive_assets": 1,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.15,
+          "observed_at": "2026-12-23T13:15:57.945551+00:00",
+          "returns_pct": {
+            "ETH": -0.115,
+            "BTC": -0.0552,
+            "SOL": -0.1185
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.1341,
+            "BTC": 15.1343,
+            "SOL": 15.1335
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0598,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -412,7 +453,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1519.79,
+            "observed_at": "2026-12-23T13:15:57.389504+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.115,
+            "benchmark_return_pct": -0.0552,
+            "excess_return_pct": -0.0598
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 47237.52,
@@ -540,6 +595,26 @@
           "positive_assets": 1,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.15,
+          "observed_at": "2026-12-23T13:15:57.945586+00:00",
+          "returns_pct": {
+            "BTC": -0.0552,
+            "ETH": -0.115,
+            "SOL": -0.1185
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1343,
+            "ETH": 15.1341,
+            "SOL": 15.1335
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -556,7 +631,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47211.43,
+            "observed_at": "2026-12-23T13:15:57.280388+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0552
+          }
+        }
       }
     }
   },
