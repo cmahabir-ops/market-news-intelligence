@@ -1,5 +1,86 @@
 [
   {
+    "id": "3af95997822926808fe4",
+    "title": "November US PCE inflation data awaited as Dow Jones futures advance - www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2lXTDJ6TDZld1Q3TTFtbDBWdlZpWGRTSElvb3ZHWkN6aXFhemlZZGxSM1BJNjZyN2VuVjFRNldULVNqWUE4LVdaYVJVWkNKeG9YWUVXVVcydU9USmdkZHRkOURNOWVERGJrbV9JU05UYnpRWXdnTEdjbUtab0kyMWwyU1JqWDUxekRydXdkeTNQbkk3RGZMR0dBcUhTX0hNakw4eHJFLUtkUGNUU3FDNUVuOWFuak4tRFFMSTRJdlR3V3Zxa0MwYQ?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-23T09:00:14+00:00",
+    "detected_at": "2026-12-23T12:50:34.476053+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 230.3,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": "inflation_release",
+    "macro_status": "candidate_context",
+    "macro_benchmarks": [
+      "SPY",
+      "QQQ",
+      "BTC"
+    ],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 230.34,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "BTC"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47282.79,
+          "observed_at": "2026-12-23T12:50:35.968127+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {}
+  },
+  {
     "id": "725154f158bfaa3095d7",
     "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review - LCX Exchange",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdktBLXprdXkySXFWVkxHbjNOcHVjeGtuYWhEd0taSk1PQnMyR2FjS3VWZmw0QU00WFJLNFVrV2VGX3gzdU40aGx4RlpFei1zX001QzRmd1RidVdGZkFMYlVySkpjeUdhclhGNjEzT2xrRGpmZ093YUFQelpucGVlMFd6Z093QTNXSC1PMHhDSU41eFlKX3FmMFJTQWxJS09j?oc=5",
@@ -93,7 +174,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.92,
+          "observed_at": "2026-12-23T12:50:36.482721+00:00",
+          "returns_pct": {
+            "BTC": -0.1219,
+            "ETH": -0.1044,
+            "SOL": -0.236
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9093,
+            "ETH": 4.908,
+            "SOL": 4.9072
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -205,7 +307,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.92,
+          "observed_at": "2026-12-23T12:50:36.482765+00:00",
+          "returns_pct": {
+            "ETH": -0.1044,
+            "BTC": -0.1219,
+            "SOL": -0.236
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.908,
+            "BTC": 4.9093,
+            "SOL": 4.9072
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0175,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -2217,6 +2340,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 1,
           "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.98,
+          "observed_at": "2026-12-23T12:50:36.482840+00:00",
+          "returns_pct": {
+            "BTC": 0.2402,
+            "ETH": 0.3264,
+            "SOL": 0.2372
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9721,
+            "ETH": 59.9709,
+            "SOL": 59.9705
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -252928,135 +253071,5 @@
         }
       }
     }
-  },
-  {
-    "id": "43fdd383453f114d0ff9",
-    "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-16T16:06:43+00:00",
-    "detected_at": "2026-12-17T10:40:39.093633+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 1113.9,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "central_bank_rate_decision",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 1113.93,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "BTC": {
-          "price": 45460.69,
-          "observed_at": "2026-12-17T10:40:40.615323+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.11,
-          "observed_at": "2026-12-17T10:45:47.309779+00:00",
-          "returns_pct": {
-            "BTC": -0.1094
-          },
-          "asset_elapsed_min": {
-            "BTC": 5.0854
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 14.89,
-          "observed_at": "2026-12-17T10:55:34.103175+00:00",
-          "returns_pct": {
-            "BTC": -0.261
-          },
-          "asset_elapsed_min": {
-            "BTC": 14.8797
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 0,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 59.91,
-          "observed_at": "2026-12-17T11:40:35.187032+00:00",
-          "returns_pct": {
-            "BTC": 0.4441
-          },
-          "asset_elapsed_min": {
-            "BTC": 59.8935
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 1,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
-    "price_reactions": {}
   }
 ]
