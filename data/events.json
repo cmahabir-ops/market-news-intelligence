@@ -1,5 +1,100 @@
 [
   {
+    "id": "ac8fdfba37f7b24e3ffd",
+    "title": "US Stocks Rebound, Dow Gains 325 Points; Nvidia Buybacks Lift Market, Inflation Concerns Keep Trading Volatile - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yXzBqZUI0RktmbUVCS0tKUnJqVVhVZHhvRUdUekhXOWM5VGUtaVRTWHo4dG1KaDBLM2tHdE44NVlRcEZ0b0Q2SE1XQXgyYjZDSGFpOHpXdGMzOUozNHgwMlI1dGtBSGVFcE1kNTJwdUlEczNOb1E?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-23T21:25:12+00:00",
+    "detected_at": "2026-12-23T22:25:38.508561+00:00",
+    "assets": [
+      "NVDA"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "NVDA",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "NVDA": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 60.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 60.44,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "NVDA",
+        "AMD",
+        "SMH",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "NVDA": {
+        "baseline": {
+          "price": 140.81,
+          "observed_at": "2026-12-23T22:25:41.430183+00:00",
+          "quote_at": "2026-12-23T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 677.26,
+          "observed_at": "2026-12-23T22:25:41.557227+00:00",
+          "quote_at": "2026-12-23T21:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "da7c43ef02393d0f4487",
     "title": "Is the stock market open on Christmas Eve? Hours, early close, and why cash settles Monday - Rolling Out",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSMENqNnNWUnU3eVNzaEJRRmZlM3BlTHFESWtMNHIzVE1JRHhyV3RjMTRkRVljSGR4SmFhMHl6eEF1aWpoVVdwYlpaTjlITGlKRFpHRVdfeVRWVWFxZ1l4Qlo2SW1Tak9zcVJnY2FCSXAtc0pLeEQ5NVY0LWNnUQ?oc=5",
@@ -315,7 +410,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47103.15,
+            "observed_at": "2026-12-23T22:25:40.962019+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.113
+          }
+        }
       }
     }
   },
@@ -468,7 +575,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47103.15,
+            "observed_at": "2026-12-23T22:25:40.962019+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.113
+          }
+        }
       }
     }
   },
@@ -251869,57 +251988,5 @@
         }
       }
     }
-  },
-  {
-    "id": "95e20e8758d0902eb8ad",
-    "title": "US Board Of Governors Of The Federal Reserve System Proposes Technical Amendments To Risk-Based Capital Surcharge For Global Systemically Important Bank Holding Companies - Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbU5fOTRyWTFaT210a2FfSGhMWC1PbUlGTUU4SkRLd2JVQzg5OUhQVUhJTGk0ZmZGQ0cxOFpZSHp3U1JLaE1feEdXOVJFRERieE5CX1VjSkVDdG5TbVlYcDZRT01la1RvRkhGZTBFUXVSOG5jeERQMkJGeFVQTFRudk9GdEZvNzJmcjZkTHJ0Z1FsRk9oSldZaTBRekNXNlJKaDZOZjNyUTE0bW5zcS1mR0d3UUc5V2Y4SjBDU3V3ekVuUE12OXNtRUVvTkNNWXQteDR1ZEU1Rk8yeGRhdXdaTTBnc0VxSGhKNmYxcHZTd21WSGM0cmp6YmpIazJYOHJxRzQ3MEZqeWRJc0pGdlQxV3VlamtNb2thbnNIb0hhVkoyRFF2dG95WjJPY09UTjd1Z0tkdU9kOWJwNU1wSHF1aVJ5NTVjRlhHRF9qejcxNHpubEYwd0ViSjRBaVNaVFU?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-17T14:01:38+00:00",
-    "detected_at": "2026-12-17T20:50:37.353972+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 409.0,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 408.99,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
