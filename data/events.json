@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.06,
+          "observed_at": "2026-12-24T08:10:45.062421+00:00",
+          "returns_pct": {
+            "ETH": 0.0861,
+            "BTC": -0.1134,
+            "SOL": -0.0334
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.0367,
+            "BTC": 5.0354,
+            "SOL": 5.0428
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1995,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -251,7 +272,24 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.06,
+          "observed_at": "2026-12-24T08:10:45.062501+00:00",
+          "returns_pct": {
+            "BTC": -0.1134
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0354
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {}
@@ -332,7 +370,24 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.06,
+          "observed_at": "2026-12-24T08:10:45.062535+00:00",
+          "returns_pct": {
+            "BTC": -0.1134
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0354
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {}
@@ -556,7 +611,7 @@
         "QQQ",
         "SPY"
       ],
-      "status": "awaiting_baseline",
+      "status": "baseline_missed",
       "baseline": {},
       "windows": {},
       "detection_delay_eligible": false
@@ -1675,6 +1730,26 @@
             "BTC": 14.9021,
             "ETH": 14.9017,
             "SOL": 14.9028
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.87,
+          "observed_at": "2026-12-24T08:10:45.062603+00:00",
+          "returns_pct": {
+            "BTC": 0.3077,
+            "ETH": 1.0214,
+            "SOL": 0.4362
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8521,
+            "ETH": 59.8527,
+            "SOL": 59.8581
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
