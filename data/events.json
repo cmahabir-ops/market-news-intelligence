@@ -1,5 +1,57 @@
 [
   {
+    "id": "d1e4dd3129f89d9ea1fe",
+    "title": "Cushion, Not Spree? Stock Market Wealth and Household Spending - FEDS Note - Zprávy Kurzy.cz",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmJBTFBLU0tsYXlTT1FuQlEtaHAyZ1FiSWNjb2NEUmNObG1sQ01zanRtRDZHeDFnRjNPSGo2ZE1sTzBtNjF0WW9YMkNDTmpXWEJ1dVo3WkFTQU01Sml0QkE0VUdiRXdpZ01hNmF4bXFxV0FVc0NZdnVvMWl0eXJhazB6aHdTZmNxT2tfQmJsVkxLZ3pST1k2d2ZELS0zNU1jOWVmcg?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-23T20:35:00+00:00",
+    "detected_at": "2026-12-24T01:10:47.007885+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 275.8,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 275.78,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "9b07b8ee63fc70a7a27d",
     "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets - Invezz",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0xXQWF6elM4ZWxuMEc5WEVzc2FUekdFdXE0WWVteVNES3RKT0t4UG00WUNxUnRGRm9tWDFxRHpUR1V6UV8xcUg1ZlVFTHc3REYwMWU4djBXX1gzRXRpUGJ2Q2hzZVBMcjdYeG9waHNUNXl1OHczR3hYQ3JIOVBsZk5qWGZJYWJHeVJwRVI3UEN1clFkMVZXbWZfa1B2ZzV1RXNVX3BpZUF5bzlRVXFlWWhfRWVvZmJn?oc=5",
@@ -210,6 +262,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.17,
+          "observed_at": "2026-12-24T01:10:50.364209+00:00",
+          "returns_pct": {
+            "ADA": 0.1893,
+            "BTC": 0.3914,
+            "ETH": 0.241
+          },
+          "asset_elapsed_min": {
+            "ADA": 15.1582,
+            "BTC": 15.1591,
+            "ETH": 15.158
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.2021,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -226,7 +298,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.12705,
+            "observed_at": "2026-12-24T01:10:49.546651+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1893,
+            "benchmark_return_pct": 0.3914,
+            "excess_return_pct": -0.2021
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 46896.45,
@@ -674,6 +760,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 15.0026
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.19,
+          "observed_at": "2026-12-24T01:10:50.364271+00:00",
+          "returns_pct": {
+            "BTC": 0.3125
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1795
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -252967,58 +253069,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 236.91,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "cf8489dac922524061b7",
-    "title": "Mideast Stocks: Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh - Zawya",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaEdkUzRMZlp6RlptU2JLWFYzZEZEVkNxa280YW9rZDc0OGZtYXdYdHRMbnExR0UzVzJrdlg0VFpmaXRMakcxcjVZc3o0bHF3RlBNd0RfNmV6TW93eXFRNll5NVU4d19lSnlNUklVeDY3LXY1aHkzc0NrcW9VbGpRWUFBVldHajIxN3pvM214TXB6dVJUTXpReTc4QnluWE5wbDAtRy11RlRMV09lVWdPa0VmRzJKbk9zbU1DclM3VnNzalRQLVB4dl8wTWNGdUpoeHVhdQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-17T14:22:00+00:00",
-    "detected_at": "2026-12-17T21:00:39.355081+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 398.7,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 398.66,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
