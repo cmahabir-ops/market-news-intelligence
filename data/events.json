@@ -1,5 +1,117 @@
 [
   {
+    "id": "041ae7b12fc321ae1f6c",
+    "title": "Analyst spots bullish Bitcoin signal after 2 months - www.thestreet.com",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmthc1BSWWNELUZ4OHp2YzlCYjZrVDFXR2dfcVFBSUlHMnZBNjhnY2Jtblh1bGZVNUlMY2FoNTRWc3BMQ05hcnFhRlRtVE1qSkNNTlE3Q2FrdmlDbExndEZFeFdDdm1lLWV1YmRwUFh1MG5WaW5GVWcwTDZralBJaXZBTTJCZUxCWThEc3pNNko2R2loRk9j?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-24T20:00:00+00:00",
+    "detected_at": "2026-12-24T20:05:36.331196+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.61,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48349.74,
+          "observed_at": "2026-12-24T20:05:37.225356+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1530.6,
+          "observed_at": "2026-12-24T20:05:37.357237+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.77,
+          "observed_at": "2026-12-24T20:05:37.598904+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48349.74,
+          "observed_at": "2026-12-24T20:05:37.225356+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "72c3dd87fa6548ccd7bf",
     "title": "21shares and ProShares To Close 8 US Crypto ETFs in January - CoinMarketCap",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazM2NGFUVncxY3FrQ1o5V0NrZlU0STlSWlJtM0lQNmtrcUNvSXA2NzVkdnpqSmIzQm5qZlJmeDlVMHhWVW15Ri0tXzJNRGk3M1Z5THdwQmM4eE9xaEZBZWljelNlNVFmVG5ZWDJSb19TOHR6OXB2ZUdKMnd0MVFpS3doOGxtN0xsYUZGekFiMzRRdw?oc=5",
@@ -1023,6 +1135,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.82,
+          "observed_at": "2026-12-24T20:05:37.774978+00:00",
+          "returns_pct": {
+            "BTC": -0.225,
+            "ETH": -0.5639,
+            "SOL": -0.217
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8083,
+            "ETH": 59.8084,
+            "SOL": 59.8086
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1188,6 +1320,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.82,
+          "observed_at": "2026-12-24T20:05:37.775015+00:00",
+          "returns_pct": {
+            "BTC": -0.225,
+            "ETH": -0.5639,
+            "SOL": -0.217
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8083,
+            "ETH": 59.8084,
+            "SOL": 59.8086
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -1347,6 +1499,26 @@
             "BTC": 14.9168,
             "ETH": 14.9183,
             "SOL": 14.919
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.82,
+          "observed_at": "2026-12-24T20:05:37.775042+00:00",
+          "returns_pct": {
+            "BTC": -0.225,
+            "ETH": -0.5639,
+            "SOL": -0.217
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8083,
+            "ETH": 59.8084,
+            "SOL": 59.8086
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
@@ -257593,69 +257765,5 @@
         }
       }
     }
-  },
-  {
-    "id": "23556d05ecf3923678cd",
-    "title": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEwwclhycmxENktQdmRiTEYtc0pmRnBrREJ5NWNyTlNERXh4YWVjSkRjRFhmOVdmSWFwX3JJSUdCbXhuNUdLQW1rY2NudTlINFRIVHFwNmx5c212cUEtN1lJNC1uNWIzMXZyTk5mMU1JRU9mend3SW5XTjJiS2VMbHc4OWRZZjNkcG1FY19nR3BwWkk2MXVNTlhrdmtZTHJydjdTY21GUWNSVl9zT2xzeEFQTDRIR1ljN3ZPYk83UzEyTUdaaEttbzE4WXlkcWZZWU1KcDM1Nk5UNWM?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-18T08:47:04+00:00",
-    "detected_at": "2026-12-18T14:55:30.718996+00:00",
-    "assets": [
-      "BTC",
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 4,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 368.4,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 368.45,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-18T14:55:42.327998+00:00",
-    "alert_last_attempt_at": "2026-12-18T14:55:42.328016+00:00",
-    "alert_attempts": 1
   }
 ]
