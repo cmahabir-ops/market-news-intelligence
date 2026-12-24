@@ -1,5 +1,57 @@
 [
   {
+    "id": "a8835184f6a6057b893f",
+    "title": "iPhone Crypto Attack: 9 News Sites Put Wallets at Risk - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakJrTWhGTHNkNGJkMFVkMHpLTWJyc1hxdzBMdWlSek5oaVVUdndMc2IzYkMzUzk5UGpZcVpzci11MlBzNzFZWEs2eWp4TFdKNEQ0bFlXX1Brd1BDYkEtYjJWUllNZE1HSTdKV2t3SGlJeGNUS1RFYmFubkFFUjMtQThGdmFZcTJZdlAzWEo3eG9zdUJG?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-24T10:46:38+00:00",
+    "detected_at": "2026-12-24T10:50:43.711814+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 4.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": "ce7b757668b76e6b8256",
+    "duplicate_status": "possible_duplicate",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 4.1,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "possible_duplicate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "90b8a7e2a35dbbe69c69",
     "title": "Can Bitcoin Go Quantum-Safe Without a Soft Fork? Ben Fisch Says ‘It Works Today’ - unchainedcrypto.com",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmlhNVFydGdSV1R4NFNjQXpIWjQyWHB0VVNiNlNkNmhPRlAwWnNWdGRJZzJQbDR4NW41UGRfWHJDcTZ2a0ZpLWRLZ2hHeTVHeWtGcFdGQkNXRjR2aWUxX0NabkROdEs2S2ctcTh1V3VYVkdPdzgwOUJiR3M3Szc5bklFRWV1MjJydllWVWNOUDRJa1dPdmRNMldlZlJyb2ozYVY0TzA4cVJjZw?oc=5",
@@ -93,7 +145,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.03,
+          "observed_at": "2026-12-24T10:50:45.430056+00:00",
+          "returns_pct": {
+            "BTC": 0.0666,
+            "ETH": -0.007,
+            "SOL": 0.0995
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0197,
+            "ETH": 5.0188,
+            "SOL": 5.0141
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -540,6 +613,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.1,
+          "observed_at": "2026-12-24T10:50:45.430146+00:00",
+          "returns_pct": {
+            "BTC": 0.1335,
+            "ETH": 0.1034,
+            "SOL": 0.0829
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0896,
+            "ETH": 15.0891,
+            "SOL": 15.0882
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -556,7 +649,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48315.27,
+            "observed_at": "2026-12-24T10:50:44.775458+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1335
+          }
+        }
       }
     }
   },
@@ -725,6 +830,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.1,
+          "observed_at": "2026-12-24T10:50:45.430171+00:00",
+          "returns_pct": {
+            "BTC": 0.1335,
+            "ETH": 0.1034,
+            "SOL": 0.0829
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0896,
+            "ETH": 15.0891,
+            "SOL": 15.0882
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -741,7 +866,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48315.27,
+            "observed_at": "2026-12-24T10:50:44.775458+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1335
+          }
+        }
       }
     }
   },
@@ -7950,6 +8087,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.4118
+          },
+          "240": {
+            "price": 48315.27,
+            "observed_at": "2026-12-24T10:50:44.775458+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.5361
           }
         }
       }
@@ -256502,57 +256650,6 @@
       "tier": "C",
       "kind": "commentary_or_speculation",
       "delay_min": 4.53,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "7ef38467ad91ce2567f6",
-    "title": "Dow Jones futures slip as Micron outlook dampens sentiment - www.tmgm.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkVRa3N4SDNLREd3X0tuX19FU3ZXUDJaZ2xuWHFiVGhpVFMxdHhHUjQxRW9BamhEM1NnZEowb25JQVdZRXFRQnYwWFdqTzJWY2lRQkYxalZPZDJoaGtNbEI2R1BDS1Y3NUt5TWtXTV90aVZWRGFKWU9BdUxuTnBjdFJGMFRJOEZ6UF9PakJCUXV3bnNUZHpRb0tnMC1XQ0hMb1lxR1Q2R3BRYXFscHJMY21uQWJ5cEZKTVdwZ3NlOFVqQzJaaVE?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-18T08:08:12+00:00",
-    "detected_at": "2026-12-18T08:10:41.571088+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 2.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 2.49,
       "fresh": true,
       "review_candidate": false,
       "exclusions": [
