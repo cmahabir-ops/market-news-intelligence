@@ -1,5 +1,121 @@
 [
   {
+    "id": "6114f99e748be53e1abd",
+    "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers - Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmVaSS0tOXNrbkIwQkNJS1d6Si0zNHVrMnJDWjhYZ2dKTmFlNmdsb3drM3lIOEFEWEc3M19Ea1JSR0RPYnZFZW9NTEM3a1o4dlYxWWlCVVlSTWJidUpZb2pPWlNZM084WVpyVGs5NHJjOVFhRDgwVHdBMzBxVXp1d3JYZ0ROZEw2V1pWX0pFLXN3cW1YNkpmQg?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-24T04:00:00+00:00",
+    "detected_at": "2026-12-24T06:25:38.714131+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Potentially bearish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 145.6,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 145.65,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 47861.81,
+          "observed_at": "2026-12-24T06:25:40.097688+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1548.44,
+          "observed_at": "2026-12-24T06:25:40.342138+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.68,
+          "observed_at": "2026-12-24T06:25:40.525604+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 47861.81,
+          "observed_at": "2026-12-24T06:25:40.097688+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    },
+    "alert_delivered_at": "2026-12-24T06:25:41.443673+00:00",
+    "alert_last_attempt_at": "2026-12-24T06:25:41.443688+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "cb2777644bf989720b56",
     "title": "Tom Lee defends $188M BitMine pay package as Ethereum losses hit $11B - Crypto News",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04dGNlRGQ3alczU2VLTUtabGw2VjA1VllaWUxzNF9nenFQbU1UamZLbHBrZEhZOVZRaFFjUm1zakJwbWYyckdHWlQ3ZUIyTVROUUQwNExPc1dLWWNYaV9WV2pnSDYxaXlWOEpadEhURjJqS0x4UklVZHZ3?oc=5",
@@ -93,7 +209,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.94,
+          "observed_at": "2026-12-24T06:25:40.758433+00:00",
+          "returns_pct": {
+            "ETH": 0.1753,
+            "BTC": 0.1392,
+            "SOL": 0.1342
+          },
+          "asset_elapsed_min": {
+            "ETH": 4.9305,
+            "BTC": 4.929,
+            "SOL": 4.9313
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0361,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -867,6 +1004,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.9,
+          "observed_at": "2026-12-24T06:25:40.758516+00:00",
+          "returns_pct": {
+            "BTC": 1.1339,
+            "ETH": 0.7581,
+            "SOL": 0.5899
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8876,
+            "ETH": 59.8884,
+            "SOL": 59.8877
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -5222,6 +5379,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1206
+          },
+          "240": {
+            "price": 47861.81,
+            "observed_at": "2026-12-24T06:25:40.097688+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.6239
           }
         }
       }
@@ -254591,57 +254759,5 @@
         }
       }
     }
-  },
-  {
-    "id": "f8d58622b82c8a75fa95",
-    "title": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWgwQlRwdFh6bTR1TkctWjdXRUkzTXpvdUtGYlJXZjl0SkZTNkZCeFpIemdGeGNnWUU3THhOWEhMM0JPRnlXM0ZINUktd3ZlZk13dkIyWFJXU0JfdEYxeVVTcG00RWFvQ2dYdmRoTzNMcDdKVFlteFI5SzAyQWNRdzA4TlhzVFgtMWl2dHZtaWlwWjRVZnI2b1o4OFBMRkUwTmtNWXpNNA?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-18T01:00:00+00:00",
-    "detected_at": "2026-12-18T01:20:39.263554+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Potentially bearish",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 20.7,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 20.65,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
