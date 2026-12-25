@@ -1,5 +1,117 @@
 [
   {
+    "id": "d7b76a7008119ce42463",
+    "title": "Bitcoin MVRV Z-Score stays negative for 21 days despite price recovery - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVpRRFZneUIwbzVzVU10cVJVS2VIUUtBOTRET1hYdnU4cTJic0VRVTRleDNHZzVhaEMwQVF4QlV5M0NnTGQwSDN0ZTYyX1lfT2Jic3hQYklQbWZfRnFfQ1FsaUxoV2FIV1pCdnFiaEJlalBybHZSdkU0Q1NGazEwN2wtUmFuQnpYTW93ZXBMbWFYcnNGT1E?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-25T08:34:11+00:00",
+    "detected_at": "2026-12-25T08:40:55.179084+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 6.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 6.74,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 49817.69,
+          "observed_at": "2026-12-25T08:40:56.085502+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1585.22,
+          "observed_at": "2026-12-25T08:40:56.216177+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 61.82,
+          "observed_at": "2026-12-25T08:40:56.380073+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 49817.69,
+          "observed_at": "2026-12-25T08:40:56.085502+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "e3f9d4d0223ab4a87d7d",
     "title": "SBI to open JPYSC transfers on Ethereum as supply hits ¥32.5 billion - Crypto News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFlvU0oySWx2Ul94QjJTMldXalFpSUp0QW4tbHNFb1JneTB3TktzRzhOWHV4QzdfZXhKWTVHQ0RfTk00VnFwdDF3UEZVcDB2YUphT0VZZVBIbFNtTXY3OU0ydmJNOFAxR2hvTXFZeW5LVWx4TlpncGRGS3hXVENSaUh3amdCbktHUDQtcUNZYXZ1VXVKN0NGVlBR?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.29,
+          "observed_at": "2026-12-25T08:40:56.581298+00:00",
+          "returns_pct": {
+            "ETH": 0.1478,
+            "BTC": 0.0918,
+            "SOL": -0.0162
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.2807,
+            "BTC": 5.2814,
+            "SOL": 5.2799
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.056,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -569,6 +702,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.31,
+          "observed_at": "2026-12-25T08:40:56.581386+00:00",
+          "returns_pct": {
+            "BTC": 0.2641,
+            "ETH": 0.4238,
+            "SOL": 0.1945
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.3047,
+            "ETH": 15.2997,
+            "SOL": 15.2963
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -585,7 +738,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49817.69,
+            "observed_at": "2026-12-25T08:40:56.085502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2641
+          }
+        }
       }
     }
   },
@@ -703,6 +868,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.31,
+          "observed_at": "2026-12-25T08:40:56.581413+00:00",
+          "returns_pct": {
+            "BTC": 0.2641,
+            "ETH": 0.4238,
+            "SOL": 0.1945
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.3047,
+            "ETH": 15.2997,
+            "SOL": 15.2963
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -719,7 +904,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49817.69,
+            "observed_at": "2026-12-25T08:40:56.085502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2641
+          }
+        }
       }
     }
   },
@@ -872,7 +1069,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49817.69,
+            "observed_at": "2026-12-25T08:40:56.085502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4208
+          }
+        }
       }
     }
   },
@@ -1025,7 +1234,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49817.69,
+            "observed_at": "2026-12-25T08:40:56.085502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.4208
+          }
+        }
       }
     }
   },
@@ -4498,6 +4719,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.8155
+          },
+          "240": {
+            "price": 49817.69,
+            "observed_at": "2026-12-25T08:40:56.085502+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 1.0452
           }
         }
       }
@@ -254487,57 +254719,5 @@
         }
       }
     }
-  },
-  {
-    "id": "88a590cfa92f72aee3fb",
-    "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - The Globe and Mail",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd3ZxV3E3cW9JTVo4M0Z5R0dXRGRWTWVJbUhORTRaUWdydmpEeS1pQm9Gd2hSV1FPRzloX19NdEQ2S2VPU05pOUltWjdXUGhMRFBGOFNGVUdRNkliQjJmVlFuVEw2Um9NMV9XSjctN3Ezb1lCSzEwRGRsZFpoS0lWaTVPZnd6UWt2UlRQU3RLaHBNRTRlUzhucDlnNVFjSnVqYXV6am1WNkhDdGE0N29Wc3RzSmc0YTJYNlpxY1MyUHZZNGlGX09acHMyN041R0hDb1NaUDN0YXZNQWROYTczLWY5OGFmaXI1a09DSUZSQnJMeTBXbS1NSE03SElZZjBCRXlWeA?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-18T22:35:07+00:00",
-    "detected_at": "2026-12-18T23:30:44.622063+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 55.6,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 55.63,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
