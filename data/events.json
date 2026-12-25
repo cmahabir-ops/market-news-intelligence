@@ -1,5 +1,69 @@
 [
   {
+    "id": "ee531e1ee31dce1f3022",
+    "title": "Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade - Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDlGb3ZwLTIybE5GaEw5dlhBNHREaEhWUG1lWUhtVkhxRzdtMC1VaU5jcnVoTURlWngzNG9sY1ZkVmFWUndISFIyMWt6WlhxSElnREFzMk8tZ09rNnItN1kzbW80aGpBWFI0cWtsaWlvVTN6aW9lTi05by1aZWp5bVlUTXR6RzZSRmZTRVBRM0NLblZoeU1RYWwyMXZVUWtxd2RsYXpB?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-25T15:58:35+00:00",
+    "detected_at": "2026-12-25T16:10:39.270781+00:00",
+    "assets": [
+      "BTC",
+      "COIN"
+    ],
+    "market": "Both",
+    "direction": "Unclear / mixed",
+    "significance_score": 4,
+    "rationale": "Headline contains potentially positive catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [
+      "COIN",
+      "BTC"
+    ],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks",
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Potentially bullish",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 12.1,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 12.07,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "price_reactions": {},
+    "alert_delivered_at": "2026-12-25T16:10:42.095367+00:00",
+    "alert_last_attempt_at": "2026-12-25T16:10:42.095382+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "f39312fab89884db5e72",
     "title": "Bitcoin posts back-to-back Christmas declines for first time since 2013 - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaENKVTJ5bUZJWUFGczdLQ1F1ZTg1Qzdlb3V0OGhRZjA1VUxzYWZNNHpPNGtrcnNLbHNPbXViaEgxb25FQ0VPaE84dVJXbEFvN1RzZ3hERW5oVEY2ajlCcFl2NG8xRjk1NUtzOGdKRmNjMmxwSkVhT1g1eVg?oc=5",
@@ -93,7 +157,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.1,
+          "observed_at": "2026-12-25T16:10:41.086685+00:00",
+          "returns_pct": {
+            "BTC": -0.0996,
+            "ETH": 0.0102,
+            "SOL": -0.0329
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0938,
+            "ETH": 5.0941,
+            "SOL": 5.0906
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -313,7 +398,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1570.96,
+            "observed_at": "2026-12-25T16:10:40.778349+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1153,
+            "benchmark_return_pct": 0.0545,
+            "excess_return_pct": 0.0608
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 49299.27,
@@ -919,6 +1018,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.85,
+          "observed_at": "2026-12-25T16:10:41.086786+00:00",
+          "returns_pct": {
+            "BTC": 0.0874,
+            "ETH": 0.1128,
+            "SOL": -0.0986
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.8369,
+            "ETH": 59.8376,
+            "SOL": 59.8377
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -36575,6 +36694,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -2.2848
+          },
+          "1440": {
+            "price": 49326.13,
+            "observed_at": "2026-12-25T16:10:40.527558+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1536
           }
         }
       }
@@ -36782,6 +36912,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -2.2848
+          },
+          "1440": {
+            "price": 49326.13,
+            "observed_at": "2026-12-25T16:10:40.527558+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1536
           }
         }
       }
@@ -256870,56 +257011,5 @@
         }
       }
     }
-  },
-  {
-    "id": "616c9ff29f21671653e2",
-    "title": "When Is MLK Day 2027? Monday, January 18, a Federal Holiday - adigitalboom.com",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xbGdXa21jNkZjSEh5ZjktWEF4OXU4eGxyWXEzWGprN2liZ3RQMEVwVDNBT3JRWF9WXzAxTVU4Ml9wcEF6ZV8xc011aVBWekhndzFXOFNrUndldmlpZlhHVDlxaw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-19T10:04:42+00:00",
-    "detected_at": "2026-12-19T10:10:42.092794+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 6.0,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 6.0,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
