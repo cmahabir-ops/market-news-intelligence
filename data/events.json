@@ -1,5 +1,57 @@
 [
   {
+    "id": "43777a96ef53db2b4f62",
+    "title": "Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORV9qVUpwZVdZVlAyNV94a0pVeW1pLUVPeXE2aXZOTHR2NVJpcjA4R1RtVDFxWlRiWWlzcVZNU2k1Z2NCV2FXd0toM0UtajRXSFJRb0s5SldlZXdEaWo5UmtNc0V0MXQ5SzVEMmFqOV9fZzgtT2h6MWJvN003N3V0a0pwY0lCdzNWZGJCRmFOdFNxdmcwck5FVkJ6TUNRcHhm?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-25T08:45:58+00:00",
+    "detected_at": "2026-12-25T10:55:44.018732+00:00",
+    "assets": [],
+    "market": "Macro / unspecified",
+    "direction": "Unclear / mixed",
+    "significance_score": 1,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {},
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 129.8,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 129.77,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "price_reactions": {}
+  },
+  {
     "id": "62d756f2d0f6c1901d24",
     "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jcDNzdzBTRS1HV2U1YThFUkxZVU9oTG1nVUdKRV8yc3dfZnBJYzN1b0hTaG5pbjdMZU5QalFMMGowNE9hTGdVd0hQOGRiSFNUMXI2Q21SQ3k?oc=5",
@@ -281,7 +333,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 50463.87,
+            "observed_at": "2026-12-25T10:55:44.889059+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2176
+          }
+        }
       }
     }
   },
@@ -971,6 +1035,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.06,
+          "observed_at": "2026-12-25T10:55:45.393288+00:00",
+          "returns_pct": {
+            "BTC": 0.5484,
+            "ETH": 1.3724,
+            "SOL": 0.7105
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0506,
+            "ETH": 60.0502,
+            "SOL": 60.0505
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -998,6 +1082,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.3428
+          },
+          "60": {
+            "price": 50463.87,
+            "observed_at": "2026-12-25T10:55:44.889059+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5484
           }
         }
       }
@@ -1183,6 +1278,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.1068
+          },
+          "60": {
+            "price": 50463.87,
+            "observed_at": "2026-12-25T10:55:44.889059+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2255
           }
         }
       }
@@ -255859,58 +255965,6 @@
       },
       "detection_delay_eligible": false
     },
-    "price_reactions": {}
-  },
-  {
-    "id": "658af94b6fae2ae26bcc",
-    "title": "'We're Buying This AI Dip': Tom Lee Explains Why He's Not Waiting for the Fed - Fundstrat Granny Shots US - Benzinga",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdHBPLWRkVzkzWmJrQlFRaVhUTTlmZjBWb2NUOWgyYTJHUkgtWklPYTQ0YnV2bmVoUWgwVkF0X0htSlNjYXhqZUFOb3lXR0Rzbk9MMUI3ZWZ0M1FUR19GbUl6S2lJS0ZyNnBSeEdpUERGYS0tcnFXTFk0ajNkUnhGYzlTWFRHTEhtd3Z1S0FNV0FzN1BhM1BZVXJ0VUdSN2wyYzlPS0huejZvcDd3RDI2LVhJSlZRaFFYeUhLY2FMZHpTWmsxdWxlNXhHWDRsM2w0Z0E?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-18T08:40:48+00:00",
-    "detected_at": "2026-12-19T00:25:39.023173+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 944.9,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 944.85,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
     "price_reactions": {}
   }
 ]
