@@ -1,5 +1,110 @@
 [
   {
+    "id": "6d6065ec7a70be2b1998",
+    "title": "Bybit Freezes 604,095 USDC Tied to Coinbase Christmas Day Theft - PrimeXBT",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNklxNGhSSUlJbURfckx5c2hmenJWQnVNdW9tbERCb0FQSW1RUWk1SkpXbWJ4ZUhTUEdlV2FYazVuTHhsM2lUSjhwSl96U1U4VElfbFdYdHc5dTJfZ3RZLXJmQjFwUjN3SmwxVXlwVmM3Vy1fd21tYTlWcWw3dVlGSkVwYmRMWllySU96SGZ6cDJxajg?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-26T11:02:10+00:00",
+    "detected_at": "2026-12-26T12:15:36.517269+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 73.4,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 73.44,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 49164.28,
+          "observed_at": "2026-12-26T12:15:37.160255+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 101.72,
+          "observed_at": "2026-12-26T12:15:37.187379+00:00",
+          "quote_at": "2026-12-24T18:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 740.23,
+          "observed_at": "2026-12-26T12:15:37.509605+00:00",
+          "quote_at": "2026-12-24T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "24dad906807880c819f1",
     "title": "XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUFaVlREaV8wOUJwU1J0LXV6M3pJSTdlSnFZeWZzVzhHR0JBNVU0UkpuZ3RyZUJ6TjZmTk9rWlB0MjlScnd4VnpZcUwtSnpvUGVQNER6MlhOclZiTWxjanJ5RERhcjlGZFRjcG4xcUZFdU8wb2JSMkVfX0Nha3N4SmkxeU1IaXBPbWhkYmdlQzU?oc=5",
@@ -93,7 +198,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.96,
+          "observed_at": "2026-12-26T12:15:37.629530+00:00",
+          "returns_pct": {
+            "XRP": -0.199,
+            "BTC": -0.183,
+            "ETH": -0.1735
+          },
+          "asset_elapsed_min": {
+            "XRP": 4.9363,
+            "BTC": 4.9481,
+            "ETH": 4.9454
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.016,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -257003,57 +257129,5 @@
         }
       }
     }
-  },
-  {
-    "id": "aa330dea3cf0cbafbe23",
-    "title": "TS Lombard Sees AI Stock Selloff Creating Buying Opportunities - Limapagi",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVWjc5RU13aTM3bVl1eERBSkpkSjJZMHJhOFZQUnhjREp4VEN0WDlnMElCQkFGaW1jOTRMS3RldndZUTZxT0llVnNJT0w3TXB2Tl82REMyd05UWEI4Ym9WdU0xR2g?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-19T16:23:38+00:00",
-    "detected_at": "2026-12-20T04:10:36.429808+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 707.0,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 706.97,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
