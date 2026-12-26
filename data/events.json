@@ -346,7 +346,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49312.57,
+            "observed_at": "2026-12-26T10:55:39.274304+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5953
+          }
+        }
       }
     }
   },
@@ -500,7 +512,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49312.57,
+            "observed_at": "2026-12-26T10:55:39.274304+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.5953
+          }
+        }
       }
     }
   },
@@ -1456,6 +1480,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 0,
           "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.97,
+          "observed_at": "2026-12-26T10:55:39.919225+00:00",
+          "returns_pct": {
+            "BTC": 1.0474,
+            "ETH": 0.9537,
+            "SOL": 0.6192
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9581,
+            "ETH": 59.9573,
+            "SOL": 59.9577
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
