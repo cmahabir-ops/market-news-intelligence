@@ -1,5 +1,117 @@
 [
   {
+    "id": "c5b6fac5186ff841b709",
+    "title": "Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XMHhReHE3bFlobXdLdHg4NW11RkxqT0NZclBRWm1TRFR6QVp4YkdCYTE0NjVsbUxhSmpCTGxQY3VrRGZvc2xmbmRua19NQ1pJVWtrTWZNVlZXSkRFNEdKdmx1ZnBMNmZXbjJDVFdhdEM?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-26T07:32:11+00:00",
+    "detected_at": "2026-12-26T07:35:44.237218+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 3.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 3.55,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48980.5,
+          "observed_at": "2026-12-26T07:35:45.572800+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1558.5,
+          "observed_at": "2026-12-26T07:35:45.830434+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.67,
+          "observed_at": "2026-12-26T07:35:46.053921+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48980.5,
+          "observed_at": "2026-12-26T07:35:45.572800+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "d367e94d66cbd8e6d51f",
     "title": "World Liberty Financial: $366M Traced to Trump Wallets - shattered.io",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanZQSElFVU8yREF1UmY1VzBqbVBGeU5Sd2NmejE1RmN1ZzEyblhic0JGUFAwd05BQkpiNHpVbHVZcHI4ZkVHOUlvcjAtR2NsUnQ4di0xSmFCZ2czQjExV29YbEFKVFZBOXhDRHdyRzB3cHUwdmhLMnJZNVVscmhreTk0T1RpUjdzQ2xUOUgwYUpJUUIxVFE?oc=5",
@@ -239,6 +351,22 @@
           },
           "asset_elapsed_min": {
             "BTC": 5.4461
+          },
+          "benchmark": "QQQ",
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.2,
+          "observed_at": "2026-12-26T07:35:46.328562+00:00",
+          "returns_pct": {
+            "BTC": -0.0242
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1888
           },
           "benchmark": "QQQ",
           "primary_excess_return_pct": null,
@@ -256265,57 +256393,6 @@
       "exclusions": [
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "9aea91948e101c73bff2",
-    "title": "US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious - Coinpaper",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnZKbTcxUkdIR1NZUE9oR2syNzVVUC16dG9DemJnVkhGWTYyQWRycjR5SW11ZngyRXhoWkh2TVFyeEtCNy1VemVicjRwTnhJOW9OdXZwY1IyZ3FtcVdlNUloWk5VdC0yNnVHcy1kY3BFcmI3dEE3ZFNMX2puYm5BWndmeUE2ZEI4aUhLZ012Wkd6QU9oUWI0YjNlLTk?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-19T21:54:52+00:00",
-    "detected_at": "2026-12-19T22:00:55.173982+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 6.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 6.05,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
