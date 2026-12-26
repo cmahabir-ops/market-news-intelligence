@@ -1,5 +1,102 @@
 [
   {
+    "id": "a465110f80bd42f96e98",
+    "title": "Shares steady as Apple earnings near, oil eases - DD News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPZ2VwM21Bc2FrLVRvLTl3Y3h5RFJlYUo3bXNLRVdhT1NLR1hUVnUtaTk0aWxPckxuZUlOaWl5SHMyZjBZdWhCZ0NzTVc2RDRoVTU3dGM2a2dTVzFzQ3IxaXIwWFNfdFV5OWJiWFgyT25HaDliM0JVOERWakk?oc=5",
+    "source": "Google News - Markets",
+    "published_at": "2026-12-25T05:08:56+00:00",
+    "detected_at": "2026-12-26T00:35:41.968039+00:00",
+    "assets": [
+      "AAPL"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "AAPL",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "AAPL": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 1166.8,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 1166.77,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "AAPL",
+        "XLK",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "awaiting_baseline",
+      "baseline": {},
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "AAPL": {
+        "baseline": {
+          "price": 345.67,
+          "observed_at": "2026-12-26T00:35:43.907163+00:00",
+          "quote_at": "2026-12-24T18:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "QQQ",
+        "benchmark_baseline": {
+          "price": 680.84,
+          "observed_at": "2026-12-26T00:35:44.301085+00:00",
+          "quote_at": "2026-12-24T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    },
+    "alert_delivered_at": "2026-12-26T00:35:45.331830+00:00",
+    "alert_last_attempt_at": "2026-12-26T00:35:45.331844+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "3c1764ad25949f9b9fc8",
     "title": "US stocks end a volatile 2026. Can AI profits drive gains in 2027? - 联合早报",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzJEdUg4RUVFWHQzU3QwbXQ4ak4zWnJaTHdlYkM5SXJtZ0tXTnZOWDhTZzZFengyM0lfQ2RjNy1pWmdyeDZjZlBhaWdXWS13b05SdWhuYWp4NlN6NGRTYUY3UmJtVGZQejUtWXF3S1NlR2xuSVZFRzIwYVh6ejZ5RFhTeUU3WkNDT1BmY042SUpwSDRSTERYTXdPWndfN3NGaVQ1ZQ?oc=5",
@@ -4665,6 +4762,19 @@
             "change_pct": 0.5428,
             "benchmark_return_pct": 0.814,
             "excess_return_pct": -0.2712
+          },
+          "240": {
+            "price": 0.05022,
+            "observed_at": "2026-12-26T00:35:44.182098+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.965,
+            "benchmark_return_pct": 1.1988,
+            "excess_return_pct": -0.2338
           }
         },
         "benchmark_asset": "BTC",
@@ -257444,57 +257554,5 @@
         }
       }
     }
-  },
-  {
-    "id": "5010a3cddac133cf8d65",
-    "title": "US Federal Reserve Board Approves Technical Amendments To GSIB Surcharge Rule And Proposes Interim Reporting Rule - Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMklzRWRrZDhXLUtISGFMaTBZUEM4UEJpd3J0TW80ekhtOTVzWG5Ub011OFFyRkhwMl9QQUhCTWhGNGtiQmVKTk44bUpZNjQwc0xhWDdpQzc3Z1RGTkZyNXNubF96dWZ3TVFnUFF1RG9XSThrT2Jrc3hBV0o3RVZ2c2Y0NHdxdVdBWWkxZm9jSmg1WjlGa2JQZDRqelczNkJEeTdjR20xU2IwNnpBZlhhcWZvNlBmNWpvang0V2J6b05YcXlPYzM2c2FSZ0J6bmZIb0NURDQxdzV5cWJsdU5ic200ck1mQUVoMTNHRjVySjFfcGFZR01WTkR5aG5WSmNNRVJOaEo1TTZkb0pQTHM0dTR3VQ?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-19T13:47:06+00:00",
-    "detected_at": "2026-12-19T17:30:43.789812+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 223.6,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 223.63,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
