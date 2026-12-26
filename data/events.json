@@ -247,6 +247,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.1,
+          "observed_at": "2026-12-26T17:00:51.849716+00:00",
+          "returns_pct": {
+            "BTC": 0.0856,
+            "ETH": 0.0857,
+            "SOL": 0.0666
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0868,
+            "ETH": 15.0864,
+            "SOL": 15.085
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -263,7 +283,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49322.73,
+            "observed_at": "2026-12-26T17:00:51.333351+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0856
+          }
+        }
       }
     }
   },
@@ -416,7 +448,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 60.1,
+            "observed_at": "2026-12-26T17:00:51.682675+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1166,
+            "benchmark_return_pct": 0.0776,
+            "excess_return_pct": 0.039
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 49284.48,
