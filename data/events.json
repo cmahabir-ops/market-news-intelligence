@@ -1,5 +1,75 @@
 [
   {
+    "id": "33ea95e46a2d31861c28",
+    "title": "Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE42QlRuYlBZd0JObFcxWWtIYXJOQ0VadVpuTWZaRmtTTzFQLTVPTlVycGJkaDFhZjkxdWhqYW5fVkQ5V1B6REZBeHFqNW9mb19iSTF3SFBWUk90Nlo4RkVwSlNwYldfV0RZTHNfWDBtVlhNdFUtak1xRXhOdDN2WDdYc0VKMzNxM2ZabHJxcnZIMno1ODBsNkc1a1V6bEtiQW54OUZuaW1aUQ?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-27T15:05:00+00:00",
+    "detected_at": "2026-12-27T17:30:41.723778+00:00",
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 3,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": null,
+    "secondary_assets": [
+      "BTC",
+      "ETH",
+      "XRP",
+      "SOL"
+    ],
+    "context_assets": [],
+    "attribution_status": "multi_asset_or_unspecified",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto",
+      "ETH": "Crypto",
+      "XRP": "Crypto",
+      "SOL": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_primary_asset",
+    "detection_delay_minutes": 145.7,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "D",
+      "kind": "no_clear_asset_or_macro_link",
+      "delay_min": 145.7,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "delivered",
+    "price_reactions": {},
+    "alert_delivered_at": "2026-12-27T17:30:44.716829+00:00",
+    "alert_last_attempt_at": "2026-12-27T17:30:44.716844+00:00",
+    "alert_attempts": 1
+  },
+  {
     "id": "9a00bdc1b0ed51d62a40",
     "title": "Bitcoin Rises 7.74% in a Week, Market Enters New Week with Extreme Fear: Here’s the Key Data - Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NTkVfNGhMWjhNNVNOeWZHUFg1Vms5eEE3UktsTm9kZldXRS1pd05jMXpKNXV0U18waGtvb1pHSjJSd3Z3MTU0YzhtMWVrUEhkNFh5VHBsT2Y?oc=5",
@@ -246,6 +316,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-27T17:30:43.704700+00:00",
+          "returns_pct": {
+            "ETH": 0.1223,
+            "BTC": -0.0161,
+            "SOL": -0.0165
+          },
+          "asset_elapsed_min": {
+            "ETH": 15.0157,
+            "BTC": 15.0164,
+            "SOL": 15.0125
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.1384,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -262,7 +352,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 1596.33,
+            "observed_at": "2026-12-27T17:30:43.159404+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1223,
+            "benchmark_return_pct": -0.0161,
+            "excess_return_pct": 0.1384
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 49885.81,
@@ -442,6 +546,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.03,
+          "observed_at": "2026-12-27T17:30:43.704751+00:00",
+          "returns_pct": {
+            "BTC": -0.0161,
+            "ETH": 0.1223,
+            "SOL": -0.0165
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0164,
+            "ETH": 15.0157,
+            "SOL": 15.0125
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -458,7 +582,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49877.76,
+            "observed_at": "2026-12-27T17:30:42.985154+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0161
+          }
+        }
       }
     }
   },
@@ -1506,6 +1642,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.01,
+          "observed_at": "2026-12-27T17:30:43.704816+00:00",
+          "returns_pct": {
+            "ADA": 0.0239,
+            "BTC": 0.0618,
+            "ETH": 0.128
+          },
+          "asset_elapsed_min": {
+            "ADA": 59.9995,
+            "BTC": 59.9995,
+            "ETH": 60.0002
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0379,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1535,6 +1691,19 @@
             "change_pct": 0.1911,
             "benchmark_return_pct": 0.0815,
             "excess_return_pct": 0.1096
+          },
+          "60": {
+            "price": 0.12563,
+            "observed_at": "2026-12-27T17:30:42.933871+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0239,
+            "benchmark_return_pct": 0.0618,
+            "excess_return_pct": -0.0379
           }
         },
         "benchmark_asset": "BTC",
@@ -263133,56 +263302,5 @@
         }
       }
     }
-  },
-  {
-    "id": "72baaca33c68d160fa84",
-    "title": "Senate Confirms Four SEC and CFTC Commissioners - www.blockhead.co",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQckk0ekNaNmJtWVJhWEx1UjV1cVFQYVVsYWt6RXhqbERMZnNNWHowVDFJQ2RlZFRhQUtrZ2xyZWhqZ25KZWlBaU1ONDNFWml0SUFSUlhrU3F3UEY2Y0N1U1JTMEFSVFdxT0ZBejZqdGVBcGZBMG1uVWJPZ3lfYWsybWJfMWRNcjZiS3B0Mw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-21T06:43:15+00:00",
-    "detected_at": "2026-12-21T06:45:37.241876+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 2.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 2.37,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
