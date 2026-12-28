@@ -1,5 +1,110 @@
 [
   {
+    "id": "3fb61d8f901be21bf28d",
+    "title": "Hackers exploit Coinbase platform bug amid USD 10 billion crypto thefts in 2026 - internationalfinance.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1BRWHdfck50M1VuU0Q2SUdLTEhDYmFKeWhPazJIOG9zT2VxQTBMWlk2eEVON0o4T2hMalpET1p0RHVNeGRoZ0x1TGRUMG5DcnFpZWtPaXV3TlowQnhIUDNVQWFKQ3NkN0V5Slk1SUxsVGFwTWUxUFlFZUZqcmkwX1V1UE0wZW9FUkozQndvSUVzYVRYTzRNOWxxTnc2Yml2STRod1NHTjIxZlpFWXFiTmJBZTBmUGZhZGxVV2Npcw?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-28T09:45:52+00:00",
+    "detected_at": "2026-12-28T10:35:35.089741+00:00",
+    "assets": [
+      "COIN"
+    ],
+    "market": "Stocks",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "COIN",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "COIN": "Stocks"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 49.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 49.72,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "COIN",
+        "BTC",
+        "QQQ",
+        "SPY"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48177.9,
+          "observed_at": "2026-12-28T10:35:36.814969+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "COIN": {
+        "baseline": {
+          "price": 101.72,
+          "observed_at": "2026-12-28T10:35:36.890612+00:00",
+          "quote_at": "2026-12-24T18:00:01+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        },
+        "followups": {},
+        "benchmark_asset": "SPY",
+        "benchmark_baseline": {
+          "price": 740.23,
+          "observed_at": "2026-12-28T10:35:37.544276+00:00",
+          "quote_at": "2026-12-24T18:00:00+00:00",
+          "source": "Yahoo Finance chart indicative USD",
+          "currency": "USD",
+          "session": "outside_regular_hours",
+          "valid_for_reaction": false,
+          "freshness": "stale_or_unverified"
+        }
+      }
+    }
+  },
+  {
     "id": "e4dd5be5a09dee620d4d",
     "title": "US equity funds record their largest weekly inflow in five weeks - Rock Hill Herald",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekJ0RFRFMVgybEU3d0c4UzNVVk02UkRJSGVDajd1OXA1S1V3dlNhTVVuMGZFa09NN3RTOVJRYUViUWNBZEh4NDZHUURFNVhXb2FEbGd1U3FxTjVnbWY2dEpJRUhTclhjUFE2LVM3WnNJTk5yN1BYNVJFR05nZkduR09uRQ?oc=5",
@@ -412,6 +517,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.07,
+          "observed_at": "2026-12-28T10:35:37.711843+00:00",
+          "returns_pct": {
+            "BTC": -0.2013,
+            "ETH": -0.1264,
+            "SOL": -0.3237
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0503,
+            "ETH": 15.0527,
+            "SOL": 15.0551
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -428,7 +553,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48177.9,
+            "observed_at": "2026-12-28T10:35:36.814969+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.2013
+          }
+        }
       }
     }
   },
@@ -582,7 +719,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48177.9,
+            "observed_at": "2026-12-28T10:35:36.814969+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1811
+          }
+        }
       }
     }
   },
@@ -735,7 +884,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48177.9,
+            "observed_at": "2026-12-28T10:35:36.814969+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.1811
+          }
+        }
       }
     }
   },
@@ -260000,57 +260161,5 @@
         }
       }
     }
-  },
-  {
-    "id": "e7619d6fc526cf08c18c",
-    "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORU8yVWlMaTlkYVJ4cWwyYmFiRGtyTEo1SHZWSmN4ZGNDNVBDOWcxUnItWS1ZckJSblhySXJKS2dEVHpMQ0pBWkp3YWZTeFJtUjNUeGxXd3IyQlVMcUxRX3hzamN1aDBkN1BiNEFBT3lGMHNsbTQ0WHNUQ3VXSGJoXzNtdmJfZFp0RERJYjRKcS1EQklmNDVHLW9TU05jQUhMZzhiSFZB?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-21T17:07:02+00:00",
-    "detected_at": "2026-12-21T17:30:48.477084+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 23.8,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 23.77,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
