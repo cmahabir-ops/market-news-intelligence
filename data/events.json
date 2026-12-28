@@ -1,5 +1,117 @@
 [
   {
+    "id": "e1d543a94866e3282726",
+    "title": "Bitcoin Price Prediction Ahead of Fed Minutes and Key US Economic Data - CoinGape",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVVTWGZtRE5VYXhhV1ZUVTBLZkJJOGRoYWhKcGcwOGtLeUNQWFprVWJZdkZnOGp4VE83enJUZVBXYkJwa0ZwdTZ1eTVYdUxIeXpVaUQ0eWM2YWhRSHpfUXlobDNVMHg3RHh6RUprSEFlbkp3RERDWHhqbnlCSWJ5YWRVTDlOSnFZVy1Qb21NekdJZHExQXhCYXhuQTlYcDhUZlE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-28T09:14:16+00:00",
+    "detected_at": "2026-12-28T09:20:59.693286+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "commentary_or_price_recap",
+    "detection_delay_minutes": 6.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 6.73,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48232.44,
+          "observed_at": "2026-12-28T09:21:00.969718+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1534.35,
+          "observed_at": "2026-12-28T09:21:01.137494+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 58.67,
+          "observed_at": "2026-12-28T09:21:01.352743+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48232.44,
+          "observed_at": "2026-12-28T09:21:00.969718+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "a87e6992a395fb515b36",
     "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYThBMHhaVy1vdzJ5d1pPNVdncDVMc1FOMzBCUWVfc29UQ0NEN0pPN000UHdwMUJWMVJVOHRvUWk3LXRMbElrNWxIcGNEa1dObHpKa1ltRnVhS2trem1tLXBRWkRfYl9NZWIzc3g1MWpneGxDTlJNZ3pYUno3dmRGS1BtaldpQ01jQ2xTdHNLSGZKUUlYWFI1ZA?oc=5",
@@ -92,7 +204,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.14,
+          "observed_at": "2026-12-28T09:21:01.543436+00:00",
+          "returns_pct": {
+            "BTC": 0.1957,
+            "ETH": 0.1632,
+            "SOL": 0.1707
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1255,
+            "ETH": 5.1255,
+            "SOL": 5.1252
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -526,6 +659,26 @@
           "positive_assets": 0,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.38,
+          "observed_at": "2026-12-28T09:21:01.543496+00:00",
+          "returns_pct": {
+            "BTC": 0.1447,
+            "ETH": 0.1148,
+            "SOL": 0.1878
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.3729,
+            "ETH": 15.3731,
+            "SOL": 15.3711
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -542,7 +695,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48232.44,
+            "observed_at": "2026-12-28T09:21:00.969718+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1447
+          }
+        }
       }
     }
   },
@@ -260230,57 +260395,5 @@
     "alert_delivered_at": "2026-12-21T16:55:50.600702+00:00",
     "alert_last_attempt_at": "2026-12-21T16:55:50.600717+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "e12ac118f57cb83bc23c",
-    "title": "Dow Jones futures tick higher despite AI concerns and hawkish Fed expectations - www.tmgm.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemktemxLQXN2OXZiWm5LYmVNMGVmYU41SGEzdUNCdERIb1pobFdBSnBKRnBXc0dlYzBoYWE1VS1mbmgxTk1Gc1BUcU1VUjNTTXAwQnJ1WHdZdGZuTnNLamFyeFJWbVZZaXlZYVd1dWNub09oQ1NKMndFOE5Ldkp1Z2NYMDM5VzZvUlVkVmpzRnptb0xrbWdmWWtqNjVlampsckZZS2dWYXhNbzBWZjFaanR2SVVGR0tiYTFlam5vQlQtZE12X2NxTmE4bS0xZGs?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-21T09:14:45+00:00",
-    "detected_at": "2026-12-21T16:55:48.581966+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 461.1,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 461.06,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
