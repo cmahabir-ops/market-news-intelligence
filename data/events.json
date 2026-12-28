@@ -1,5 +1,117 @@
 [
   {
+    "id": "e88721f2ee12ece1dc74",
+    "title": "Bitcoin falls below $48,500 as US chip curbs on China hit risk appetite - PrimeXBT",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT19lN0sxWFBhbmpUY3U5TjFRSk1HVHZGRTJNbEhLNmRaUWlQU1M0MXljemh2MFkzUWJITzNYUlMzZHBLNU5TbC1xWjRJVXV5WGduRzZpTmxLSGJyWTQwM1NPYmNfcUZrNFIwOGtza1pVc0hWZlBCQlM2azl0RTFpMHAzMnRKd3VhRTZnUndtVmNqaG9iM2pxc19ucnY?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-28T07:02:04+00:00",
+    "detected_at": "2026-12-28T07:10:41.389570+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "commentary_or_price_recap",
+    "detection_delay_minutes": 8.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 8.62,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48124.56,
+          "observed_at": "2026-12-28T07:10:42.801741+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1539.28,
+          "observed_at": "2026-12-28T07:10:42.948187+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 58.6,
+          "observed_at": "2026-12-28T07:10:43.314911+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48124.56,
+          "observed_at": "2026-12-28T07:10:42.801741+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "0bb237cb3ed124903872",
     "title": "North Korean hackers use U.S. AI tools to steal $400 million in cryptocurrency - Korea JoongAng Daily",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlE2WVc3SEZKVWxmazlLdHY1aFU3YU4xYm41Wkg1dFZrc0FLNjZTX01mbXVyd0l4WUczZW9jeDhBWGM3ZmZGQkNia2lJUldnZ0JQWXdZTmZxandPMjFHQ1BVdE43Y0hhNGs0X3pLbEhwWXgtM1VSU01qZFdoU3BZM2pGQkNoVXdhdmhhUGIxZWxGUndCNUJzWnYzX0xCVHpTMEdBNzBqNkgyaWZ6SXpPVmFmOG1mZEFaWWEwZlVvVVkybWc?oc=5",
@@ -145,7 +257,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.96,
+          "observed_at": "2026-12-28T07:10:43.550989+00:00",
+          "returns_pct": {
+            "BTC": -0.5413,
+            "ETH": -0.5003,
+            "SOL": -0.5262
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.9525,
+            "ETH": 4.9529,
+            "SOL": 4.9564
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -2291,6 +2424,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.93,
+          "observed_at": "2026-12-28T07:10:43.551174+00:00",
+          "returns_pct": {
+            "BTC": -0.4961,
+            "ETH": -1.0058,
+            "SOL": -0.8292
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9213,
+            "ETH": 59.9203,
+            "SOL": 59.9202
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -2456,6 +2609,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.93,
+          "observed_at": "2026-12-28T07:10:43.551205+00:00",
+          "returns_pct": {
+            "BTC": -0.4961,
+            "ETH": -1.0058,
+            "SOL": -0.8292
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9213,
+            "ETH": 59.9203,
+            "SOL": 59.9202
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -260574,58 +260747,6 @@
       "tier": "D",
       "kind": "no_clear_asset_or_macro_link",
       "delay_min": 20.93,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "a27fc3989628a6adc138",
-    "title": "Robinhood Seeks US National Trust Bank Charter for Crypto Custody - Banking Exchange",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckIzUkMyX1M4WlZZTnFVNFl6MVFSVEFJR0FhcVJDV2RqVGE1ckR3WTNQQXdfc2ZkYWVWc0htaVhhZTA5MVh1RER3MXJ3QnNWU0ZaRnhVWHotM0ZVUlJCLXdtcjNHTE5pdG1jdGI4emVjTExpSDExOVBKLWRTX2ZOVEFUWEJIMlVDWEJ3WHh3VmdtbEE5bFlUYVJFcmZiX2dxWVR1ZHJpWTN1NzcxbThNNGkzal9oX2RWU0E?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-21T14:12:42+00:00",
-    "detected_at": "2026-12-21T15:35:38.970002+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 82.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 82.95,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
