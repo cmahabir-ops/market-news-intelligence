@@ -1,5 +1,117 @@
 [
   {
+    "id": "f035968fd596bf0ca4d0",
+    "title": "Bitcoin falls below $48,000 after US strikes Cuba - grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzNyMEpxTGRxQnBNS1RFNkdOcFVYdmdZNm5mdGpobkRkdzZyNTJuT09keEhib3JfNWRscG9VTW54TlQxYlRBbE9sWU1WUTBZMkRnNGhwSUtsaHdhMWZSblpsdmg4ajNBa0JaUFhFdlBBR21sdE9zamI4SWlaWm9tQktORG10MnpzVWpNUGZmU05pYU9jWUVmbG5MeDBBc3pSbUtkb1RQVnF1M200blBpZnU5V2NlVkw4S0RXRkRpc1pyangtRDZzcWJBTVk?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-29T03:39:29+00:00",
+    "detected_at": "2026-12-29T03:40:39.730062+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "commentary_or_price_recap",
+    "detection_delay_minutes": 1.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 1.18,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 49036.71,
+          "observed_at": "2026-12-29T03:40:40.873780+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1580.49,
+          "observed_at": "2026-12-29T03:40:41.032226+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 60.17,
+          "observed_at": "2026-12-29T03:40:41.185521+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 49036.71,
+          "observed_at": "2026-12-29T03:40:40.873780+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "1f125621c391365850e9",
     "title": "SEC rejects claim that scrapping trade-through rule was a favor to crypto - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tZFlvX1l4TmtuZExBeG42MVZqUFNJWkdrdXJEMTV0VC1weW9nVEhRWlFjZlBLRGRncTBpT3JNcXJZeHBDekpfeHI1MU5Fdl9BME5xUkpyUi1GcDcycWtpUHM5M2Z3REtBLUxWaTVIMzFtMktL?oc=5",
@@ -144,7 +256,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.1,
+          "observed_at": "2026-12-29T03:40:41.343978+00:00",
+          "returns_pct": {
+            "BTC": 0.115,
+            "ETH": 0.0969,
+            "SOL": 0.1165
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0884,
+            "ETH": 5.0861,
+            "SOL": 5.0814
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -260,7 +393,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.1,
+          "observed_at": "2026-12-29T03:40:41.344025+00:00",
+          "returns_pct": {
+            "BTC": 0.115,
+            "ETH": 0.0969,
+            "SOL": 0.1165
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0884,
+            "ETH": 5.0861,
+            "SOL": 5.0814
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -376,6 +530,26 @@
         "5": {
           "status": "missed_window",
           "elapsed_min": 9.91
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 14.99,
+          "observed_at": "2026-12-29T03:40:41.344058+00:00",
+          "returns_pct": {
+            "ETH": 0.2308,
+            "BTC": 0.2376,
+            "SOL": 0.1832
+          },
+          "asset_elapsed_min": {
+            "ETH": 14.976,
+            "BTC": 14.9772,
+            "SOL": 14.9756
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0068,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -262159,58 +262333,6 @@
       "review_candidate": false,
       "exclusions": [
         "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "7cc89c43f232c1abb452",
-    "title": "Chip Curbs Could Become Headwind To Market Growth, JP Morgan Strategist Says — Flags Longer Fed Hiking Cycle As Key Risk - Stocktwits",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMUdTWGM4SUhMTHNseElqWXdKVVR5YUpTT0VrLXlTUTFqVThaVW9sYVFxb2drX3RjODA5ZWhpbzc0d2MyWldTN2dLSFdDeVh2dzQyVGJJS1RqOGR3RHhubzJKdkJlVTd6T1NwZDJ4TkZYbkJ3bjN1YjBqcUlEdnZYLS1kUTFRVDBxT2kxdUk1NkNjcVZXWXBUN3NRN1RDUlU0MGM2ZHpyYVktU3hXeVcydjFWUGs1a3NXVGhMOHkycTlvcDJaaGVlM25yTkpwcmtJNkNxWmwtWnIxUl81UE5VMzQtRElvQzBjMVFqOVJPaUJQTDN1VzlySm5FcXZoMDYzZEkxcUZSc09lLWtkbkE?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-22T13:40:16+00:00",
-    "detected_at": "2026-12-22T14:05:40.708244+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 25.4,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "commentary_or_speculation",
-      "delay_min": 25.41,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
         "original_source_unverified"
       ],
       "forecast_ready": false
