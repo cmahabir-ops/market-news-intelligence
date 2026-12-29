@@ -1,11 +1,14 @@
 {
-  "started_at": "2026-12-29T08:30:49.490529+00:00",
+  "started_at": "2026-12-29T08:35:32.986957+00:00",
   "feeds": [
     {
       "source": "Google News - Markets",
-      "status": "error",
-      "error_type": "HTTPError",
-      "duration_seconds": 0.4
+      "status": "ok",
+      "entries": 40,
+      "dated": 40,
+      "http": 200,
+      "processed_limit": 40,
+      "duration_seconds": 0.39
     },
     {
       "source": "Google News - Crypto",
@@ -18,12 +21,9 @@
     },
     {
       "source": "Federal Reserve Press Releases",
-      "status": "ok",
-      "entries": 20,
-      "dated": 20,
-      "http": 200,
-      "processed_limit": 20,
-      "duration_seconds": 0.11
+      "status": "error",
+      "error_type": "HTTPError",
+      "duration_seconds": 0.13
     },
     {
       "source": "SEC Press Releases",
@@ -32,7 +32,7 @@
       "dated": 25,
       "http": 200,
       "processed_limit": 25,
-      "duration_seconds": 0.14
+      "duration_seconds": 0.08
     },
     {
       "source": "BLS Latest Economic Indicators",
@@ -41,7 +41,7 @@
       "dated": 1,
       "http": 200,
       "processed_limit": 1,
-      "duration_seconds": 0.19
+      "duration_seconds": 0.2
     },
     {
       "source": "Federal Reserve Speeches and Testimony",
@@ -50,7 +50,7 @@
       "dated": 15,
       "http": 200,
       "processed_limit": 15,
-      "duration_seconds": 0.13
+      "duration_seconds": 0.09
     },
     {
       "source": "NVIDIA Official Press Releases",
@@ -59,7 +59,7 @@
       "dated": 20,
       "http": 200,
       "processed_limit": 20,
-      "duration_seconds": 0.26
+      "duration_seconds": 0.37
     }
   ],
   "edgar": [
@@ -99,7 +99,7 @@
       "filings": 1
     }
   ],
-  "completed_at": "2026-12-29T08:30:54.658742+00:00",
+  "completed_at": "2026-12-29T08:35:37.381284+00:00",
   "new_events": 1,
   "total_events": 2000,
   "alert_failures": 0
