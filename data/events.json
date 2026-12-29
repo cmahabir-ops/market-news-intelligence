@@ -1,5 +1,118 @@
 [
   {
+    "id": "248d4469dd05ab90dc10",
+    "title": "On the Chain: Bitcoin slips below US$48,000 as year-end uncertainty weighs on crypto - Proactive financial news",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGZVR3BMeWdTWWI1Q3NaVHFxd1ZBTVZCVm9MdGVDVmtRakVSYXhlRWZrcl9GZmUzM1FIXzk0MExpcndxcHU1bnNnaEZVU0dkM203TXlQc2RERmlhaGI2VS1ERlFONFhXSnlnUDBnN0NzX214SzhoekF6T1FuZFp1c0JnWUE2UTF6c2U0QVNSaW9YU3FkQ3RhLV85S0hrLTFBSmdoTV9qbEFSMUVBdG9YanpPQlJUWkFKNkZWbFBPQXQ3a3lnUUUwdWc4UWhhbFJFWXhJNUdsNFNHMk1fWmxaV09ReGdyOVZOTkE?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-29T02:13:00+00:00",
+    "detected_at": "2026-12-29T04:40:44.459994+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 147.7,
+    "freshness_status": "late_or_invalid",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 147.74,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 49114.02,
+          "observed_at": "2026-12-29T04:40:45.803962+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1579.7,
+          "observed_at": "2026-12-29T04:40:45.985305+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 60.12,
+          "observed_at": "2026-12-29T04:40:46.181501+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 49114.02,
+          "observed_at": "2026-12-29T04:40:45.803962+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "b1115c9ed797cb82de41",
     "title": "Fidelity’s Jurrien Timmer expects Bitcoin to rise with stocks in 2027 - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tV2pNREg1RHZKRkptczRXVDljVEpUbzA5enR1N19RejZ3Sk5JOWhpWGpJR2FTRUt0VTVEZk0weW05aWEzSEVpb0laUmdCbTVlUHh3cEFUMGlZX3VDSUJXdGxJaWdKaXYxN3BoZ0ZCUmdLUEk?oc=5",
@@ -93,7 +206,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.06,
+          "observed_at": "2026-12-29T04:40:46.337620+00:00",
+          "returns_pct": {
+            "BTC": -0.0902,
+            "ETH": -0.0765,
+            "SOL": -0.0166
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0558,
+            "ETH": 5.0564,
+            "SOL": 5.0569
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -528,6 +662,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.09,
+          "observed_at": "2026-12-29T04:40:46.337684+00:00",
+          "returns_pct": {
+            "BTC": 0.1577,
+            "ETH": -0.05,
+            "SOL": -0.0831
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.0822,
+            "ETH": 60.0826,
+            "SOL": 60.0833
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -555,6 +709,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.1248
+          },
+          "60": {
+            "price": 49114.02,
+            "observed_at": "2026-12-29T04:40:45.803962+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1577
           }
         }
       }
@@ -262809,74 +262974,5 @@
         }
       }
     }
-  },
-  {
-    "id": "8fca9be3c7328e3a6644",
-    "title": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 - Coinpaper",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHlERGhScmhJVXlaY3pXRW5MZHpHUms0UWtBMVdscXBvUlNRQko1dWpkdjdIS000aDdrcDF2NjlmRzd6WmRsLVpHb1dscHRIb0RGb3dSQU1uaUVuelUzMkRkSmRwNFRtSUJZWnBOVTI2OGVVVGptaTJDZjEySDJpa2FaTzctV25oVnpTZlFOa2ZVNjhDUHNEeXBTSGtHNUVDN21sQw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-22T14:17:06+00:00",
-    "detected_at": "2026-12-22T14:20:34.503179+00:00",
-    "assets": [
-      "BTC",
-      "ETH",
-      "SOL",
-      "XRP"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "XRP",
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "XRP": "Crypto",
-      "BTC": "Crypto",
-      "ETH": "Crypto",
-      "SOL": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 3.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 3.48,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-22T14:20:36.660308+00:00",
-    "alert_last_attempt_at": "2026-12-22T14:20:36.660325+00:00",
-    "alert_attempts": 1
   }
 ]
