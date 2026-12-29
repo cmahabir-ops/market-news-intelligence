@@ -1,5 +1,118 @@
 [
   {
+    "id": "fdec7cdbad0e6959bf0b",
+    "title": "Kazakhstan Says Some Bitcoin Mined Under a State Program Is Going Into Its Crypto Reserve - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3ViV0dHcTRDdHYwWEVHS0JhM0E2akgtS2drME1sWDMyOUJnZzk4djI3QzBld2pZZGd4YVVRbDZHUF9ITS1YSklSOVV5akF0em9jMF84cFEzel9aV3liMTJDX3J0aGNSa3NYYkVKNF9uNjZmRU04OTVmVzhNMGVqUzdGb0RWUEtJeE5nYkVOSkRpamdQNGtUbElnd0NVd1F3c1E?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-29T22:50:00+00:00",
+    "detected_at": "2026-12-29T23:05:38.812607+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 15.6,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 15.65,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48134.69,
+          "observed_at": "2026-12-29T23:05:40.631907+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1537.0,
+          "observed_at": "2026-12-29T23:05:40.966538+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.45,
+          "observed_at": "2026-12-29T23:05:41.356751+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48134.69,
+          "observed_at": "2026-12-29T23:05:40.631907+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "8dead8205c17aa978eae",
     "title": "Ellington Financial (EFC) Book Value Slipped. What’s Still Working? - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbi13UW5ENnVRek1nVU5ZMWI1VzBsNTVhR1ZuMV9wMThVX3NGODE3WEZiMzJhdGNLSlM3eGFkSm5rWG5KNnQ3VVhYVWRKM3A5ZU1wVHBpZDRtSDBwSDd5MDhaYmRoSkpkLVdFRjVUcFFPV1JGaVZLRFVlTWlzZE5VeFBPSGxKM2VmWnlwYXhWX1pGRW91YV9OTVV1SmpQTHVU?oc=5",
@@ -3038,6 +3151,26 @@
           "primary_excess_return_pct": null,
           "positive_assets": 3,
           "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.92,
+          "observed_at": "2026-12-29T23:05:41.667764+00:00",
+          "returns_pct": {
+            "BTC": 0.2121,
+            "ETH": -0.0026,
+            "SOL": 0.4053
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9004,
+            "ETH": 59.9019,
+            "SOL": 59.9042
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
@@ -7795,6 +7928,19 @@
             "change_pct": 0.2396,
             "benchmark_return_pct": -0.0498,
             "excess_return_pct": 0.2894
+          },
+          "240": {
+            "price": 0.04625,
+            "observed_at": "2026-12-29T23:05:40.882307+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.7406,
+            "benchmark_return_pct": 0.5332,
+            "excess_return_pct": 0.2074
           }
         },
         "benchmark_asset": "BTC",
@@ -261139,68 +261285,5 @@
         }
       }
     }
-  },
-  {
-    "id": "79f53404f490a5866746",
-    "title": "Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHk4ZW1VQlgybDF0cFVjb2FtSDctNms2Rl9TYnp1MW56RUhJVnROblN0clRGU0xIODlEQXkxVzgzUzVmZ29RTjRXbzgzLVJaVXMxVkhpQmRIRXMyUWd5Ny1SVHVVeXdQcmhQOXZGN3U0Z3lCeEFEMEdkTjVPckdsYjhHUVRSc1BGLVloVzBtY2pIcnZETlhqcDl1czRCUVVNNURUM3paUV9sN29fM1owUklScW1EQ3RE?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-23T12:33:08+00:00",
-    "detected_at": "2026-12-23T12:40:36.616053+00:00",
-    "assets": [
-      "BTC",
-      "ETH"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 7.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 7.48,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-23T12:40:40.538051+00:00",
-    "alert_last_attempt_at": "2026-12-23T12:40:40.538068+00:00",
-    "alert_attempts": 1
   }
 ]
