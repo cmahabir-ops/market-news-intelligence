@@ -176,6 +176,26 @@
           "positive_assets": 2,
           "negative_assets": 1,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.05,
+          "observed_at": "2026-12-29T21:40:48.312851+00:00",
+          "returns_pct": {
+            "DOGE": 0.0,
+            "BTC": 0.0878,
+            "ETH": 0.101
+          },
+          "asset_elapsed_min": {
+            "DOGE": 15.0416,
+            "BTC": 15.0446,
+            "ETH": 15.0411
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0878,
+          "positive_assets": 2,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -192,7 +212,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.04613,
+            "observed_at": "2026-12-29T21:40:47.950972+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0,
+            "benchmark_return_pct": 0.0878,
+            "excess_return_pct": -0.0878
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 47948.89,
@@ -1131,6 +1165,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": 0.0502
+          },
+          "60": {
+            "price": 47991.01,
+            "observed_at": "2026-12-29T21:40:47.840157+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.2511
           }
         }
       }
