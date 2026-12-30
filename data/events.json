@@ -1,5 +1,117 @@
 [
   {
+    "id": "92e929d76a81932dc5d7",
+    "title": "PayPay Integrates Bitcoin Payments as Korea's Merger Review Drags On - 조선일보",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnJNUEdzcWRqWE5iOGJtUGhMdW9Sa2psM3BGZFVzUXB2dDBndjNVWE1INXc1Nk9GV29ITmhUcXJDRjJ1WURia0cyZV9oRjZFR3Naa1cwWkJEdlFjUzdPZnJfX2Q5eVV6VFRERUZuY2ttdFZOMmV4Znd4RDRlald3RWh4czgyUVVM?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-30T03:05:12+00:00",
+    "detected_at": "2026-12-30T03:10:40.350026+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 5.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 5.47,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48228.61,
+          "observed_at": "2026-12-30T03:10:41.412537+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1545.94,
+          "observed_at": "2026-12-30T03:10:41.579538+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 59.44,
+          "observed_at": "2026-12-30T03:10:41.752436+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48228.61,
+          "observed_at": "2026-12-30T03:10:41.412537+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "ecfce28ddd7f01e32833",
     "title": "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CWnF2V1RINWl6UFR3eWV4elloUVE2T0tpM2k2UWtwZUtOSW5sRnRwTEpWX0Q0QUlxYllPRTZaNEtiYmU5cUlGNXlCTVY0UzlFX1VXQzhud0NIM3MwREo1U0VnNlNFSXNz?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.02,
+          "observed_at": "2026-12-30T03:10:41.921428+00:00",
+          "returns_pct": {
+            "BTC": 0.0781,
+            "ETH": 0.0628,
+            "SOL": 0.0337
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.0133,
+            "ETH": 5.0119,
+            "SOL": 5.0109
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -261672,200 +261805,6 @@
       "forecast_ready": false
     },
     "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "e36dff769ae6e3afe3bd",
-    "title": "Fed Rate Hike Forecast for 2027 Raises Fresh Concerns Over Wall Street's AI-Driven Stock Market Boom - International Business Times UK",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfem52Y29Fd2pCUGlWN1NEdUNQYnFuNEU4cVlMUUxIa3JrbVg5WWdPMUdWdV9nbVhCUExtLWFjbkdBX1V0amJNYmJ3ckN2OWVCd00zZzBDazZqSGREZUprS2xSY0dzdVVRaHVwWi1NQVQxekU3WlVuZVhacw?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-23T14:55:55+00:00",
-    "detected_at": "2026-12-23T15:30:46.845651+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 2,
-    "rationale": "Headline contains potentially negative catalysts. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Potentially bearish",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 34.9,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": "central_bank_rate_decision",
-    "macro_status": "candidate_context",
-    "macro_benchmarks": [
-      "SPY",
-      "QQQ",
-      "BTC"
-    ],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "C",
-      "kind": "reaction_or_unclassified",
-      "delay_min": 34.86,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "cross_market_impact": {
-      "method": "scan_snapshots_v3_5_1",
-      "assets": [
-        "SPY",
-        "QQQ",
-        "SMH",
-        "XLK",
-        "BTC"
-      ],
-      "status": "tracking",
-      "baseline": {
-        "SPY": {
-          "price": 729.23,
-          "observed_at": "2026-12-23T15:30:48.676789+00:00",
-          "quote_at": "2026-12-23T15:30:47+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "QQQ": {
-          "price": 671.06,
-          "observed_at": "2026-12-23T15:30:48.540655+00:00",
-          "quote_at": "2026-12-23T15:30:41+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "SMH": {
-          "price": 441.198,
-          "observed_at": "2026-12-23T15:30:48.584870+00:00",
-          "quote_at": "2026-12-23T15:30:44+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "XLK": {
-          "price": 164.5,
-          "observed_at": "2026-12-23T15:30:48.752256+00:00",
-          "quote_at": "2026-12-23T15:30:43+00:00",
-          "source": "Yahoo Finance chart indicative USD",
-          "currency": "USD",
-          "session": "regular_candidate",
-          "valid_for_reaction": true,
-          "freshness": "recent"
-        },
-        "BTC": {
-          "price": 46290.19,
-          "observed_at": "2026-12-23T15:30:48.194902+00:00",
-          "quote_at": null,
-          "source": "Coinbase public spot indicative USD",
-          "currency": "USD",
-          "session": "continuous",
-          "valid_for_reaction": true,
-          "freshness": "provider_timestamp_unavailable"
-        }
-      },
-      "windows": {
-        "5": {
-          "status": "observed",
-          "elapsed_min": 5.11,
-          "observed_at": "2026-12-23T15:35:55.034388+00:00",
-          "returns_pct": {
-            "SPY": 0.0082,
-            "QQQ": 0.0566,
-            "SMH": -0.1333,
-            "XLK": 0.0,
-            "BTC": 0.0318
-          },
-          "asset_elapsed_min": {
-            "SPY": 5.1022,
-            "QQQ": 5.0976,
-            "SMH": 5.0976,
-            "XLK": 5.103,
-            "BTC": 5.0997
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 3,
-          "negative_assets": 1,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "15": {
-          "status": "observed",
-          "elapsed_min": 14.94,
-          "observed_at": "2026-12-23T15:45:44.835306+00:00",
-          "returns_pct": {
-            "SPY": 0.0699,
-            "QQQ": 0.1326,
-            "SMH": 0.0639,
-            "XLK": 0.1277,
-            "BTC": 0.1229
-          },
-          "asset_elapsed_min": {
-            "SPY": 14.9323,
-            "QQQ": 14.9327,
-            "SMH": 14.9323,
-            "XLK": 14.9332,
-            "BTC": 14.9352
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 5,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        },
-        "60": {
-          "status": "observed",
-          "elapsed_min": 60.13,
-          "observed_at": "2026-12-23T16:30:56.091426+00:00",
-          "returns_pct": {
-            "SPY": 0.0528,
-            "QQQ": 0.1386,
-            "SMH": 0.2656,
-            "XLK": 0.2158,
-            "BTC": 0.9214
-          },
-          "asset_elapsed_min": {
-            "SPY": 60.1206,
-            "QQQ": 60.1201,
-            "SMH": 60.1204,
-            "XLK": 60.1207,
-            "BTC": 60.122
-          },
-          "benchmark": null,
-          "primary_excess_return_pct": null,
-          "positive_assets": 5,
-          "negative_assets": 0,
-          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
-        }
-      },
-      "detection_delay_eligible": false
-    },
     "price_reactions": {}
   }
 ]
