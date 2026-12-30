@@ -1,5 +1,119 @@
 [
   {
+    "id": "8ffb6c6b4e85a9e6bbb3",
+    "title": "Current price of Bitcoin for December 30, 2026 - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ydGNvRzY5emRObUlXTkhqNGdKMmdReW4wZlhvajZWYk05M1ltdG9hdW9ZMld4ZC10NEhvMzBtT0V6QnNfc3ZORk9fTFJmbGlHTGZBamlQTHY2Y3NRSTM0SnNCMm1ZVW8?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-30T13:15:00+00:00",
+    "detected_at": "2026-12-30T14:50:52.785776+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 95.9,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": "ef862d3ea0d920ff240f",
+    "duplicate_status": "possible_duplicate",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "commentary_or_speculation",
+      "delay_min": 95.88,
+      "fresh": false,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "late_or_invalid_feed_timestamp",
+        "possible_duplicate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 48851.66,
+          "observed_at": "2026-12-30T14:50:53.609108+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1583.29,
+          "observed_at": "2026-12-30T14:50:53.732344+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 60.42,
+          "observed_at": "2026-12-30T14:50:53.901419+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": false
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 48851.66,
+          "observed_at": "2026-12-30T14:50:53.609108+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "7802e217cced8d0ae438",
     "title": "USDT Takes Over 9% Of the Crypto Market : A Warning Sign For Bitcoin - Cointribune",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGhMdTN3VDNsVFB1YmxyWUZ6cng3M0t1MlJ3NjhUN2cwRy1waWNheTFwV2xvdUVtWG1aUlBtbnc1cjhrejBIakQ5TEFMT2hoVkhOaEVWNnlOTmtCekhPWDFUNnloM1lZOGYyM0ZFWmVKSEZ4UFZHU2ZpY0l0cHhGYnZJRnk2a1NndTVBVUI0enBjNjdlRFpnSWZKcDN5dw?oc=5",
@@ -93,7 +207,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.17,
+          "observed_at": "2026-12-30T14:50:54.027036+00:00",
+          "returns_pct": {
+            "BTC": -0.0775,
+            "ETH": 0.0032,
+            "SOL": -0.0331
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1671,
+            "ETH": 5.1659,
+            "SOL": 5.1655
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -280,7 +415,32 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.17,
+          "observed_at": "2026-12-30T14:50:54.027111+00:00",
+          "returns_pct": {
+            "SPY": -0.0455,
+            "QQQ": 0.0369,
+            "SMH": 0.1984,
+            "XLK": 0.1526,
+            "BTC": -0.0775
+          },
+          "asset_elapsed_min": {
+            "SPY": 5.1652,
+            "QQQ": 5.1648,
+            "SMH": 5.1654,
+            "XLK": 5.1645,
+            "BTC": 5.1671
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 2,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {}
@@ -1294,6 +1454,26 @@
           "positive_assets": 0,
           "negative_assets": 3,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.2,
+          "observed_at": "2026-12-30T14:50:54.027153+00:00",
+          "returns_pct": {
+            "BTC": 0.0124,
+            "ETH": -0.0423,
+            "SOL": 0.0331
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.1928,
+            "ETH": 15.189,
+            "SOL": 15.187
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -1310,7 +1490,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 48851.66,
+            "observed_at": "2026-12-30T14:50:53.609108+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0124
+          }
+        }
       }
     }
   },
@@ -6176,12 +6368,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 138.29,
+            "observed_at": "2026-12-30T14:50:53.758301+00:00",
+            "quote_at": "2026-12-30T14:50:49+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -1.3834,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": -1.3834
+          }
+        },
         "benchmark_asset": "QQQ",
         "benchmark_baseline": {
-          "price": 676.81,
-          "observed_at": "2026-12-30T14:45:43.887813+00:00",
-          "quote_at": "2026-12-30T14:45:38+00:00",
+          "price": 677.06,
+          "observed_at": "2026-12-30T14:50:53.776457+00:00",
+          "quote_at": "2026-12-30T14:50:51+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -10379,12 +10585,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 96.02,
+            "observed_at": "2026-12-30T14:50:53.633602+00:00",
+            "quote_at": "2026-12-30T14:50:50+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -2.3095,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": -2.3095
+          }
+        },
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 736.78,
-          "observed_at": "2026-12-30T14:45:44.016384+00:00",
-          "quote_at": "2026-12-30T14:45:43+00:00",
+          "price": 736.445,
+          "observed_at": "2026-12-30T14:50:53.929649+00:00",
+          "quote_at": "2026-12-30T14:50:47+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -14287,12 +14507,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 342.81,
+            "observed_at": "2026-12-30T14:50:53.503623+00:00",
+            "quote_at": "2026-12-30T14:50:47+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": 0.3395,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": 0.3395
+          }
+        },
         "benchmark_asset": "QQQ",
         "benchmark_baseline": {
-          "price": 676.81,
-          "observed_at": "2026-12-30T14:45:43.887813+00:00",
-          "quote_at": "2026-12-30T14:45:38+00:00",
+          "price": 677.06,
+          "observed_at": "2026-12-30T14:50:53.776457+00:00",
+          "quote_at": "2026-12-30T14:50:51+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -15511,12 +15745,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 96.02,
+            "observed_at": "2026-12-30T14:50:53.633602+00:00",
+            "quote_at": "2026-12-30T14:50:50+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -2.3095,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": -2.3095
+          }
+        },
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 736.78,
-          "observed_at": "2026-12-30T14:45:44.016384+00:00",
-          "quote_at": "2026-12-30T14:45:43+00:00",
+          "price": 736.445,
+          "observed_at": "2026-12-30T14:50:53.929649+00:00",
+          "quote_at": "2026-12-30T14:50:47+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -23943,12 +24191,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 138.29,
+            "observed_at": "2026-12-30T14:50:53.758301+00:00",
+            "quote_at": "2026-12-30T14:50:49+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -1.3834,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": -1.3834
+          }
+        },
         "benchmark_asset": "QQQ",
         "benchmark_baseline": {
-          "price": 676.81,
-          "observed_at": "2026-12-30T14:45:43.887813+00:00",
-          "quote_at": "2026-12-30T14:45:38+00:00",
+          "price": 677.06,
+          "observed_at": "2026-12-30T14:50:53.776457+00:00",
+          "quote_at": "2026-12-30T14:50:51+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -30321,12 +30583,26 @@
           "valid_for_reaction": true,
           "freshness": "recent"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 96.02,
+            "observed_at": "2026-12-30T14:50:53.633602+00:00",
+            "quote_at": "2026-12-30T14:50:50+00:00",
+            "source": "Yahoo Finance chart indicative USD",
+            "currency": "USD",
+            "session": "regular_candidate",
+            "valid_for_reaction": true,
+            "freshness": "recent",
+            "change_pct": -2.3095,
+            "benchmark_return_pct": 0.0,
+            "excess_return_pct": -2.3095
+          }
+        },
         "benchmark_asset": "SPY",
         "benchmark_baseline": {
-          "price": 736.78,
-          "observed_at": "2026-12-30T14:45:44.016384+00:00",
-          "quote_at": "2026-12-30T14:45:43+00:00",
+          "price": 736.445,
+          "observed_at": "2026-12-30T14:50:53.929649+00:00",
+          "quote_at": "2026-12-30T14:50:47+00:00",
           "source": "Yahoo Finance chart indicative USD",
           "currency": "USD",
           "session": "regular_candidate",
@@ -254837,56 +255113,5 @@
     "alert_delivered_at": "2026-12-24T08:31:11.417743+00:00",
     "alert_last_attempt_at": "2026-12-24T08:31:11.417758+00:00",
     "alert_attempts": 1
-  },
-  {
-    "id": "011ead733a0078aa9b25",
-    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs - The Block",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUXh5eC14T1p5Uy1ld1Z6RFI0OFJBQXRkSnJQZW4tT2pVRHlHY2FIZVRBSjVmVjM1REQzMTJEVkNCYnM3ZEhBd0FNbVU3MldEbHhDWHlSd2xBQVQzMDZWc1p5ZVZpMnNHYWtzRHZjNUp4YVhRYzRKRkFYNUxiQzNGc2NGYkRsZw?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-24T08:25:00+00:00",
-    "detected_at": "2026-12-24T08:31:08.465763+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 6.1,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 6.14,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
   }
 ]
