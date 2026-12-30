@@ -93,7 +93,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.14,
+          "observed_at": "2026-12-30T08:00:54.036679+00:00",
+          "returns_pct": {
+            "ETH": 0.0802,
+            "BTC": 0.0728,
+            "SOL": 0.0167
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.136,
+            "BTC": 5.1384,
+            "SOL": 5.1314
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0074,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
