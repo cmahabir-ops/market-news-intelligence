@@ -1,5 +1,117 @@
 [
   {
+    "id": "d267ebd4803c5ff6e0d4",
+    "title": "Eric Trump lost nearly $1B as his Bitcoin investment collapsed — is your portfolio exposed to the same costly risk? - MoneyWise.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzdvY0YyTzJvYzdQWGNPRWduWVYwdnVydEVMdU9PTVVHR3lId2tqRXlBalFrQWFpWDRPNnV2Sk8tMll0NDBRRFNYUWotOHhQMm0xbGZlM2VOMWtrZVN6T0N6VzJHREFoVTI3Zmp3aU41UWV5Z2ZZLXJEWjZlRmY1RWZyOHNNUGtldFo0NjhXX3I?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-31T13:33:09+00:00",
+    "detected_at": "2026-12-31T13:35:38.616363+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 2.5,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 2.49,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 50803.77,
+          "observed_at": "2026-12-31T13:35:40.129688+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1634.42,
+          "observed_at": "2026-12-31T13:35:40.292033+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 62.56,
+          "observed_at": "2026-12-31T13:35:40.394202+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 50803.77,
+          "observed_at": "2026-12-31T13:35:40.129688+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "1cbcad29a7eaed732106",
     "title": "Take an Exam to Buy Bitcoin: Russian Banks Officially Enter the Crypto Market - Substack",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zby1XaDVLZVNwSmw1RUdjck9WZUc1R3pBeG5rTWtDUGYwQ0htcEcxVVlINklGRnJBTDlBa0hJV2RHWDBWakY0allyR2lScW9oMUZmWG5oUEdrWEc2alZncU40TE41bk5FVFZqRzVSUkhDTDFW?oc=5",
@@ -92,7 +204,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 4.64,
+          "observed_at": "2026-12-31T13:35:40.601686+00:00",
+          "returns_pct": {
+            "BTC": -0.0633,
+            "ETH": 0.0018,
+            "SOL": 0.1441
+          },
+          "asset_elapsed_min": {
+            "BTC": 4.6302,
+            "ETH": 4.6299,
+            "SOL": 4.6289
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": true
     },
     "price_reactions": {
@@ -253453,57 +253586,6 @@
       "exclusions": [
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "72fcb0c6248eecfc93e6",
-    "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVF9DLTlxNGlhcldvWWp5VVpxcllta2hqNlRSdjF0UVlWWVNkUERIV2dYYXJlak5WYTZBaklRTEZCQ3d3elFNN3Rpb2ItUE5tallYU3B3ejFNT3l3RklzRmxFWVoxRkZCWEpTR3ZyUjYzNlVsN05KOThnTTFPWF9kYzRFM2k1aV9tcnF4MG9JbHpBMU95QlptekhfQWppTjc5UXJYNVhCaGxqcWZvNlYxcTNtM1c5RmZ2X0RQS0ZJcGQ3M2FOaVQyeg?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-25T12:00:02+00:00",
-    "detected_at": "2026-12-25T12:05:32.524089+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 5.5,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 5.51,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
