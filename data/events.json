@@ -1,5 +1,117 @@
 [
   {
+    "id": "e8551c95be592def790a",
+    "title": "Bitcoin's Rival Quantum Plans Get Past Their Main Sticking Point - Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFSHRZQTBpd0ppRXExWUVmM2dFMGN0ZTdINFpGUE5WamxoMzZaTVpNS2FLRUJQcUpJZnI4?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2026-12-31T12:59:02+00:00",
+    "detected_at": "2026-12-31T13:00:50.176560+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 1.8,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 1.8,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 50969.05,
+          "observed_at": "2026-12-31T13:00:51.806987+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1638.26,
+          "observed_at": "2026-12-31T13:00:52.164783+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 62.49,
+          "observed_at": "2026-12-31T13:00:52.448842+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 50969.05,
+          "observed_at": "2026-12-31T13:00:51.806987+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "c0faa052369e58706161",
     "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January - CryptoSlate",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkxBZlZoZzVoVnBXSnZ5VmFzbTRpcVNlZmdHTEFzdFpFUHV5SjBqNUp6ZjFoeUVZYXllaXltTy0ydUpNLXVTSlhBWVo5SHUzRHk3a2dMRDh6bzQ2ckcwbXNvMEUyY1RoWjYtaDRZaXZQbkVsV1g4Rjh1TDk2eEN0aGV4aVJNUHpndndhNzNfY2VnWE9PSVBmeXZXSFlmUjJ5VkJFVzBuWlBKdW9MLTRBa1pmM1lFUQ?oc=5",
@@ -93,7 +205,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-31T13:00:52.873145+00:00",
+          "returns_pct": {
+            "BTC": 0.1315,
+            "ETH": 0.0599,
+            "SOL": -0.048
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1384,
+            "ETH": 5.1422,
+            "SOL": 5.1451
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -206,7 +339,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-31T13:00:52.873200+00:00",
+          "returns_pct": {
+            "ETH": 0.0599,
+            "BTC": 0.1315,
+            "SOL": -0.048
+          },
+          "asset_elapsed_min": {
+            "ETH": 5.1422,
+            "BTC": 5.1384,
+            "SOL": 5.1451
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": -0.0716,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -330,7 +484,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-31T13:00:52.873239+00:00",
+          "returns_pct": {
+            "BTC": 0.1315,
+            "ETH": 0.0599,
+            "SOL": -0.048
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1384,
+            "ETH": 5.1422,
+            "SOL": 5.1451
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -443,7 +618,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-31T13:00:52.873265+00:00",
+          "returns_pct": {
+            "BTC": 0.1315,
+            "ETH": 0.0599,
+            "SOL": -0.048
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1384,
+            "ETH": 5.1422,
+            "SOL": 5.1451
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -556,7 +752,28 @@
           "freshness": "provider_timestamp_unavailable"
         }
       },
-      "windows": {},
+      "windows": {
+        "5": {
+          "status": "observed",
+          "elapsed_min": 5.16,
+          "observed_at": "2026-12-31T13:00:52.873287+00:00",
+          "returns_pct": {
+            "BTC": 0.1315,
+            "ETH": 0.0599,
+            "SOL": -0.048
+          },
+          "asset_elapsed_min": {
+            "BTC": 5.1384,
+            "ETH": 5.1422,
+            "SOL": 5.1451
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        }
+      },
       "detection_delay_eligible": false
     },
     "price_reactions": {
@@ -1767,6 +1984,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.162
+          },
+          "60": {
+            "price": 50969.05,
+            "observed_at": "2026-12-31T13:00:51.806987+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0746
           }
         }
       }
@@ -253006,71 +253234,5 @@
         }
       }
     }
-  },
-  {
-    "id": "3ceb9f724a4983510162",
-    "title": "Bitcoin vs. Ethereum vs. XRP: Which Crypto Performed Best in 2026? - CoinGape",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVduaUlXRG1ISHQ1eHlKbzM1SlJhbnBrbEFDUmRydXpkRTl3cmZkQzl1ZXp6NXZuWXJ2aXphcUpRVFJnT2dUd21NZ3JZRTJRbllFOVRnMUFtM3ZHaHFyaU5jcVNxeGo2QXFQVWNwaEpHRnc2R3FHdjVPSC1DQXVDUVVadk1DRjc3MDZmVGlWVWtST194SWVn?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-25T11:29:33+00:00",
-    "detected_at": "2026-12-25T11:35:45.384390+00:00",
-    "assets": [
-      "BTC",
-      "ETH",
-      "XRP"
-    ],
-    "market": "Crypto",
-    "direction": "Unclear / mixed",
-    "significance_score": 3,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [
-      "BTC",
-      "ETH",
-      "XRP"
-    ],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {
-      "BTC": "Crypto",
-      "ETH": "Crypto",
-      "XRP": "Crypto"
-    },
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 6.2,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 6.21,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "delivered",
-    "price_reactions": {},
-    "alert_delivered_at": "2026-12-25T11:35:47.958337+00:00",
-    "alert_last_attempt_at": "2026-12-25T11:35:47.958351+00:00",
-    "alert_attempts": 1
   }
 ]
