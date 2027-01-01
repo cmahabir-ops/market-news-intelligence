@@ -590,6 +590,26 @@
           "positive_assets": 1,
           "negative_assets": 2,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 60.19,
+          "observed_at": "2027-01-01T08:00:55.073687+00:00",
+          "returns_pct": {
+            "BTC": 0.0763,
+            "ETH": -0.0506,
+            "SOL": 0.0333
+          },
+          "asset_elapsed_min": {
+            "BTC": 60.1749,
+            "ETH": 60.1747,
+            "SOL": 60.1792
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -617,6 +637,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.103
+          },
+          "60": {
+            "price": 49352.17,
+            "observed_at": "2027-01-01T08:00:54.266997+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0763
           }
         }
       }
@@ -856,6 +887,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.0221
+          },
+          "60": {
+            "price": 49352.17,
+            "observed_at": "2027-01-01T08:00:54.266997+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0401
           }
         }
       }
