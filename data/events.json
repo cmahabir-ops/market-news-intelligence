@@ -217,6 +217,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.01,
+          "observed_at": "2027-01-01T05:40:40.878678+00:00",
+          "returns_pct": {
+            "BTC": 0.0614,
+            "ETH": 0.1113,
+            "SOL": -0.0167
+          },
+          "asset_elapsed_min": {
+            "BTC": 14.9855,
+            "ETH": 14.9866,
+            "SOL": 14.9927
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -233,7 +253,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 49099.33,
+            "observed_at": "2027-01-01T05:40:39.285071+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0614
+          }
+        }
       }
     },
     "alert_delivered_at": "2027-01-01T05:25:42.136677+00:00",
@@ -2662,6 +2694,26 @@
             "BTC": 14.9178,
             "ETH": 14.9213,
             "SOL": 14.9293
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 3,
+          "negative_assets": 0,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "60": {
+          "status": "observed",
+          "elapsed_min": 59.99,
+          "observed_at": "2027-01-01T05:40:40.878798+00:00",
+          "returns_pct": {
+            "BTC": 0.1087,
+            "ETH": 0.3784,
+            "SOL": 0.1339
+          },
+          "asset_elapsed_min": {
+            "BTC": 59.9587,
+            "ETH": 59.9607,
+            "SOL": 59.9719
           },
           "benchmark": null,
           "primary_excess_return_pct": null,
