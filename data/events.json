@@ -1,5 +1,117 @@
 [
   {
+    "id": "0c01371a501145bc6260",
+    "title": "Bitcoin falls to $46,100, lowest since December 22, as US and Israel strike Iran - Cryptonews",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTllNUFRMDJwZml5TVlGX1M4ZjRXcHktaURtM0ZwN2pEQUF4Um5DTkhYLW02OFBoZXVKRW96SDhzRmZQMzR3V25aWlgtaVhrQmNwR2k2UHdLTUNRS0poMTBzQjhULUVyR094MlR4c0RxX3hKbUwzdTgyVng1WVlxZjJtY1NDUjZtVGFDUWNvQW01bll0ZVpzR2NNNA?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2027-01-02T16:16:24+00:00",
+    "detected_at": "2027-01-02T16:20:38.030853+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "commentary_or_price_recap",
+    "detection_delay_minutes": 4.2,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 4.23,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46757.45,
+          "observed_at": "2027-01-02T16:20:39.567561+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1489.48,
+          "observed_at": "2027-01-02T16:20:39.882621+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 56.84,
+          "observed_at": "2027-01-02T16:20:40.641138+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46757.45,
+          "observed_at": "2027-01-02T16:20:39.567561+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "16d8004d8c200f9dfc25",
     "title": "Bitcoin, Ethereum developers draft 2027 post-quantum upgrades; Coinbase shifts funds to hide public keys - Crypto Briefing",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3Rha3dDTnlBcHM3UXVleEpBVWQ5dGhNWXhGVVpRb0hUNkwyMjBnb2ZWMzJQOUt4akdldUI0NGE0NmNkb096VDgzUzctNENXY2FHSTROV3M1UHk2b3JzcWRpUms5enhhV0Q1akJqd3pWYzNzdzFtR2l1WGplRmtfTkU2dVRqNmc?oc=5",
@@ -7737,6 +7849,17 @@
             "valid_for_reaction": true,
             "freshness": "provider_timestamp_unavailable",
             "change_pct": -0.2399
+          },
+          "240": {
+            "price": 46757.45,
+            "observed_at": "2027-01-02T16:20:39.567561+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.7289
           }
         }
       }
@@ -246380,57 +246503,6 @@
         "not_catalyst_candidate",
         "late_or_invalid_feed_timestamp",
         "possible_duplicate",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "e03512cc2511f13f3588",
-    "title": "Pepe or Shiba Inu: Which Has Historically Rewarded Holders More During Bull Markets? - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2FlOU9Kb3JGQ0RtZksyZVlqcFhnZFc1MWZtLTlhWDJiaFQ1N0FreFljeEN4ZTh3eGw0T2VwbnhfMG5fWjI0UXQxNzhSSUZWc1JnUEJyYmtxZ2RIZWRMaWFwN0o1NFZQYjRxVl8yZzNlOHV3bVAySWdCNXUwRGM1ZlpUY2tBWDZtZE9IcldtTTVFc0xyYkx2VjFId1Y1aVdmRE1zSjJaR3JQYXBsNUtDLXVEbGw0MjdXYWdPYlFCLTZfMF9rVy1hb1VjRFBxSjd5emFrYVRSVUI?oc=5",
-    "source": "Google News - Crypto",
-    "published_at": "2026-12-28T01:17:00+00:00",
-    "detected_at": "2026-12-28T01:20:46.205980+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 3.8,
-    "freshness_status": "fresh",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 3.77,
-      "fresh": true,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
         "original_source_unverified"
       ],
       "forecast_ready": false
