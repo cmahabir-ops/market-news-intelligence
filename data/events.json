@@ -113,6 +113,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.1,
+          "observed_at": "2027-01-02T02:30:47.359228+00:00",
+          "returns_pct": {
+            "BTC": 0.0747,
+            "ETH": -0.0983,
+            "SOL": 0.0
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.0865,
+            "ETH": 15.0837,
+            "SOL": 15.0728
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 1,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": false
@@ -129,7 +149,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 47220.47,
+            "observed_at": "2027-01-02T02:30:46.800226+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.0747
+          }
+        }
       }
     }
   },
@@ -246,6 +278,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.1,
+          "observed_at": "2027-01-02T02:30:47.359297+00:00",
+          "returns_pct": {
+            "DOGE": 0.1368,
+            "BTC": 0.0747,
+            "ETH": -0.0983
+          },
+          "asset_elapsed_min": {
+            "DOGE": 15.0841,
+            "BTC": 15.0865,
+            "ETH": 15.0837
+          },
+          "benchmark": "BTC",
+          "primary_excess_return_pct": 0.0621,
+          "positive_assets": 2,
+          "negative_assets": 1,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -262,7 +314,21 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {},
+        "followups": {
+          "15": {
+            "price": 0.04392,
+            "observed_at": "2027-01-02T02:30:46.891772+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": 0.1368,
+            "benchmark_return_pct": 0.0747,
+            "excess_return_pct": 0.0621
+          }
+        },
         "benchmark_asset": "BTC",
         "benchmark_baseline": {
           "price": 47185.24,
