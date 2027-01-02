@@ -1,5 +1,117 @@
 [
   {
+    "id": "b142b741835adc30a66b",
+    "title": "NSA NIST Cryptography Warning Urges Shift Before 2027 Cutoff - Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGZIM3JtMXF6bENxWXd6bWdhVmEyNWZnN0UyR2pWV1RlMmVTZU5HZGN4cERuZ0l3bEdKSzlfYkpoeE5ueFZVZ1NReHV0LVBLSFBTQ3hSbWtYdFIzNXpRdF9xeU9BQmJaNHVySm4zQzBhRDVVNi1UNnZPQldsajBhdWlDTzVEVFhDdU51NGR1ZjR6LXpjdlVhNno1NjZ5ZHJoSi0xUnpXQk9Ob0UtdGhN?oc=5",
+    "source": "Google News - Crypto",
+    "published_at": "2027-01-02T07:30:16+00:00",
+    "detected_at": "2027-01-02T07:30:59.819223+00:00",
+    "assets": [
+      "BTC"
+    ],
+    "market": "Crypto",
+    "direction": "Unclear / mixed",
+    "significance_score": 2,
+    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
+    "primary_asset": "BTC",
+    "secondary_assets": [],
+    "context_assets": [],
+    "attribution_status": "single_headline_asset",
+    "attribution_method": "headline_mentions_v3",
+    "asset_segments": {
+      "BTC": "Crypto"
+    },
+    "legacy_keyword_direction": "Unclear / mixed",
+    "catalyst_method": "headline_rules_v3_2",
+    "catalyst_type": null,
+    "hypothesis_direction": null,
+    "hypothesis_status": "no_clear_catalyst",
+    "detection_delay_minutes": 0.7,
+    "freshness_status": "fresh",
+    "source_tier": "aggregated_unverified",
+    "source_domain": "news.google.com",
+    "macro_event_type": null,
+    "macro_status": "not_detected",
+    "macro_benchmarks": [],
+    "macro_direction": null,
+    "macro_validation_eligible": false,
+    "intelligence_method": "observational_v3_3",
+    "possible_duplicate_of": null,
+    "duplicate_status": "no_near_duplicate_found",
+    "quality_v352": {
+      "method": "headline_quality_v3_5_2",
+      "tier": "C",
+      "kind": "reaction_or_unclassified",
+      "delay_min": 0.73,
+      "fresh": true,
+      "review_candidate": false,
+      "exclusions": [
+        "not_catalyst_candidate",
+        "original_source_unverified"
+      ],
+      "forecast_ready": false
+    },
+    "alert_status": "below_threshold",
+    "cross_market_impact": {
+      "method": "scan_snapshots_v3_5_1",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "status": "tracking",
+      "baseline": {
+        "BTC": {
+          "price": 46916.79,
+          "observed_at": "2027-01-02T07:31:01.046141+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "ETH": {
+          "price": 1525.81,
+          "observed_at": "2027-01-02T07:31:01.185287+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "SOL": {
+          "price": 57.45,
+          "observed_at": "2027-01-02T07:31:01.559135+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        }
+      },
+      "windows": {},
+      "detection_delay_eligible": true
+    },
+    "price_reactions": {
+      "BTC": {
+        "baseline": {
+          "price": 46916.79,
+          "observed_at": "2027-01-02T07:31:01.046141+00:00",
+          "quote_at": null,
+          "source": "Coinbase public spot indicative USD",
+          "currency": "USD",
+          "session": "continuous",
+          "valid_for_reaction": true,
+          "freshness": "provider_timestamp_unavailable"
+        },
+        "followups": {}
+      }
+    }
+  },
+  {
     "id": "f2de40f2bac6e41c5a12",
     "title": "Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round - Crypto News",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nSVI2MGZYclhUWXk5Z0VYQktnb0M1Z3ZQeTFRMEgxeElHdVJzX1hISFpod3BMV3Z6THZ3Mzh6TGRYM25YM0hTVG1SeldFYk83Y0hlYXdmSXZZcXlkSGxOZ1ZCRFpLWGtqQ1AtNk9Db1N1cHMwc3pXcVJfSQ?oc=5",
@@ -164,6 +276,26 @@
           "positive_assets": 3,
           "negative_assets": 0,
           "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
+        },
+        "15": {
+          "status": "observed",
+          "elapsed_min": 15.32,
+          "observed_at": "2027-01-02T07:31:01.857155+00:00",
+          "returns_pct": {
+            "BTC": -0.0391,
+            "ETH": -0.0242,
+            "SOL": -0.0522
+          },
+          "asset_elapsed_min": {
+            "BTC": 15.3033,
+            "ETH": 15.3017,
+            "SOL": 15.2972
+          },
+          "benchmark": null,
+          "primary_excess_return_pct": null,
+          "positive_assets": 0,
+          "negative_assets": 3,
+          "limitations": "Scan-time indicative snapshots; no causal attribution; may be delayed."
         }
       },
       "detection_delay_eligible": true
@@ -180,7 +312,19 @@
           "valid_for_reaction": true,
           "freshness": "provider_timestamp_unavailable"
         },
-        "followups": {}
+        "followups": {
+          "15": {
+            "price": 46916.79,
+            "observed_at": "2027-01-02T07:31:01.046141+00:00",
+            "quote_at": null,
+            "source": "Coinbase public spot indicative USD",
+            "currency": "USD",
+            "session": "continuous",
+            "valid_for_reaction": true,
+            "freshness": "provider_timestamp_unavailable",
+            "change_pct": -0.0391
+          }
+        }
       }
     }
   },
@@ -245309,58 +245453,6 @@
       "tier": "C",
       "kind": "commentary_or_speculation",
       "delay_min": 64.79,
-      "fresh": false,
-      "review_candidate": false,
-      "exclusions": [
-        "not_catalyst_candidate",
-        "late_or_invalid_feed_timestamp",
-        "original_source_unverified"
-      ],
-      "forecast_ready": false
-    },
-    "alert_status": "below_threshold",
-    "price_reactions": {}
-  },
-  {
-    "id": "b794742fa08c9bdd40ae",
-    "title": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
-    "source": "Google News - Markets",
-    "published_at": "2026-12-27T13:46:52+00:00",
-    "detected_at": "2026-12-27T16:45:47.265708+00:00",
-    "assets": [],
-    "market": "Macro / unspecified",
-    "direction": "Unclear / mixed",
-    "significance_score": 1,
-    "rationale": "Headline does not provide a reliable directional catalyst. This is a keyword-based hypothesis, not a verified price forecast; check primary source and live market response.",
-    "primary_asset": null,
-    "secondary_assets": [],
-    "context_assets": [],
-    "attribution_status": "multi_asset_or_unspecified",
-    "attribution_method": "headline_mentions_v3",
-    "asset_segments": {},
-    "legacy_keyword_direction": "Unclear / mixed",
-    "catalyst_method": "headline_rules_v3_2",
-    "catalyst_type": null,
-    "hypothesis_direction": null,
-    "hypothesis_status": "no_primary_asset",
-    "detection_delay_minutes": 178.9,
-    "freshness_status": "late_or_invalid",
-    "source_tier": "aggregated_unverified",
-    "source_domain": "news.google.com",
-    "macro_event_type": null,
-    "macro_status": "not_detected",
-    "macro_benchmarks": [],
-    "macro_direction": null,
-    "macro_validation_eligible": false,
-    "intelligence_method": "observational_v3_3",
-    "possible_duplicate_of": null,
-    "duplicate_status": "no_near_duplicate_found",
-    "quality_v352": {
-      "method": "headline_quality_v3_5_2",
-      "tier": "D",
-      "kind": "no_clear_asset_or_macro_link",
-      "delay_min": 178.92,
       "fresh": false,
       "review_candidate": false,
       "exclusions": [
